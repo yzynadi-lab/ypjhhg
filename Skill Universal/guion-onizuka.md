@@ -30,7 +30,7 @@ Reglas (todas aplican también a nuestros videos de 10–30 s):
 7. **El giro**: lo que el que mira creía, y por qué no es así, con la prueba (quién lo dice y cuándo).
 8. **En cadena**: cada frase abre la pregunta que cierra la siguiente («Entonces… pero en cuanto te asomas, te ven. Entonces…»), en segunda persona y con algo que el que mira ya vivió.
 9. **El final vuelve al principio**: el gancho, ya resuelto y visible en pantalla; luego «Mándaselo a quien…» (a alguien concreto: «a quien cree que una trinchera es solo una zanja») y la frase de cierre de la marca (en nuestro caso, sin marca: el cierre es esa frase de envío).
-10. **Dura lo que pide**: ~3,4 palabras por segundo ya acelerada. 10 s ≈ 34 palabras · 15 s ≈ 50 · 30 s ≈ 100 (con el cierre). Sin relleno.
+10. **Dura lo que pide**: la referencia Onizuka estima ~3,4 palabras/s, pero nuestra voz sintética puede ser más lenta. Empezar aproximadamente con 20–25 palabras para 10 s, 30–40 para 15 s y 60–75 para 30 s; medir la actividad real. Sin relleno ni `atempo` >1,35.
 11. **La forma sale del tema**: una historia se cuenta en orden y con tensión; un misterio, pregunta → pistas → respuesta; un cómo se hace, resultado y pasos. Acá: explicar un animal = gancho → cómo vive (pasos/escenas) → giro → cierre al gancho.
 12. **Datos verdaderos**: cada dato de su fuente primaria, con fecha de corte anotada en `guion.md`. Una cifra dudosa no se dice. El video informa, no aconseja.
 
@@ -38,19 +38,22 @@ Reglas (todas aplican también a nuestros videos de 10–30 s):
 
 De la misma skill: se escriben `guion.md`, `fuentes/investigacion.md` (en nuestro caso, las fuentes van dentro de `guion.md`) y `momentos.json` — *qué se ve en cada palabra*.
 
-- Un momento por idea, cada **2–3 segundos** de voz (1–2 frases; ninguno de más de ~4 s / ~13 palabras: si una idea tarda más, se parte en dos).
+- Un momento por idea, cada **2–3 segundos** de voz (1–2 frases; ninguno de más de ~4 s / ~13 palabras: si una idea tarda más, se parte en dos). Son momentos dentro de las escenas, no sustituyen los cortes de escena cada 6 s ni el cambio de fotos cada 5 s.
 - Cada momento se dispara en una **`palabra`** exacta del guion (de 1 a 3 palabras seguidas, tal cual están escritas).
 - **Un protagonista** que vuelve en la mitad o más de los momentos y **cambia de estado** (nuestro cocodrilo: nada → periscopio → toma sol → caza → descansa; nuestra yegua: galopa → salta → sigue). Cinco cosas como mucho en todo el video: una escena que se va armando, no un objeto por idea.
 - El primer momento es el primer cuadro: el protagonista **haciendo ya lo que sorprende**, en movimiento desde el cuadro cero. Una foto quieta de entrada no detiene a nadie.
-- Cada cambio ocurre **cuando la voz lo dice** y en ese orden: el gancho no gasta lo que se explica después.
+- Cada cambio de acción dentro de una escena ocurre **cuando la voz lo dice** y en ese orden: el gancho no gasta lo que se explica después. Los cortes de escena y las fotos conservan sus relojes de 6 y 5 s; planificar el guion para que coincidan de forma natural.
 - Lo que se ve en pantalla dice **lo mismo que la voz en ese momento** (la misma cifra, la misma cosa). Lo que se desmiente queda atrás/apagado.
-- Cada movimiento es lo que esa cosa hace en la vida real y lo que dice la voz en ese momento; si no hay movimiento real, ninguno (nada de «animaciones que no tienen que ver»).
-- En Onizuka: 2–3 fotos reales como prueba después del gancho, personaje con poses (`susto`, `lentes`, `ladra`…), tarjetas de cifra/prueba/botón, cámara por momento. **Adaptación nuestra**: sin fotos ni tarjetas de prueba — la escena animada cumple ese rol, y las «poses» son las acciones del rig (mirada, quijada, salto, orejas).
+- Cada movimiento debe ser natural y pertinente al tema y a la voz. Incluso en reposo se pueden animar respiración, parpadeos o cámara; nada de movimientos ajenos a lo que se explica.
+- En nuestra adaptación actual: **tres fotos referenciales web simultáneas**, relevantes para la narración y dispuestas según `imagenes_superpuesta_oficial.png`. Las tres se renuevan cada 5 s independientemente de los cortes cada 6 s. Las poses y movimientos del rig (mirada, quijada, salto, orejas) continúan detrás; citar fuentes y licencias.
 
 Formato mínimo que usamos (ver los `momentos.json` de cada carpeta de video):
 
 ```json
 {
+  "duracion": 20,
+  "cortes_escena_segundos": [6, 12, 18],
+  "cambios_de_tres_fotos_segundos": [5, 10, 15],
   "paleta": { "oscuro": "#14204d", "claro": "#f7ecd2", "luz": "#ffb347" },
   "cosas": { "cocodrilo": { "modelo": "protagonista 2D", "props": ["quijada", "tercer párpado"] } },
   "momentos": [

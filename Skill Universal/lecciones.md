@@ -4,7 +4,7 @@ No repetir. Están ordenadas por etapa del pipeline.
 
 ## Guion / tiempos
 
-1. **La voz cruda no dura lo que uno calcula.** Nuestra voz TTS va a ~2,0–2,6 palabras/s según el texto (no 3,4). Siempre medir el wav (`wave`) y calcular `atempo = cruda / (duración − 0,8)`. Si el atempo necesario pasa de ~1,35, **recortar el guion y regenerar la voz**, no acelerar más.
+1. **La voz cruda no dura lo que uno calcula.** Nuestra voz TTS va a ~2,0–2,6 palabras/s según el texto (no 3,4). Medir actividad real del WAV (`wave`) y estimar `atempo = actividad / (duración − 0,8)`. Si supera 1,35, **recortar el guion y regenerar**, no acelerar más.
 2. **El clímax visual debe caer en su frase.** Con timings proporcionales a caracteres, el golpe de efecto (salto, caza, quijada) tiene que quedar dentro de la ventana de su frase. Verificar contra `timings.json` y adelantar/atrasar la coreografía (nos pasó con «no mastica» en el video de cocodrilos: se movió la secuencia del guardián 1,5 s).
 
 ## Subtítulos
@@ -33,7 +33,7 @@ No repetir. Están ordenadas por etapa del pipeline.
 15. **El visor no descarga .zip.** `present_file` sobre un zip muestra código, no un botón de descarga. La entrega descargable es GitHub: zip en el repo + commit/push a la rama de la sesión + links `raw.githubusercontent.com` verificados con `gh api` (ver `pipeline-produccion.md` §5).
 16. **Los adjuntos de issues no se pueden bajar** (redirigen fuera de la lista de hosts permitidos). Si el usuario quiere compartir material (como `onizuka.zip`), que lo suba **al repo**; se lee con `git show origin/main:<archivo>` y se inspecciona como datos (listar con `zipfile`, extraer solo texto a `/tmp`, nunca ejecutar).
 17. **Los frames no van al repo.** 240–720 PNGs pesan decenas de MB: siempre a `/tmp`. Al repo van solo: MP4 final, guion, momentos, scripts, voz, srt/timings y el zip.
-18. **Verificar siempre el MP4 final, no solo los frames sueltos.** El encode puede recortar, el subtítulo puede quedar bajo el encode, etc. Extraer 2–3 frames del MP4 con `-ss` y mirarlos con `read_file` antes de entregar.
+18. **Verificar siempre el MP4 final, no solo los frames sueltos.** El encode puede recortar o alterar los subtítulos. Extraer frames con `-ss` después de `-i` y mirarlos con `read_file`; comparar ambos lados de cortes y cambios de fotos.
 
 ## Segunda generación (video 5: palomas HD) — errores nuevos y su arreglo
 
@@ -47,3 +47,13 @@ No repetir. Están ordenadas por etapa del pipeline.
 26. **El push puede ser rechazado si el remoto avanzó** (otro agente o un upload web del usuario, ej. `video11.mp4`). Protocolo: `git fetch` → `git log --oneline` en ambas direcciones + `git diff --name-only` → si los archivos no se pisan, **rebase** y push. Nunca force-push, nunca borrar trabajo ajeno.
 27. **`__pycache__` se cuela al commit** (`py_compile` + `git add carpeta/`). Borrar la carpeta antes de commitear y excluirla del zip (`zip -x "*/__pycache__/*"`).
 28. **Esperar 2–3 vueltas de render–inspección–parche.** El primer render siempre trae algo mal (ala vela, cabeza tapada, cuello raro). Presupuestarlas: renderizar → mirar 3–4 frames clave (suelo, acción, cruce, final) → parches atómicos con `assert` → re-renderizar. Ningún video de esta skill salió bien al primer intento.
+
+## Tercera generación (tres referencias superpuestas y dos ritmos)
+
+29. **Escena de 6 s no es grupo de fotos de 5 s.** Planificarlos por separado: 20 s tiene cortes a 6/12/18 y cambios de las tres imágenes a 5/10/15. Si se ajusta uno al otro, se pierde el ritmo solicitado. El último tramo puede ser parcial.
+30. **La imagen oficial es horizontal, no una columna vertical.** Abrir `imagenes_superpuesta_oficial.png`: grande a la izquierda, mediana al centro, pequeña a la derecha, alineadas abajo. Los rectángulos en 720×1280 son `(14,62,268,180)`, `(306,108,196,134)` y `(532,130,158,112)`.
+31. **Cambiar las tres significa fotos nuevas.** No basta mover las mismas o dejarlas congeladas 10 s: para 10 s buscar dos grupos distintos de tres. Verificar fuente/imagen, licencia y autor; en resultados web la miniatura puede corresponder a otra foto distinta del enlace.
+32. **Montar fotos después del video base.** El panel RGBA es transparente fuera de los tres cuadros, evita tapar caras y se aplica sobre voz y subtítulos ya terminados; el script `agregar_imagenes_referenciales.py` conserva el audio AAC y deja los paneles en `/tmp`.
+33. **Las fotos no reemplazan la animación.** Cada escena sigue necesitando gestos y movimiento relacionados con el tema. Revisar pies, sombras, contacto de mano/pelo y que la cola de un animal no pase por la cara de otro; inspeccionar cuatro recortes ×2 y volver a renderizar.
+34. **El retraso de voz puede desaparecer por marcas `NOPTS`.** Al usar `atempo` y `adelay` antes de `apad/atrim`, regenerar timestamps con `asetpts=N/SR/TB` inmediatamente antes y después de `adelay`; comprobar actividad del audio decodificado.
+35. **El fotograma en el cambio debe medirse con precisión.** A 24 fps, los frames 119/120 están a ambos lados de 5 s y los 143/144 de 6 s. Inspeccionar ambos en el MP4 final; `-ss` después de `-i` o `select` por índice.
