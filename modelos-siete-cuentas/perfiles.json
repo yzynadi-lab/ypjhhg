@@ -1,0 +1,279 @@
+[
+  {
+    "id": 1,
+    "slug": "original",
+    "name": "EL ORIGINAL",
+    "hair": [
+      98,
+      62,
+      38
+    ],
+    "skin": [
+      234,
+      185,
+      141
+    ],
+    "style": "classic",
+    "shirt": [
+      28,
+      29,
+      32
+    ],
+    "pants": [
+      41,
+      48,
+      58
+    ],
+    "shoes": [
+      40,
+      38,
+      35
+    ],
+    "accent": [
+      72,
+      103,
+      120
+    ],
+    "outfit": "tee",
+    "detail": "Mechón castaño · Remera negra",
+    "note": "La identidad del personaje actual."
+  },
+  {
+    "id": 2,
+    "slug": "rulos-mostaza",
+    "name": "RULOS & MOSTAZA",
+    "hair": [
+      30,
+      27,
+      26
+    ],
+    "skin": [
+      219,
+      163,
+      116
+    ],
+    "style": "curly",
+    "shirt": [
+      211,
+      157,
+      47
+    ],
+    "pants": [
+      43,
+      55,
+      65
+    ],
+    "shoes": [
+      229,
+      218,
+      194
+    ],
+    "accent": [
+      177,
+      123,
+      34
+    ],
+    "outfit": "hoodie",
+    "glasses": true,
+    "detail": "Rulos negros · Buzo mostaza",
+    "note": "Anteojos redondos y zapatillas claras."
+  },
+  {
+    "id": 3,
+    "slug": "melena-violeta",
+    "name": "MELENA VIOLETA",
+    "hair": [
+      39,
+      29,
+      31
+    ],
+    "skin": [
+      234,
+      185,
+      141
+    ],
+    "style": "long",
+    "shirt": [
+      126,
+      85,
+      161
+    ],
+    "pants": [
+      49,
+      43,
+      63
+    ],
+    "shoes": [
+      225,
+      218,
+      211
+    ],
+    "accent": [
+      130,
+      94,
+      155
+    ],
+    "outfit": "jacket",
+    "detail": "Melena oscura · Campera violeta",
+    "note": "Raya al costado y remera clara."
+  },
+  {
+    "id": 4,
+    "slug": "rubio-denim",
+    "name": "RUBIO DENIM",
+    "hair": [
+      201,
+      155,
+      67
+    ],
+    "skin": [
+      242,
+      194,
+      152
+    ],
+    "style": "quiff",
+    "shirt": [
+      70,
+      119,
+      162
+    ],
+    "pants": [
+      47,
+      52,
+      61
+    ],
+    "shoes": [
+      216,
+      203,
+      179
+    ],
+    "accent": [
+      75,
+      123,
+      164
+    ],
+    "outfit": "denim",
+    "detail": "Rubio hacia arriba · Campera de jean",
+    "note": "Remera marfil y costuras visibles."
+  },
+  {
+    "id": 5,
+    "slug": "pelirrojo-verde",
+    "name": "PELIRROJO VERDE",
+    "hair": [
+      160,
+      67,
+      33
+    ],
+    "skin": [
+      243,
+      194,
+      152
+    ],
+    "style": "wavy",
+    "shirt": [
+      64,
+      122,
+      90
+    ],
+    "pants": [
+      188,
+      167,
+      128
+    ],
+    "shoes": [
+      118,
+      71,
+      46
+    ],
+    "accent": [
+      67,
+      125,
+      94
+    ],
+    "outfit": "tee",
+    "freckles": true,
+    "detail": "Ondas cobrizas · Remera verde",
+    "note": "Pecas y pantalón beige."
+  },
+  {
+    "id": 6,
+    "slug": "rodete-bordo",
+    "name": "RODETE BORDÓ",
+    "hair": [
+      34,
+      25,
+      32
+    ],
+    "skin": [
+      211,
+      150,
+      109
+    ],
+    "style": "bun",
+    "shirt": [
+      138,
+      54,
+      76
+    ],
+    "pants": [
+      48,
+      48,
+      58
+    ],
+    "shoes": [
+      53,
+      40,
+      42
+    ],
+    "accent": [
+      149,
+      71,
+      93
+    ],
+    "outfit": "sweater",
+    "earrings": true,
+    "detail": "Rodete oscuro · Suéter bordó",
+    "note": "Aros pequeños y tejido acanalado."
+  },
+  {
+    "id": 7,
+    "slug": "canas-azul",
+    "name": "CANAS & AZUL",
+    "hair": [
+      157,
+      162,
+      168
+    ],
+    "skin": [
+      229,
+      179,
+      137
+    ],
+    "style": "silver",
+    "shirt": [
+      65,
+      115,
+      150
+    ],
+    "pants": [
+      74,
+      65,
+      58
+    ],
+    "shoes": [
+      96,
+      65,
+      46
+    ],
+    "accent": [
+      81,
+      123,
+      149
+    ],
+    "outfit": "shirt",
+    "beard": true,
+    "detail": "Cabello canoso · Camisa azul",
+    "note": "Barba corta y mangas dobladas."
+  }
+]

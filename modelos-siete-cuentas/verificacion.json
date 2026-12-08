@@ -1,0 +1,47 @@
+{
+  "imagenes": [
+    {
+      "archivo": "01-original.jpg",
+      "bytes": 169054,
+      "sha256": "b2522fa1a531df597db4d69b9a602e503e8c54c31a48987e47bd06429f16e275"
+    },
+    {
+      "archivo": "02-rulos-mostaza.jpg",
+      "bytes": 208208,
+      "sha256": "3bc2197d47b09f2a791cba7245672b15fea8b7e707e7cc548087712632ae98d7"
+    },
+    {
+      "archivo": "03-melena-violeta.jpg",
+      "bytes": 186323,
+      "sha256": "7901b1b471112dd442a6b5c88cc67c77218b56c38aca6970758c229a65acca67"
+    },
+    {
+      "archivo": "04-rubio-denim.jpg",
+      "bytes": 196141,
+      "sha256": "7d3b8452c0c772b2804106abd0c3e5d003d40a585711fdc391c2b8b3a6bb908b"
+    },
+    {
+      "archivo": "05-pelirrojo-verde.jpg",
+      "bytes": 189948,
+      "sha256": "69e5c877be1e3086a2637c56fd1b58c28628b4b35d53894a411eb5a118b2852c"
+    },
+    {
+      "archivo": "06-rodete-bordo.jpg",
+      "bytes": 189643,
+      "sha256": "abfeeb569017515230ef06dcdd58b392bf0218ec1c929733c7df88dd6066d1b6"
+    },
+    {
+      "archivo": "07-canas-azul.jpg",
+      "bytes": 185726,
+      "sha256": "fe94b57c30536e4a2802b17db3b1297c1ada40c7a2f50a4494550b196364a5dd"
+    }
+  ],
+  "resolucion": [
+    1080,
+    1440
+  ],
+  "zip": "modelos-siete-cuentas-jpg.zip",
+  "entradas_zip": 7,
+  "zip_bytes": 1204333,
+  "zip_sha256": "571e23f9c315b8185019402c7f65a607f8ffd84cc4b6778e485315c37fc8132e"
+}
