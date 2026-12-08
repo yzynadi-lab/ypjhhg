@@ -1,6 +1,6 @@
 ---
 name: skill-universal
-description: Genera videos cortos verticales (10–30 s) con animación por código, voz en español y subtítulos. Por defecto cambia de escena cada 6 s, mantiene movimientos y superpone tres imágenes web del tema en tamaños descendentes, que cambian cada 5 s siguiendo imagenes_superpuesta_oficial.png. Entrega carpeta y ZIP por GitHub. Respeta la rama asignada por la plataforma.
+description: Genera videos cortos verticales (10–30 s) con el método Onizuka y animación por código en cinco estilos (corazón 3D, personajes y animales 2D, flat vector y flat vector HD) o chibi HD con /animacion_nijima, voz en español y subtítulos. Por defecto cambia de escena cada 6 s, mantiene movimientos y superpone tres imágenes web del tema en tamaños descendentes, que cambian cada 5 s siguiendo imagenes_superpuesta_oficial.png. Entrega carpeta y ZIP por GitHub. Respeta la rama asignada por la plataforma.
 ---
 
 # Skill Universal — Generar videos (método Onizuka + pipelines probados)
@@ -34,7 +34,7 @@ Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variaci�
 
 ## Flujo obligatorio (en orden)
 
-1. **Idea y planificación:** definir duración y tema; escribir `guion.md` y `momentos.json` con las reglas de `guion-onizuka.md`, autoevaluar el guion y reescribir si no llega a 9. Planificar por separado los cortes de escena a 6, 12, 18… s y los cambios de fotos a 5, 10, 15… s. Cada corte ocurre solo si es anterior al final del video.
+1. **Idea y planificación:** aplicar la secuencia Onizuka demanda → formato → idea → para grabar; definir duración y tema; escribir `guion.md` y `momentos.json` con las reglas de `guion-onizuka.md`, autoevaluar el guion y reescribir si no llega a 9. Planificar por separado los cortes de escena a 6, 12, 18… s y los cambios de fotos a 5, 10, 15… s. Cada corte ocurre solo si es anterior al final del video.
 2. **Referencias de la web:** buscar imágenes relacionadas con lo que se habla en cada tramo. Se muestran tres a la vez y las tres se sustituyen por otras distintas cada 5 s; guardar archivo, URL de la página correcta, autor si aparece y licencia en `fuentes.md`/manifiesto. Verificar que la foto y la página correspondan. No usar imágenes con marca de agua ni sin derechos claros.
 3. **Animación:** copiar la receta apropiada, no reescribirla desde cero. Render directo **720×1280 @24 fps**, sin upscale desde 540×960; escenas diferentes cada 6 s y movimientos naturales durante cada escena. Si es estilo HD/chibi/Instagram, aplicar obligatoriamente `/animacion_nijima` y su supersampling 2× + LANCZOS. Guardar los frames solo en `/tmp`.
 4. **Revisión visual:** renderizar → mirar al menos cuatro frames clave ampliados ×2 → corregir → re-renderizar; prever 2–3 vueltas. Los personajes deben realizar acciones relacionadas con el guion, con pies apoyados y sin taparse.
@@ -108,3 +108,4 @@ Las recetas reutilizan helpers `smoothstep/envelope/track/limb/shade`, fases int
 1. Si la plataforma asignó una rama de sesión, trabajar, commitear y hacer push **solo en esa rama**; no crear ni cambiar de rama en contra de sus instrucciones. Si no existe tal restricción, usar la rama indicada por el usuario.
 2. `Skill Universal/` es referencia compartida: **no modificarla salvo petición explícita del usuario**. Cuando se solicite actualizarla, actualizar también `Skill Universal.zip`, revisar que contenga todos sus archivos y verificar ambos entregables.
 3. Antes de cada push: `git fetch`; si la rama remota avanzó, integrar mediante rebase sin force-push. No borrar trabajo ajeno ni MP4 antes de la confirmación de descarga.
+4. Si también está `animacion_nijima/`, mantener sincronizados sus ayudantes de cronología, fotos y subtítulos HD con sus equivalentes de esta skill; no reemplazar ni borrar los renders originales. Las pruebas de Nijima verifican que coincidan.

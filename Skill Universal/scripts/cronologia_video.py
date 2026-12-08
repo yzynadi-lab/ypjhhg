@@ -18,7 +18,7 @@ def planificar(duracion):
     if isinstance(duracion, bool) or not isinstance(duracion, (int, float)) or not math.isfinite(duracion) or duracion <= 0:
         raise ValueError("La duración debe ser un número positivo")
     frames = round(duracion * FPS)
-    if abs(frames / FPS - duracion) > 1e-6:
+    if frames <= 0 or abs(frames / FPS - duracion) > 1e-6:
         raise ValueError("La duración debe corresponder a un número entero de frames a 24 fps")
 
     def intervalos(paso):

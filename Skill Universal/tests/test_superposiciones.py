@@ -45,6 +45,8 @@ class SuperposicionesTest(unittest.TestCase):
         self.assertEqual(len(mod.cargar_manifiesto(self.manifiesto(20, 4))[1]), 4)
         with self.assertRaisesRegex(ValueError, "3 grupos"):
             mod.cargar_manifiesto(self.manifiesto(11, 2))
+        with self.assertRaisesRegex(ValueError, "entero de frames"):
+            mod.cargar_manifiesto(self.manifiesto(0.0000001, 0))
 
     def test_panel_con_bases_alineadas_y_fondo_transparente(self):
         _, grupos = mod.cargar_manifiesto(self.manifiesto())
@@ -96,6 +98,11 @@ class SuperposicionesTest(unittest.TestCase):
             self.assertEqual(reader.count_frames(), 240)
         finally:
             reader.close()
+        # Además del códec, comparar el flujo AAC completo antes y después.
+        def audio_adts(archivo):
+            return subprocess.check_output([ff, "-hide_banner", "-loglevel", "error", "-i", str(archivo),
+                                            "-map", "0:a:0", "-c:a", "copy", "-f", "adts", "-"])
+        self.assertEqual(audio_adts(base), audio_adts(final))
         subprocess.run([ff, "-hide_banner", "-loglevel", "error", "-y", "-i", str(final),
                         "-vf", "select='eq(n,119)+eq(n,120)'", "-fps_mode", "vfr",
                         str(self.root / "corte_%d.png")], check=True)

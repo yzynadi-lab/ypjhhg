@@ -33,7 +33,7 @@ class CronologiaTest(unittest.TestCase):
         self.assertEqual(mod.planificar(5)["cambios_tres_fotos_s"], [])
 
     def test_validacion(self):
-        for valor in (0, -1, float("nan"), True, "10", 1.001):
+        for valor in (0, -1, 0.0000001, float("nan"), True, "10", 1.001):
             with self.subTest(valor=valor), self.assertRaises(ValueError):
                 mod.planificar(valor)
 

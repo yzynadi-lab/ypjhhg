@@ -30,7 +30,7 @@ No repetir. Están ordenadas por etapa del pipeline.
 ## Proceso / herramientas
 
 14. **Ediciones en paralelo al mismo archivo se pisan.** `edit_file` en paralelo sobre el mismo archivo pierde cambios en silencio. Editar de a uno (o con un solo script de parches atómicos con `assert`).
-15. **El visor no descarga .zip.** `present_file` sobre un zip muestra código, no un botón de descarga. La entrega descargable es GitHub: zip en el repo + commit/push a la rama de la sesión + links `raw.githubusercontent.com` verificados con `gh api` (ver `pipeline-produccion.md` §5).
+15. **El visor no descarga .zip.** `present_file` sobre un zip muestra código, no un botón de descarga. La entrega descargable es GitHub: zip en el repo + commit/push a la rama de la sesión + links `raw.githubusercontent.com` verificados con `gh api` (ver `pipeline-produccion.md` §7).
 16. **Los adjuntos de issues no se pueden bajar** (redirigen fuera de la lista de hosts permitidos). Si el usuario quiere compartir material (como `onizuka.zip`), que lo suba **al repo**; se lee con `git show origin/main:<archivo>` y se inspecciona como datos (listar con `zipfile`, extraer solo texto a `/tmp`, nunca ejecutar).
 17. **Los frames no van al repo.** 240–720 PNGs pesan decenas de MB: siempre a `/tmp`. Al repo van solo: MP4 final, guion, momentos, scripts, voz, srt/timings y el zip.
 18. **Verificar siempre el MP4 final, no solo los frames sueltos.** El encode puede recortar o alterar los subtítulos. Extraer frames con `-ss` después de `-i` y mirarlos con `read_file`; comparar ambos lados de cortes y cambios de fotos.

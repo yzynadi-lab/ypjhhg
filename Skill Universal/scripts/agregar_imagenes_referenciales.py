@@ -37,7 +37,7 @@ def cargar_manifiesto(path):
     if isinstance(dur, bool) or not isinstance(dur, (int, float)) or not math.isfinite(dur) or dur <= 0:
         raise ValueError("'duracion' debe ser un número de segundos positivo")
     frames = round(dur * FPS)
-    if abs(frames / FPS - dur) > 1e-6:
+    if frames <= 0 or abs(frames / FPS - dur) > 1e-6:
         raise ValueError("La duración debe corresponder a un número entero de frames a 24 fps")
     grupos = data.get("grupos")
     necesarios = (frames + INTERVALO * FPS - 1) // (INTERVALO * FPS)
@@ -167,6 +167,7 @@ def montar(video, salida, duracion, paneles, ffmpeg=None):
     with tempfile.TemporaryDirectory(prefix="reel_montaje_", dir="/tmp") as tmp:
         temporal = Path(tmp) / "montaje.mp4"
         subprocess.run(cmd + ["-t", f"{duracion:g}", "-movflags", "+faststart", str(temporal)], check=True)
+        comprobar_video(temporal, duracion)  # validar la salida antes de publicarla
         salida.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(temporal, salida)
     return salida

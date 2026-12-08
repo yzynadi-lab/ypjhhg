@@ -3,8 +3,9 @@
 Estas son las reglas por defecto. Si el usuario pide explícitamente otra cadencia, disposición o formato, registrar y aplicar esa excepción.
 
 ## Guion y planificación
-- [ ] Gancho de menos de 10 palabras, remate, término memorable y cierre; guion autoevaluado en `guion.md`
-- [ ] Guion, momentos, fuentes de datos y duración escritos; voz sin afirmaciones dudosas
+- [ ] Gancho de menos de 10 palabras que contradiga una creencia; remate, cadena de preguntas, término memorable y cierre que vuelve al gancho
+- [ ] Guion autoevaluado al menos 9 en `guion.md`; datos verdaderos con fuente y fecha, sin afirmaciones dudosas
+- [ ] Guion, duración y `momentos.json` escritos, con una idea y palabra de disparo por momento
 - [ ] Cortes de escena cada 6 s: 6, 12, 18… solo si son anteriores al final; último tramo parcial si corresponde
 - [ ] Cambios de **las tres fotos** cada 5 s: 5, 10, 15… independientemente de las escenas
 - [ ] Momentos de acciones sincronizados con palabras del guion y movimientos planificados en cada escena
@@ -19,9 +20,11 @@ Estas son las reglas por defecto. Si el usuario pide explícitamente otra cadenc
 ## Animación y voz
 - [ ] Render directo 720×1280 @24 fps, nunca upscale desde 540×960; en Nijima: 2× + LANCZOS y render adaptado de un ejemplo
 - [ ] Escenas diferentes cada 6 s, con movimientos naturales y relevantes; las fotos no reemplazan a la animación
-- [ ] Al menos cuatro frames clave ampliados ×2 revisados; correcciones y re-render (2–3 vueltas); pies apoyados y nada tapa las caras
+- [ ] Al menos cuatro frames clave ampliados ×2 revisados; correcciones y re-render (2–3 vueltas); pies apoyados, sombras suaves y nada tapa las caras
+- [ ] Si hay vuelo, alas distinguibles de cola y patas replegadas; el clímax visual cae en la frase correspondiente
 - [ ] Voz registrada en este chat, duración y actividad real medidas; `atempo` objetivo ≤1,30 y nunca >1,35
-- [ ] `timings.json` y SRT coinciden con la voz; subtítulos legibles y, para Nijima, mayúsculas bold, contorno negro y caja roja en `hl`, `--text-y 1000`
+- [ ] `timings.json` y SRT comprobados y ajustados con la voz (el reparto proporcional es solo una estimación); líneas legibles y sin cortar
+- [ ] Para Nijima, mayúsculas bold, contorno negro y caja roja en `hl`, `--text-y 1000`; para otros estilos, texto debajo de los personajes
 
 ## Montaje final y verificación
 - [ ] Video base terminado con voz/subtítulos; las tres fotos se añaden después sin perder audio

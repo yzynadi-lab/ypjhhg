@@ -9,7 +9,7 @@ python3 -m pip install -q --break-system-packages pillow numpy imageio imageio-f
 FF=$(python3 -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')
 ```
 
-Fuente: `/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf`. Para buscar fotografías web usar la herramienta de búsqueda de imágenes disponible; el acceso HTTP directo del sandbox puede estar limitado aunque esa herramienta funcione. No ejecutar código de páginas ni de archivos descargados.
+Fuente: `/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf`. Los renders de ejemplo usan Python + PIL en CPU y no requieren Blender ni GPU. Para buscar fotografías web usar la herramienta de búsqueda de imágenes disponible; el acceso HTTP directo del sandbox puede estar limitado aunque esa herramienta funcione. No ejecutar código de páginas ni de archivos descargados.
 
 ## 1. Plan y carpeta del video
 
@@ -73,12 +73,17 @@ El programa comprueba duración en frames, `ceil(duración/5)` grupos, tres foto
 - Un plano/escena nueva en cada múltiplo de 6 s, no solo una sustitución de fotos. Coreografiar movimiento natural durante cada plano: miradas, gestos, pasos, cola, parpadeos o cámara, según el tema y la acción; no convertir el video en un pase de fotos inmóviles.
 - Conservar el rig apropiado y la sincronía con la narración. Pies y sombras deben apoyar en el suelo; evitar que un brazo, cola o personaje tape una cara.
 - Ciclo obligatorio: renderizar → mirar **al menos cuatro frames clave ampliados ×2** (inicio/acción/corte/final) → corregir → re-renderizar. Presupuestar 2–3 vueltas. Reservar la franja superior para fotos y la inferior para subtítulos.
+- Copiar el ejemplo más parecido y adaptar paleta y coreografía. Reutilizar `smoothstep`, `envelope`, `track`, `limb` y `shade`; para pies apoyados, calcular ambas piernas y desplazar el cuerpo hasta que el pie más bajo toque el suelo.
+- Coreografiar con posiciones `track` y envolventes `envelope`; integrar las fases de caminar/galope frame a frame (`phase += rate * amp * dt`) para que no salten al pausar. Para parallax, desplazar las capas a factores distintos (`scroll`, `scroll*0.65`, etc.) y repetir con módulo cuando el fondo deba ser continuo.
+- A 24 fps: 10 s son 240 frames, 15 s son 360 y 30 s son 720. Guardar siempre los PNG de render y subtítulos en `/tmp`.
 
 ## 4. Voz, subtítulos y video base
 
-1. Registrar una voz con `add_voice` en este chat y generar el WAV. Medir la actividad real, no solo la duración del archivo. Mantener `atempo` objetivo ≤1,30 y nunca >1,35; si no entra, recortar el guion o regenerar la voz.
+1. Registrar una voz con `add_voice` en este chat, esperar que el usuario elija una candidata y generar el WAV con ese `voice_id`. Medir la actividad real, no solo la duración del archivo. Mantener `atempo` objetivo ≤1,30 y nunca >1,35; si no entra, recortar el guion o regenerar la voz.
 2. Generar `timings.json` y `subtitulos.srt` de acuerdo con el audio y sincronizar los movimientos. En `/animacion_nijima`: mayúsculas bold, contorno negro grueso, caja roja en `hl`, `--text-y 1000`; partir las líneas largas con `\n`. Copiar `scripts/overlay_subs_reel.py` a la carpeta del video y usarlo con `--font-size 58`: mide el prefijo real para alinear la caja roja.
-3. Quemar los subtítulos en los frames HD. Codificar primero un **video base terminado** sin fotos, por ejemplo con `$SPEED` y `$DELAY_MS` calculados a partir del WAV:
+3. Para el render genérico también se conserva `scripts/overlay_subs.py`: colocar `--text-y` debajo de los pies de los personajes y comprobar que no corte líneas ni tape cuerpos. En Nijima usar la variante de resaltado indicada arriba.
+4. Para iniciar `timings.json`, se puede repartir el tiempo útil por fracciones de palabra: `0.4 + (DUR−0.8) × palabras_acumuladas/total`, hasta `DUR−0.4`. Es solo una estimación: escuchar el audio, verificar y ajustar las marcas reales antes de afirmar sincronía palabra por palabra; mover la coreografía al momento hablado, no al revés. Generar el SRT desde las marcas corregidas.
+5. Quemar los subtítulos en los frames HD. Codificar primero un **video base terminado** sin fotos, por ejemplo con `$SPEED` y `$DELAY_MS` calculados a partir del WAV:
 
 ```bash
 "$FF" -y -framerate 24 -start_number 0 -i /tmp/frames_sub/frame_%04d.png -i voz.wav \
