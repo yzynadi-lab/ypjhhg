@@ -1,6 +1,6 @@
 ---
 name: animacion_nijima
-description: Genera videos cortos verticales (10–30 s) con animación 3D chibi suave ALTA CALIDAD estilo reels de Instagram — cabeza esférica sombreada por normales, pelo casco con mechón, torso negro redondeado, habitación minimalista y subtítulos bold con caja roja — render directo 720×1280 con supersampling 2× (nada pixelado/borroso), voz en español sincronizada por palabra y entrega por link raw. Invócala como /animacion_nijima cuando pidan una animación «tipo Instagram/reel», «chibi 3D», «estilo HD» o «esas capturas». NO uses las recetas 2D de 540×960 de otras skills para este estilo: se ve mala.
+description: Genera videos cortos verticales (10–30 s) con animación 3D chibi suave ALTA CALIDAD estilo reels de Instagram — cabeza esférica sombreada por normales, pelo casco con mechón, torso negro redondeado, habitación minimalista y subtítulos bold con caja roja — render directo 720×1280 con supersampling 2× (nada pixelado/borroso), voz en español sincronizada por palabra y entrega por link raw. Por defecto cambia de escena cada 6 s y superpone tres imágenes web del tema que cambian cada 5 s. Invócala como /animacion_nijima cuando pidan una animación «tipo Instagram/reel», «chibi 3D», «estilo HD» o «esas capturas». NO uses las recetas 2D de 540×960 de otras skills para este estilo: se ve mala.
 ---
 
 # /animacion_nijima — Animación 3D chibi suave (estilo reel, calidad HD)
@@ -14,18 +14,21 @@ Si saltas alguna, el video se verá peor que los ejemplos. El usuario nota la di
 1. **Render DIRECTO a 720×1280 con supersampling 2× y LANCZOS al bajar.** Prohibido renderizar a 540×960 y hacer upscale (eso se ve blando/pixelado — es exactamente el fallo que el usuario rechazó en otro chat).
 2. **Sombreado real:** cabeza = esfera sombreada por normales con numpy (luz difusa + especular + alisado de borde), torso con degradado diagonal, brazos en cápsula con contorno y luz. Nada de círculos/rectángulos planos de PIL.
 3. **Empieza COPIANDO un render de ejemplo** (`scripts/render_chibi_3d.py` o `scripts/render_ejemplo_nube_sol.py`) y adapta solo `TL`, paleta y escena. **Nunca reescribas el render desde cero** — los ejemplos ya tienen resueltos sombras, capas, rigs y bugs.
-4. **Loop de revisión obligatorio:** renderiza → mira **mínimo 4 frames clave ampliados** (recorta con `read_file` a ×2: inicio/acción/clímax/final) → corrige → re-renderiza. 2–3 vueltas es normal. Sin esta fase los bugs (ojos en el pelo, personaje flotando) pasan al video final.
+4. **Loop de revisión obligatorio:** renderiza → recorta y amplía a ×2 en `/tmp` **mínimo 4 frames clave** (inicio/acción/clímax/final) y míralos con `read_file` → corrige → re-renderiza. 2–3 vueltas es normal. Sin esta fase los bugs (ojos en el pelo, personaje flotando) pasan al video final.
 5. **Voz:** mide la actividad real del wav; `atempo` **objetivo ≤ 1,30, nunca > 1,35**. El TTS varía entre muestras (1,8–2,2 palabras/s): si sale lento, **regenera el mismo texto** hasta conseguir muestra buena.
 6. **Subtítulos estilo reel:** bold MAYÚSCULAS, contorno negro grueso, **caja roja** en la palabra clave (`"hl"` en timings.json), `--text-y 1000` (sobre la manta, nunca tapa la cara), `\n` para partir líneas largas.
-7. **Verifica el MP4 final:** duración exacta, 720×1280, y extrae 2–3 frames **del MP4** con `-ss <t> -i archivo` (**el `-ss` va DESPUÉS de `-i`**: con `-ss` antes cae al keyframe anterior y mienten los frames). Mira subtítulo + escena ya codificados.
-8. **Entrega** por el flujo de `Skill Universal/`: carpeta + zip sin MP4 → sube el MP4 para el link raw → al confirmar la descarga, `git rm` del MP4.
+7. **Verifica el MP4 final:** duración exacta, 720×1280, 24 fps y frames **del MP4** con `-i archivo -ss <t>` (el `-ss` va DESPUÉS de `-i`). Revisa los frames de ambos lados de cada corte y cambio de fotografías, además de subtítulos y escena ya codificados.
+8. **Entrega** por el flujo de `Skill Universal/`: carpeta + zip sin MP4 → sube el MP4 para el link raw → al confirmar la descarga, `git rm` del MP4, salvo que el usuario lo quiera conservar como ejemplo.
+9. **Escenas y movimiento:** cambia de escena cada 6 s (6, 12, 18…) y mantén movimientos naturales pertinentes al tema en cada escena. El tramo final puede durar menos de 6 s.
+10. **Tres imágenes referenciales:** sobre el video terminado, coloca tres fotos web del tema siguiendo `referencia/imagenes_superpuesta_oficial.png`. Cambia las tres por otras distintas cada 5 s, independientemente de los cortes de escena. Conserva fuentes y licencias. Estas reglas son por defecto, salvo indicación explícita distinta del usuario.
 
 ## 📸 Referencia visual — MIRA ESTAS IMÁGENES ANTES DE ANIMAR
 
-Abre con `read_file` las dos capturas de esta carpeta y déjalas como guion visual (paleta, proporciones, caras, subtítulos):
+Abre con `read_file` las dos capturas y el PNG oficial de esta carpeta. Usa las capturas como guion visual (paleta, proporciones, caras, subtítulos) y el PNG para la fila de fotos:
 
 - `referencia/Screenshot_2026-12-08-10-17-40-967_com.instagram.android.jpg`
 - `referencia/Screenshot_2026-12-08-10-17-49-569_com.instagram.android.jpg`
+- `referencia/imagenes_superpuesta_oficial.png` — disposición oficial de las tres fotografías pequeñas.
 
 Claves: chibi de **cabeza esférica grande** con pelo castaño tipo casco y mechón, ojos negros grandes con brillo, torso negro redondeado, brazos delgados de piel, **sombreado suave tipo Blender** (luz cálida desde arriba-izquierda, brillo especular), pared azul + cama con manta morada + piso de madera + mesita con reloj, subtítulos bold con caja roja.
 
@@ -35,10 +38,26 @@ Claves: chibi de **cabeza esférica grande** con pelo castaño tipo casco y mech
 |---|---|
 | `scripts/render_chibi_3d.py` | Render ejemplo A («Cansado de dormir»): alarma, sobresalto, bostezo, cabeceos, siesta con Zzz, manta por capas |
 | `scripts/render_ejemplo_nube_sol.py` | Render ejemplo B («No es flojera»): boca `sad` + cejas `sad`, encorvado, **nube/lluvia/sol** que se abre con la palabra clave |
-| `scripts/overlay_subs_reel.py` | Subtítulos estilo reel con resaltado rojo (`hl`) |
+| `scripts/overlay_subs_reel.py` | Subtítulos estilo reel original con resaltado rojo (`hl`); conservado |
+| `scripts/overlay_subs_reel_hd.py` | Variante compatible que alinea con precisión la caja roja y permite render paralelo |
+| `scripts/cronologia_video.py` | Planifica por separado los cortes de 6 s y los cambios de fotos de 5 s |
+| `scripts/agregar_imagenes_referenciales.py` | Añade los grupos de tres fotos después de terminar el video base |
 | `referencia/*.jpg` | Las 2 capturas de Instagram que definen el estilo |
+| `referencia/imagenes_superpuesta_oficial.png` | Referencia exacta para posición y tamaño de las imágenes |
+| `tests/` | Pruebas de cronología, fotos, subtítulos y referencia oficial |
+
+El paquete `animacion_nijima.zip` contiene esta carpeta completa, incluidos los renders y capturas originales; mantenerlo sincronizado cuando se actualice la skill. Los proyectos de ejemplo permanecen por separado en el repositorio.
 
 Los renders comparten: fondo pre-renderizado y cacheado, esfera por normales, pelo con fleco ondulado y laterales afilados, torso con cadera que nunca asoma bajo la manta, brazos en cápsula, manta en 2 capas (el doblez se dibuja DESPUÉS del personaje), supersampling 2× + LANCZOS.
+
+## Composición nueva sin perder el estilo
+
+- La **escena chibi animada** cambia a 6, 12, 18… s; planificar gestos, pasos, respiración, miradas u otros movimientos naturales en cada plano. Para 20 s: `0–6`, `6–12`, `12–18`, `18–20`.
+- Las fotos cambian a 5, 10, 15… s con su propio reloj. Para 10 s son dos grupos de tres imágenes distintas; para 20 s son cuatro grupos. El último grupo puede ser más corto.
+- En una fila arriba, **imagen 1 grande a la izquierda, imagen 2 mediana al centro, imagen 3 pequeña a la derecha**, alineadas por abajo; de derecha a izquierda crecen. En 720×1280 los rectángulos `(x,y,ancho,alto)` son `(14,62,268,180)`, `(306,108,196,134)` y `(532,130,158,112)`, todos con base `y=242` y borde fino. No tapar caras, acción ni subtítulos.
+- Buscar fotos relacionadas con el tema/narración, comprobar página exacta y licencia, guardar archivos y documentar autor si aparece. Cada grupo cambia las tres fotos, sin reordenar las mismas. Si no hay fuentes con derechos claros, pedir material o permiso.
+- `python3 animacion_nijima/scripts/cronologia_video.py --duracion 20` da los límites de escena y de fotos en segundos y frames. El montaje es una pasada al final y no cambia la coreografía, la voz ni los subtítulos; consultar `Skill Universal/pipeline-produccion.md` §2 y §5 para fuentes, manifiesto y montaje.
+- Los ayudantes de cronología, montaje y subtítulos HD son copias idénticas de los de `Skill Universal/scripts/`; si se mejoran, mantener ambos conjuntos sincronizados. Los renders y subtítulos originales quedan intactos.
 
 ## Cuándo se usa
 
@@ -64,28 +83,34 @@ Gancho <10 palabras que contradice una creencia → remate que enseña → térm
 
 ```python
 import wave, contextlib, numpy as np
+DUR = 10.0  # reemplazar por la duración pedida
 with contextlib.closing(wave.open("voz.wav")) as w:
+    assert w.getnchannels() == 1 and w.getsampwidth() == 2  # PCM mono de 16 bits
     fr = w.getframerate(); dur_raw = w.getnframes()/fr
     data = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(float)
 win = int(fr*0.05)
 env = np.abs(data[:len(data)//win*win].reshape(-1, win)).max(axis=1)
 act = np.where(env > 300)[0]
+if not len(act):
+    raise ValueError("No se detectó voz")
 t0 = act[0]*0.05
 act_dur = (act[-1]+1)*0.05 - t0
-atempo = act_dur / (DUR - 0.8)
+atempo = max(1.0, act_dur / (DUR - 0.8))
+delay = max(0, round(400 - 1000 * t0 / atempo))
+print(f"DUR={DUR} SPEED={atempo:.6f} DELAY={delay} ms; actividad={act_dur:.2f} s")
 ```
 
 3. `atempo` ≤ 1,30 objetivo; **> 1,35 → no sirve** (recorta guion o regenera). Guarda la muestra buena antes de probar otra (`cp voz.wav voz_bueno.wav`; si la nueva es peor, restaura y **borra** el duplicado antes de commitear).
-4. `adelay = 400 − t0×1000` ms en el encode (compensa el silencio inicial).
+4. Si la voz se acelera con `SPEED`, calcula `DELAY = max(0, round(400 − 1000 × t0 / SPEED))` ms. Define `DUR`, `SPEED` y `DELAY` en el shell con los resultados medidos para el encode de §7. Regenera las marcas de tiempo con `asetpts` antes y después de `adelay` y comprueba la actividad del audio final.
 
 ### 4. Timings y coreografía
 
-`timings.json` por fracciones de palabra: `start = 0.4 + (DUR−0.8) × palabras_acum/total`; última frase termina en `DUR−0.4`. Sincroniza `TL` del render con las palabras exactas (clímax visual dentro de su frase). `subtitulos.srt` desde los mismos timings.
+`timings.json` se puede estimar inicialmente por fracciones de palabra: `start = 0.4 + (DUR−0.8) × palabras_acum/total`; última frase hasta `DUR−0.4`. Esta fórmula es aproximada: escuchar la voz y comprobar y corregir las marcas antes de afirmar sincronía palabra por palabra. Sincroniza `TL` del render con las palabras reales (clímax visual dentro de su frase) y genera `subtitulos.srt` desde los mismos timings corregidos. Planifica por separado los cortes de escena de 6 s y los cambios de fotos de 5 s; no muevas uno para coincidir con el otro.
 
 ### 5. Render (copia un ejemplo y adapta `TL`)
 
 - Directo 720×1280 @24 fps, SS 2× + LANCZOS. 10 s = 240 frames en `/tmp/frames_<tema>` (nunca al repo).
-- `TL` dicta la coreografía con `seg()/smooth()` (ver ejemplos).
+- `TL` dicta la coreografía con `seg()/smooth()` (ver ejemplos). Cada escena debe verse distinta a 6, 12, 18… s, con movimiento relacionado con la narración; las fotos cambian en sus propios intervalos de 5 s.
 - **Bugs ya resueltos — no los reintroduzcas:**
   1. Coordenadas de la cara: **siempre `cy + …` / `cx + …`** (bug real: ojos y boca dibujados sobre el pelo).
   2. Cadera: recorta con `min(…, 1088*SS)` para que no asome bajo la manta.
@@ -95,34 +120,69 @@ atempo = act_dur / (DUR - 0.8)
 ### 6. Subtítulos
 
 ```bash
-python3 overlay_subs_reel.py --in /tmp/frames_<tema> --out /tmp/frames_<tema>_sub \
-    --timings timings.json --fps 24 --text-y 1000 --font-size 58
+python3 animacion_nijima/scripts/overlay_subs_reel_hd.py --in /tmp/frames_<tema> --out /tmp/frames_<tema>_sub \
+    --timings timings.json --fps 24 --text-y 1000 --font-size 58 --workers 2
 ```
 
-### 7. Encode
+También se conserva el renderizador original `animacion_nijima/scripts/overlay_subs_reel.py`: acepta los mismos argumentos salvo `--workers`. Su caja roja se mide aproximadamente, así que revisar su alineación si se utiliza. Ambas opciones guardan los frames de salida en `/tmp`.
+
+### 7. Encode del video base y superposición de fotografías
+
+Primero terminar el video base con voz y subtítulos; todavía sin las fotos:
 
 ```bash
-$FF -y -framerate 24 -i /tmp/frames_<tema>_sub/frame_%04d.png -i voz.wav \
-  -filter_complex "[0:v]scale=720:1280:flags=lanczos,fps=24[v];[1:a]atempo=$SPEED,adelay=${DELAY}|${DELAY},apad,atrim=0:$DUR,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100[a]" \
-  -map "[v]" -map "[a]" -c:v libx264 -pix_fmt yuv420p -preset medium -crf 20 \
-  -c:a aac -b:a 160k -t $DUR -movflags +faststart <tema>.mp4
+"$FF" -y -framerate 24 -start_number 0 -i /tmp/frames_<tema>_sub/frame_%04d.png -i voz.wav \
+  -filter_complex "[0:v]fps=24,format=yuv420p[v];[1:a]atempo=$SPEED,asetpts=N/SR/TB,adelay=${DELAY}:all=1,asetpts=N/SR/TB,apad,atrim=0:$DUR,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,asetpts=N/SR/TB[a]" \
+  -map "[v]" -map "[a]" -c:v libx264 -pix_fmt yuv420p -preset medium -crf 17 \
+  -c:a aac -b:a 160k -t "$DUR" -movflags +faststart /tmp/<tema>_base.mp4
 ```
 
-Verifica: `Duration: 00:00:10.00`, 720×1280 y mira frames extraídos **del MP4 final** (`-ss <t> -i`, seek exacto).
+Buscar y guardar tres fotografías por cada tramo de 5 s; crear `video-<tema>/referencias.json` con duración, grupos, archivos, URL y licencia. Las rutas se resuelven respecto del propio manifiesto. Ejemplo para 10 s: sustituir **todos** los archivos, URLs y licencias por los reales.
+
+```json
+{
+  "duracion": 10,
+  "grupos": [
+    {"imagenes": [
+      {"archivo": "referencias/01.jpg", "url": "https://fuente.ejemplo/01", "licencia": "verificada"},
+      {"archivo": "referencias/02.jpg", "url": "https://fuente.ejemplo/02", "licencia": "verificada"},
+      {"archivo": "referencias/03.jpg", "url": "https://fuente.ejemplo/03", "licencia": "verificada"}
+    ]},
+    {"imagenes": [
+      {"archivo": "referencias/04.jpg", "url": "https://fuente.ejemplo/04", "licencia": "verificada"},
+      {"archivo": "referencias/05.jpg", "url": "https://fuente.ejemplo/05", "licencia": "verificada"},
+      {"archivo": "referencias/06.jpg", "url": "https://fuente.ejemplo/06", "licencia": "verificada"}
+    ]}
+  ]
+}
+```
+
+El formato completo también está en `Skill Universal/pipeline-produccion.md` §2. Después superponer las imágenes en una pasada:
+
+```bash
+python3 animacion_nijima/scripts/agregar_imagenes_referenciales.py \
+  --manifiesto video-<tema>/referencias.json --video /tmp/<tema>_base.mp4 \
+  --salida video-<tema>/<tema>.mp4 --paneles /tmp/paneles_<tema>
+```
+
+Los paneles son transparentes fuera de los tres recuadros; el audio AAC se conserva. Verificar la duración exacta, 720×1280 y 24 fps. Extraer frames **del MP4 final** usando `-i archivo -ss <t>`, y comparar antes y después de cada cambio de fotos (en 5 s: frames 119/120) y corte de escena (en 6 s: 143/144). Mirar imágenes, personajes, subtítulos y audio ya codificados.
 
 ### 8. Entrega (ver `Skill Universal/`)
 
-Carpeta + zip sin MP4 → sube el MP4 (solo el archivo) → links raw (zip, carpeta, MP4) + `present_file` → al confirmar el usuario que lo descargó, `gitrm` del MP4 (salvo «guárdalo como ejemplo»). El preview del sandbox **no le llega al usuario**: el link raw es el canal que funciona.
+Carpeta + zip sin MP4 → sube el MP4 (solo el archivo) → links raw (zip, carpeta, MP4) + `present_file` → al confirmar el usuario que lo descargó, `git rm` del MP4 (salvo «guárdalo como ejemplo»). El preview del sandbox **no le llega al usuario**: el link raw es el canal que funciona.
 
 ## Definition of done (checklist antes de entregar)
 
-- [ ] Miré las 2 imágenes de `referencia/` antes de animar
+- [ ] Miré las 2 capturas de estilo y `referencia/imagenes_superpuesta_oficial.png` antes de animar
+- [ ] Escenas distintas cada 6 s con movimientos naturales; último tramo parcial si corresponde
+- [ ] Tres fotografías referenciales simultáneas de mayor a menor, con fuente y licencia, cambian las tres cada 5 s
 - [ ] Render copiado de un ejemplo (no desde cero), directo 720×1280 con SS 2×
 - [ ] `atempo` ≤ 1,35 (ideal ≤ 1,30) y voz con buena actividad
 - [ ] `TL` sincronizado con `timings.json` (clímax en su palabra)
 - [ ] ≥ 4 frames clave mirados **ampliados ×2** y corregidos (2–3 vueltas)
 - [ ] Subtítulos con caja roja en la palabra clave, `--text-y 1000`
-- [ ] MP4 verificado (duración exacta + frames extraídos del MP4 con seek exacto)
+- [ ] Fotos añadidas al video base en una pasada final; audio preservado
+- [ ] MP4 verificado (duración exacta + frames anteriores y posteriores a cambios de 5 y 6 s)
 - [ ] Entrega por flujo raw-link + recordatorio de eliminar el MP4
 
 ## Ejemplos canónicos (estudia sus scripts)

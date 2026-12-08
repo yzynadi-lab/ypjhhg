@@ -1,0 +1,14 @@
+{
+  "duracion_segundos": 10,
+  "fps": 24,
+  "resolucion": [720, 1280],
+  "referencia_disposicion": "imagenes_superpuesta_oficial.png",
+  "superposiciones": [
+    {"inicio": 0, "fin": 5, "grupo": 1, "imagenes": ["01-hombre-gato-pexels.jpg", "02-caricia-unsplash.jpg", "03-gato-blanco-pexels.jpg"]},
+    {"inicio": 5, "fin": 10, "grupo": 2, "imagenes": ["04-caricia-suelo-unsplash.jpg", "05-gato-manos-pexels.jpg", "06-caricia-nariz-unsplash.jpg"]}
+  ],
+  "escenas": [
+    {"inicio": 0, "fin": 5, "accion": "Primera habitación: el hombre acaricia al gato de pelaje miel; el gato dorado está cerca."},
+    {"inicio": 5, "fin": 10, "accion": "Segunda habitación: el hombre acaricia al gato dorado; el gato miel está cerca."}
+  ]
+}

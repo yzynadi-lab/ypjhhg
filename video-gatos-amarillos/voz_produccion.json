@@ -1,0 +1,22 @@
+{
+  "descripcion": "Voz sintética del guion completo; actividad medida en ventanas de 25 ms con umbral 300/32768.",
+  "cruda": {
+    "sample_rate": 44100,
+    "channels": 1,
+    "duration": 11.296508,
+    "activity_start": 0.175,
+    "activity_end": 11.1,
+    "threshold": 300
+  },
+  "atempo": 1.19,
+  "demora_ms": 250,
+  "procesada": {
+    "sample_rate": 44100,
+    "channels": 1,
+    "duration": 10.0,
+    "activity_start": 0.4,
+    "activity_end": 9.625,
+    "threshold": 300
+  },
+  "filtro": "atempo=1.19,asetpts=N/SR/TB,adelay=250:all=1,asetpts=N/SR/TB,apad,atrim=0:10,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,asetpts=N/SR/TB"
+}

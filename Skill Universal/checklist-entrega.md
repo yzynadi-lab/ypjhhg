@@ -1,36 +1,41 @@
-# Checklist de entrega (marcar todo antes de responder)
+# Checklist de entrega
 
-## Guion
-- [ ] Gancho <10 palabras que contradice una creencia, en la primera frase
-- [ ] Remate que enseña cada 8–10 s; cadena de preguntas; término a repetir definido
-- [ ] Final vuelve al gancho (visible) + cierre «Mándaselo a quien…»
-- [ ] Conteo de palabras acorde a la duración (~3,4/s ya acelerada; 10 s≈34, 15 s≈50, 30 s≈100)
-- [ ] Autoevaluación 1–10 escrita en `guion.md` (nada por debajo de 9 sin reescribir)
-- [ ] Datos con fuente citada y fecha de corte; sin cifras dudosas; sin anunciar («Dato curioso» fuera)
-- [ ] `momentos.json` con un momento por idea, palabra exacta, protagonista que cambia de estado
+Estas son las reglas por defecto. Si el usuario pide explícitamente otra cadencia, disposición o formato, registrar y aplicar esa excepción.
 
-## Animación
-- [ ] Render directo 720×1280 (estándar 2ª generación; sin upscale blando)
-- [ ] Frames clave mirados con `read_file` (inicio / mitad / clímax / cruce / final): nada tapado, cortado ni flotando; en vuelo: ala distinguible de la cola y patas replegadas
-- [ ] Pies/cascos apoyados en el suelo en los frames de contacto; sombras suaves bajo los personajes
-- [ ] Cada movimiento es lo que esa cosa hace en la vida real en ese momento (nada de adorno que no tiene que ver)
-- [ ] El clímax visual (salto, caza, encuentro) cae dentro de la ventana de su frase en `timings.json`
+## Guion y planificación
+- [ ] Gancho de menos de 10 palabras que contradiga una creencia; remate, cadena de preguntas, término memorable y cierre que vuelve al gancho
+- [ ] Guion autoevaluado al menos 9 en `guion.md`; datos verdaderos con fuente y fecha, sin afirmaciones dudosas
+- [ ] Guion, duración y `momentos.json` escritos, con una idea y palabra de disparo por momento
+- [ ] Cortes de escena cada 6 s: 6, 12, 18… solo si son anteriores al final; último tramo parcial si corresponde
+- [ ] Cambios de **las tres fotos** cada 5 s: 5, 10, 15… independientemente de las escenas
+- [ ] Momentos de acciones sincronizados con palabras del guion y movimientos planificados en cada escena
 
-## Voz y subtítulos
-- [ ] Voz generada con `voice_id` elegido en este chat (`add_voice` si es chat nuevo)
-- [ ] Duración cruda **y actividad real** medidas (sin contar silencios del wav); `atempo` ≤ ~1,30 (si pasa de ~1,35, guion recortado y voz regenerada)
-- [ ] `timings.json` + `subtitulos.srt` generados desde la duración real; última frase hasta DUR−0,3
-- [ ] Subtítulos quemados con `--text-y` debajo de los pies; ninguna línea cortada en los bordes
+## Imágenes referenciales
+- [ ] Abierta `imagenes_superpuesta_oficial.png`: 3 rectángulos horizontales arriba, grandes a pequeños de izquierda a derecha, alineados por abajo
+- [ ] Tres fotos web relevantes al tema y a lo narrado en cada intervalo; las tres del grupo siguiente son diferentes de las tres anteriores
+- [ ] Fotografías legibles, sin marcas de agua, fuente exacta, licencia verificada, autor si aparece y fecha documentados en `fuentes.md`
+- [ ] `referencias.json` correcto: `ceil(duración/5)` grupos de 3, rutas existentes, URLs y licencias; último grupo parcial cuando corresponda
+- [ ] Fotos recortadas sin deformarse, borde fino y exterior transparente; personajes y subtítulos no tapados
 
-## Encode y verificación
-- [ ] MP4: duración exacta pedida, 720×1280, 24 fps, audio AAC (verificado con ffmpeg -i)
-- [ ] Frames extraídos **del MP4 final** mirados: subtítulo legible, escena correcta, nada tapado
+## Animación y voz
+- [ ] Render directo 720×1280 @24 fps, nunca upscale desde 540×960; en Nijima: 2× + LANCZOS y render adaptado de un ejemplo
+- [ ] Escenas diferentes cada 6 s, con movimientos naturales y relevantes; las fotos no reemplazan a la animación
+- [ ] Al menos cuatro frames clave ampliados ×2 revisados; correcciones y re-render (2–3 vueltas); pies apoyados, sombras suaves y nada tapa las caras
+- [ ] Si hay vuelo, alas distinguibles de cola y patas replegadas; el clímax visual cae en la frase correspondiente
+- [ ] Voz registrada en este chat, duración y actividad real medidas; `atempo` objetivo ≤1,30 y nunca >1,35
+- [ ] `timings.json` y SRT comprobados y ajustados con la voz (el reparto proporcional es solo una estimación); líneas legibles y sin cortar
+- [ ] Para Nijima, mayúsculas bold, contorno negro y caja roja en `hl`, `--text-y 1000`; para otros estilos, texto debajo de los personajes
+
+## Montaje final y verificación
+- [ ] Video base terminado con voz/subtítulos; las tres fotos se añaden después sin perder audio
+- [ ] MP4 final de duración exacta, 720×1280, 24 fps, H.264/yuv420p y AAC verificados
+- [ ] Frames del MP4 final, con `-ss` después de `-i`, revisados en inicio, final y a ambos lados de cada corte (6 s: 143/144) y cambio de fotos (5 s: 119/120)
+- [ ] Las tres fotos están siempre presentes y cambian efectivamente; posiciones, acciones, subtítulos y audio correctos
+- [ ] Frames y paneles solo en `/tmp`; ningún `__pycache__` ni temporal en el repositorio
 
 ## Entrega descargable
-- [ ] Carpeta `video-<tema>/` completa (guion, momentos, script, voz, srt, timings) y `.zip` en la raíz (sin `__pycache__` y **sin el MP4**)
-- [ ] **MP4 subido a la carpeta en git** (solo el archivo) para el link raw de descarga — pendiente de eliminar cuando el usuario confirme (salvo «guárdalo como ejemplo»)
-- [ ] `git fetch` antes del push; si el remoto avanzó, rebase (nunca force-push)
-- [ ] Commit + push **solo a la rama de trabajo**; zip y MP4 verificados en GitHub con `gh api …/contents/…` (size > 0)
-- [ ] Links raw entregados: zip, carpeta y **MP4 (descarga)** (el visor no descarga .zip: no alcanza con `present_file`)
-- [ ] MP4 presentado con `present_file` para preview en el visor
-- [ ] Mensaje de entrega con: título, duración, qué se ve por escena, specs verificadas, links y **recordatorio de eliminar el MP4 tras la descarga confirmada**
+- [ ] Carpeta y ZIP de producción completos, con fuentes y referencias; ZIP sin MP4 ni cachés
+- [ ] MP4 subido temporalmente para el enlace raw; no retirarlo hasta confirmar descarga, salvo petición de conservarlo como ejemplo
+- [ ] `git fetch` antes del push; rebase si el remoto avanzó, nunca force-push; trabajar solo en la rama asignada
+- [ ] ZIP y MP4 verificados mediante `gh api`, links raw entregados y MP4 abierto con `present_file`
+- [ ] Mensaje con duración, enlace y recordatorio de eliminar el MP4 después de la descarga confirmada

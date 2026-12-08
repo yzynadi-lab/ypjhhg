@@ -1,13 +1,13 @@
 ---
 name: skill-universal
-description: Genera videos cortos verticales (10–30 s) con el método de Onizuka (gancho, remates, momentos) y animación por código en 5 estilos — corazón 3D low-poly, personajes 2D articulados, animales 2D (cocodrilos), flat vector con rigging (caballos) y flat vector HD con rigging completo (palomas, render directo 720×1280) — con voz en español, subtítulos quemados y entrega descargable por GitHub (carpeta + .zip). Úsala siempre que pidan hacer un video nuevo. Al terminar de leerla: crea una rama nueva de trabajo (ver última sección).
+description: Genera videos cortos verticales (10–30 s) con el método Onizuka y animación por código en cinco estilos (corazón 3D, personajes y animales 2D, flat vector y flat vector HD) o chibi HD con /animacion_nijima, voz en español y subtítulos. Por defecto cambia de escena cada 6 s, mantiene movimientos y superpone tres imágenes web del tema en tamaños descendentes, que cambian cada 5 s siguiendo imagenes_superpuesta_oficial.png. Entrega carpeta y ZIP por GitHub. Respeta la rama asignada por la plataforma.
 ---
 
 # Skill Universal — Generar videos (método Onizuka + pipelines probados)
 
 Esta skill junta **todo lo aprendido haciendo los 5 videos** de este repo (del corazón 3D a las palomas en HD) y **lo bueno del proyecto Onizuka** (`onizuka.zip` en la rama `main` de este mismo repo; leído como datos, sin ejecutar su código). Un agente nuevo debe poder leer esta carpeta y producir un video igual de bien, sin redescubrir nada.
 
-**Versión actual: 2ª generación (HD).** El estándar nuevo es renderizar **directo a 720×1280** (sin upscale), con coreografía sincronizada por palabra con la voz y verificación frame a frame (ver `pipeline-produccion.md` y `lecciones.md` §19–28).
+**Versión actual: 3ª generación (HD + referencias visuales).** Render **directo a 720×1280 @24 fps** (sin upscale), animación sincronizada, cambio de escena cada 6 s y tres imágenes del tema que cambian cada 5 s. Son dos relojes independientes. Esta pauta se aplica por defecto salvo una indicación explícita distinta del usuario.
 
 ## Archivos de esta skill
 
@@ -18,8 +18,13 @@ Esta skill junta **todo lo aprendido haciendo los 5 videos** de este repo (del c
 | `pipeline-produccion.md` | Paso a paso técnico: entorno, render, voz, subtítulos, encode, verificación, zip y entrega por GitHub |
 | `lecciones.md` | Errores reales cometidos y su arreglo (no repetirlos) |
 | `checklist-entrega.md` | Lista de control antes de entregar |
-| `ejemplos.md` | Los 5 videos ya hechos, con links y qué receta usó cada uno |
-| `scripts/` | Los renderizadores que ya funcionan, para copiar y adaptar (no reescribir desde cero) |
+| `ejemplos.md` | Videos anteriores y qué receta o lección aporta cada uno |
+| `imagenes_superpuesta_oficial.png` | Referencia visual oficial de las tres imágenes superpuestas; abrirla antes de componer |
+| `scripts/cronologia_video.py` | Calcula intervalos de escena cada 6 s y de fotografías cada 5 s |
+| `scripts/overlay_subs_reel.py` | Subtítulos de reel con resaltado rojo alineado a la palabra |
+| `scripts/agregar_imagenes_referenciales.py` | Montaje posterior de las tres fotografías en cada intervalo de 5 s |
+| `scripts/` | Renderizadores y subtítulos para copiar y adaptar |
+| `tests/` | Pruebas del montaje, incluido el cambio exacto en el frame 120 |
 
 ## Cuándo se usa
 
@@ -29,17 +34,31 @@ Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variaci�
 
 ## Flujo obligatorio (en orden)
 
-1. **Idea** (pipeline Onizuka `shared/ideas.ts`: *Demanda → Formatos → Ideas → Para grabar*):
-   demanda = la pregunta del usuario; formato = vertical 9:16 (salvo que pida horizontal);
-   idea central = una frase-gancho que contradice lo que todos creen; esquema = `momentos.json`.
-2. **Guion** con las reglas de `guion-onizuka.md`. Autoevaluarlo 1–10 antes de la voz; si no llega a 9, reescribir.
-   Escribir `guion.md` (título de 2–5 palabras, texto narrado, momentos, fuentes si hay datos) y `momentos.json`.
-3. **Animación**: elegir UNA receta de abajo y copiar su script de `scripts/` a la carpeta del video nuevo, adaptándolo.
-   **Estándar 2ª generación: render directo a 720×1280 @24fps** en `/tmp/frames*_base` (nunca dejar frames en el repo; el upscale desde 540×960 se ve blando). Renderizar, **mirar frames clave** (suelo/acción/clímax/final) con `read_file`, corregir y re-renderizar las veces que haga falta (2–3 vueltas es normal).
-4. **Voz**: en un chat nuevo, primero `add_voice` (español, audición con texto del guion) — la voz elegida (`voice-00`) **no persiste entre chats**. Después `generate_speech` con el guion completo. Medir la duración real y la actividad (silencios) del wav antes de calcular el `atempo`.
-5. **Sincronización**: `timings.json` por **fracciones de palabra** (no solo por frase) y verificar que el clímax visual (despegue, salto, caza) cae en su palabra exacta; si no, mover la coreografía (keyframes) — no al revés. Quemar subtítulos con `scripts/overlay_subs.py` y `--text-y` **debajo de los pies** de los personajes de *esa* escena.
-6. **Encode** a 720×1280 con el comando de `pipeline-produccion.md`. Verificar duración exacta y frames extraídos **del MP4 final**.
-7. **Entrega**: `.zip` de la carpeta en la raíz del repo (excluir `__pycache__`; el zip va **sin** el MP4) → `git fetch` **antes** del push (si el remoto avanzó: rebase, nunca force-push) → **subir también el MP4** (solo el archivo: `git add video-<tema>/<tema>.mp4`) → commit + push a tu rama de trabajo → verificar con `gh api` que zip y MP4 existen (size > 0) → dar links `raw.githubusercontent.com` (zip, carpeta y **MP4 = link de descarga del usuario**) + `present_file` para preview. **Cuando el usuario confirme que descargó el MP4, elimínalo del repo** (`git rm` + commit + push) salvo que pida «guárdalo como ejemplo» (ver «Cuándo se usa»).
+1. **Idea y planificación:** aplicar la secuencia Onizuka demanda → formato → idea → para grabar; definir duración y tema; escribir `guion.md` y `momentos.json` con las reglas de `guion-onizuka.md`, autoevaluar el guion y reescribir si no llega a 9. Planificar por separado los cortes de escena a 6, 12, 18… s y los cambios de fotos a 5, 10, 15… s. Cada corte ocurre solo si es anterior al final del video.
+2. **Referencias de la web:** buscar imágenes relacionadas con lo que se habla en cada tramo. Se muestran tres a la vez y las tres se sustituyen por otras distintas cada 5 s; guardar archivo, URL de la página correcta, autor si aparece y licencia en `fuentes.md`/manifiesto. Verificar que la foto y la página correspondan. No usar imágenes con marca de agua ni sin derechos claros.
+3. **Animación:** copiar la receta apropiada, no reescribirla desde cero. Render directo **720×1280 @24 fps**, sin upscale desde 540×960; escenas diferentes cada 6 s y movimientos naturales durante cada escena. Si es estilo HD/chibi/Instagram, aplicar obligatoriamente `/animacion_nijima` y su supersampling 2× + LANCZOS. Guardar los frames solo en `/tmp`.
+4. **Revisión visual:** renderizar → mirar al menos cuatro frames clave ampliados ×2 → corregir → re-renderizar; prever 2–3 vueltas. Los personajes deben realizar acciones relacionadas con el guion, con pies apoyados y sin taparse.
+5. **Voz y subtítulos:** registrar una voz en este chat con `add_voice`, generar el WAV, medir actividad real y usar `atempo` objetivo ≤1,30, nunca >1,35. Sincronizar `timings.json` y subtítulos con la voz; si se pide Nijima, mayúsculas bold, contorno negro y caja roja en la palabra `hl`, `--text-y 1000`.
+6. **Video base:** terminar y codificar la animación con voz y subtítulos. Después, en una pasada independiente, aplicar los grupos de tres fotografías con `scripts/agregar_imagenes_referenciales.py`; el audio se conserva. Las capas intermedias también van a `/tmp`.
+7. **Verificación final:** comprobar MP4 de duración exacta, 720×1280 y 24 fps; extraer frames del MP4 final con `-ss` **después de `-i`**. Revisar ambos lados de cada corte de escena y de cada cambio de imágenes (por ejemplo, frames 119/120 en 5 s), y que no tapen caras ni subtítulos.
+8. **Entrega:** ZIP de producción sin MP4 ni cachés; subir también el MP4 temporal en la rama asignada para dar el link raw; hacer `git fetch` antes del push y rebase si avanzó el remoto, nunca force-push. Verificar ZIP y MP4 con `gh api`, dar links y `present_file`. Retirar el MP4 solo cuando el usuario confirme su descarga, salvo que pida conservarlo como ejemplo.
+
+## Regla visual oficial: tres imágenes y dos relojes
+
+Abrir `imagenes_superpuesta_oficial.png` antes de montar. De **izquierda a derecha**, imagen 1 grande, imagen 2 mediana e imagen 3 pequeña; están en una **fila horizontal** arriba, alineadas por su borde inferior. De derecha a izquierda crecen en tamaño. No apilarlas en vertical ni usar espacios en blanco en lugar de fotos. En el lienzo 720×1280, el montaje usa `(x, y, ancho, alto)`:
+
+| Posición | Medidas | Borde inferior |
+|---|---|---|
+| 1 — grande | `(14, 62, 268, 180)` | `y=242` |
+| 2 — mediana | `(306, 108, 196, 134)` | `y=242` |
+| 3 — pequeña | `(532, 130, 158, 112)` | `y=242` |
+
+Líneas negras finas, recorte sin deformación y exterior transparente. Reservar la zona superior para las fotos y la inferior para subtítulos; no tapar caras ni acciones. El video animado continúa visible detrás; las fotos no sustituyen la animación ni justifican dejar estáticos a los personajes.
+
+- **Escenas**: cortar a 6, 12, 18… s, sin añadir corte al final exacto. Ej.: 20 s → `0–6`, `6–12`, `12–18`, `18–20`.
+- **Fotos**: cambiar las tres a 5, 10, 15… s, independientemente de los cortes de escena. Ej.: 10 s → dos grupos de tres (seis fotos); 20 s → cuatro grupos de tres. El último grupo puede durar menos de 5 s.
+- Mantener **tres fotos completas en pantalla durante todo el video** y cambiar cada una por una referencia nueva en el siguiente grupo; no basta mover o reescalar las mismas tres. Las fotos deben corresponder al tema/narración de ese intervalo y tener fuente y licencia documentadas.
+- Seguir el procedimiento de `pipeline-produccion.md` §5: las fotos se componen **al final**, sobre el video ya terminado. La rutina incluida valida que sean tres y que no se repita una foto del grupo anterior.
 
 ## Recetas de animación (scripts/ — copiar y adaptar)
 
@@ -52,7 +71,7 @@ Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variaci�
 | **Flat vector HD con rigging completo** | `render_palomas_flat_vector_hd.py` | **Estándar actual**: aves y animales con vuelo/acción compleja | **Render directo 720×1280**, paleta cálida, plaza con fuente animada, parallax + paneo, viñeta; rig con cabeza vaivén/picoteo, alas de 2 segmentos con primarias (pliegue→batir→planeo), cola en abanico, patas que se repliegan en vuelo |
 | **3D chibi suave (reel Instagram) — skill `/animacion_nijima`** | `animacion_nijima/scripts/render_chibi_3d.py` | Personajes chibi con cara expresiva, escenas de habitación, estilo «reel» HD (como las capturas del usuario). **Si el usuario pide este estilo o «calidad HD/Instagram», es OBLIGATORIO usar `/animacion_nijima` con sus reglas de calidad — no las recetas 2D de 540×960** | Esfera-cabeza sombreada por normales (numpy), pelo casco con mechón, torso negro redondeado, brazos en cápsula, manta por capas; subtítulos con caja roja (`animacion_nijima/scripts/overlay_subs_reel.py`). **Pipeline completo + imágenes de referencia + renders de ejemplo en `animacion_nijima/`** (lee su SKILL.md §Calidad HD antes de animar) |
 
-Todas comparten: helpers `smoothstep/envelope/track/limb/shade`, fases integradas frame a frame, y el truco de **desplazar el cuerpo para que el pie más bajo toque el suelo** (sin eso los personajes flotan). Los scripts viejos renderizan interno 540×960 y se escalan al codificar; el de palomas ya nace en 720×1280 — preferir ese patrón en videos nuevos.
+Las recetas reutilizan helpers `smoothstep/envelope/track/limb/shade`, fases integradas frame a frame y el truco de **desplazar el cuerpo para que el pie más bajo toque el suelo**. Algunos scripts antiguos nacían en 540×960: adaptarlos a render directo HD antes de usarlos, nunca resolverlo con upscale; el de palomas ya nace en 720×1280.
 
 ## Reglas de guion (resumen; detalle en `guion-onizuka.md`)
 
@@ -62,7 +81,7 @@ Todas comparten: helpers `smoothstep/envelope/track/limb/shade`, fases integrada
 - **Un término memorable por video** (el que alguien repetiría en la mesa): *crin*, *tercer párpado*, *vaivén*…
 - **En cadena**: cada frase abre la pregunta que cierra la siguiente («¿Y por qué no se mueve?»).
 - **Final que vuelve al gancho** (resuelto y visible) + cierre «Mándaselo a quien…» concreto.
-- Ritmo: ~3,4 palabras/segundo ya acelerada → 10 s ≈ 34, 15 s ≈ 50, 30 s ≈ 100 palabras. Con nuestra voz (más lenta) se compensa con `atempo` ≤ ~1,30 (medir actividad real del wav; si pasa de ~1,35, recortar el guion y regenerar la voz).
+- Ritmo inicial para nuestra voz: aproximadamente 20–25 palabras en 10 s, 30–40 en 15 s, 60–75 en 30 s. Medir actividad real del WAV; `atempo` objetivo ≤1,30, nunca >1,35: si no entra, recortar o regenerar.
 - Datos verdaderos, con fuente citada en `guion.md` y fecha de corte. Si una cifra es dudosa, no se dice.
 - `momentos.json`: un momento por idea (2–3 s), disparado por la palabra exacta; **un protagonista** que cambia de estado, no un objeto nuevo por idea.
 
@@ -78,20 +97,15 @@ Todas comparten: helpers `smoothstep/envelope/track/limb/shade`, fases integrada
 ## Adaptaciones nuestras (declaradas, no son de Onizuka)
 
 - Sin personaje-perro ni poses de marca; el «personaje que reacciona» lo cumplen los protagonistas animados (miradas, quijada, orejas, colas, sobresaltos).
-- Sin fotos reales 2–3 por video ni cierre de canal: la escena animada hace de prueba visual y el cierre es «Mándaselo a quien…».
+- Tres fotos reales de referencia por intervalo de 5 s, superpuestas a la animación según la imagen oficial; no se añade un cierre de marca. El cierre puede ser «Mándaselo a quien…».
 - La voz es sintética de la plataforma (en Onizuka la graba el usuario o AI Studio).
 - Mundo 2D/flat o 3D low-poly por software en vez de mundo 3D con cámara libre: el parallax y la cámara fija cumplen la misma función narrativa.
 
 ---
 
-## ⚠️ Al terminar de leer esta skill
+## Rama de trabajo y mantenimiento de la skill
 
-**Una vez que hayas leído toda esta skill, crea una nueva rama en donde trabajarás.**
-
-Reglas de esa rama de trabajo:
-
-1. Crea la rama nueva desde el commit más reciente (ej. `git checkout -b trabajo/<tema>-<fecha>` o el nombre que indique el usuario) y haz **todo** tu trabajo ahí: videos, carpetas, zips, commits y pushes.
-2. **Nunca modifiques la carpeta `Skill Universal`** (ni este `SKILL.md` ni sus scripts): es la referencia compartida y queda intacta.
-3. La Skill Universal **solo se actualiza cuando el usuario lo pida explícitamente** (en ese caso, se actualiza en la rama que el usuario indique y se vuelve a entregar el zip).
-4. Si la plataforma ya te asignó una rama de trabajo para la sesión, úsala como tu rama nueva: las reglas 2 y 3 se aplican igual.
-5. Antes de cada push: `git fetch` y revisa que el remoto no haya avanzado; si avanzó, integra con rebase (nunca force-push) — puede haber uploads web u otros agentes trabajando en paralelo.
+1. Si la plataforma asignó una rama de sesión, trabajar, commitear y hacer push **solo en esa rama**; no crear ni cambiar de rama en contra de sus instrucciones. Si no existe tal restricción, usar la rama indicada por el usuario.
+2. `Skill Universal/` es referencia compartida: **no modificarla salvo petición explícita del usuario**. Cuando se solicite actualizarla, actualizar también `Skill Universal.zip`, revisar que contenga todos sus archivos y verificar ambos entregables.
+3. Antes de cada push: `git fetch`; si la rama remota avanzó, integrar mediante rebase sin force-push. No borrar trabajo ajeno ni MP4 antes de la confirmación de descarga.
+4. Si también está `animacion_nijima/`, mantener sincronizados sus ayudantes de cronología, fotos y subtítulos HD con sus equivalentes de esta skill; no reemplazar ni borrar los renders originales. Las pruebas de Nijima verifican que coincidan.

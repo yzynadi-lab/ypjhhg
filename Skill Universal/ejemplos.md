@@ -1,5 +1,7 @@
 # Ejemplos: los videos ya hechos con esta skill
 
+Los cinco primeros ejemplos son históricos y pueden no cumplir las reglas actuales de fotos cada 5 s y escenas cada 6 s. No copiarlos sin adaptar su timeline.
+
 Rama de referencia: `arena/0d479fcb-ypjhhg` (los links raw siguen funcionando mientras exista la rama).
 
 | # | Título | Duración | Estilo / receta | Script | Carpeta |
@@ -32,3 +34,9 @@ Links directos (patrón: `https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/a
 - Personaje con poses (como el perro de Onizuka): guardián/niña que reacciona (señala, se sorprende) en momentos clave.
 - Serie con el mismo formato: «Tu <animal> no …: …» + término a repetir, 10–30 s por episodio.
 - Combinar recetas: animales flat vector + humanos articulados en la misma escena (el video 3 ya lo hace).
+
+## Referencias de la actualización
+
+- Si está presente en la rama, `video-caballos-duenos/` muestra 20 s con cortes a **6, 12 y 18 s**, 3D chibi, render directo con SS 2× y movimientos. Es anterior a la regla de superponer fotos.
+- Si está presente, `video-gatos-amarillos/` muestra dos grupos de tres fotos a **0–5 y 5–10 s**, con fuentes y un montaje posterior al video base. Ese encargo concreto cortaba también la escena a 5 s; para producciones nuevas la regla general de escena es **6 s**, salvo instrucción distinta.
+- La referencia que acompaña siempre a esta skill es `imagenes_superpuesta_oficial.png`. Para futuras producciones no se depende de que esos videos o sus MP4 temporales sigan disponibles: usar el script general `scripts/agregar_imagenes_referenciales.py` y el procedimiento actual.

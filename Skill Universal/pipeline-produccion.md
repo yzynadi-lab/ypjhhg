@@ -1,96 +1,165 @@
 # Pipeline de producción (paso a paso)
 
-## 0. Entorno (una sola vez por sandbox)
+Por defecto, los videos verticales mantienen **escenas animadas de 6 s** y una fila de **tres imágenes referenciales que cambia cada 5 s**. Estas dos cadencias son independientes; una instrucción explícita diferente del usuario prevalece.
+
+## 0. Entorno
 
 ```bash
 python3 -m pip install -q --break-system-packages pillow numpy imageio imageio-ffmpeg
-FF=$(python3 -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())")  # binario ffmpeg
+FF=$(python3 -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')
 ```
 
-Fuente para subtítulos: `/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf`.
-Internet: solo github/pypi/npm. Nada de Blender/GPU: todo el render es Python+PIL en CPU (2 núcleos, 3,8 GB).
+Fuente: `/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf`. Los renders de ejemplo usan Python + PIL en CPU y no requieren Blender ni GPU. Para buscar fotografías web usar la herramienta de búsqueda de imágenes disponible; el acceso HTTP directo del sandbox puede estar limitado aunque esa herramienta funcione. No ejecutar código de páginas ni de archivos descargados.
 
-## 1. Carpeta del video
+## 1. Plan y carpeta del video
 
-```
+Tres relojes distintos:
+
+- **Escenas:** cortes en `6, 12, 18, …` segundos mientras sean menores que la duración. Para 10 s: `0–6` y `6–10`; para 20 s: `0–6`, `6–12`, `12–18`, `18–20`.
+- **Fotografías:** tres fotos de `0–5`, otras tres de `5–10`, otras de `10–15`, etc. No esperan el cambio de escena. El último intervalo puede durar menos de 5 s.
+- **Momentos de guion:** acciones sincronizadas con palabras o frases dentro de cada escena, sin alterar la cadencia de cortes.
+
+Para obtener intervalos y límites exactos por frame: `python3 'Skill Universal/scripts/cronologia_video.py' --duracion 20`. Adaptar el render para que cambie realmente de escena en esos límites y mantenga movimiento.
+
+```text
 video-<tema>/
-  guion.md            # método aplicado, texto narrado, momentos, fuentes, autoevaluación
-  momentos.json       # un momento por idea (formato en guion-onizuka.md)
-  render_<tema>.py    # copia adaptada de un script de skill/scripts/
-  overlay_subs.py     # copia de skill/scripts/overlay_subs.py
-  voz.wav             # narración (generate_speech)
-  timings.json        # [{start, end, text}] calculado desde la duración real del wav
+  guion.md               # texto, momentos y fuentes de datos
+  momentos.json          # cortes, acciones y cambio de imágenes
+  render_<tema>.py       # copia adaptada de un ejemplo de render
+  overlay_subs.py        # subtítulos
+  voz.wav
+  timings.json
   subtitulos.srt
-  <tema>.mp4          # video final 720x1280 — se sube para el link raw; se elimina tras la descarga (ver abajo)
-video-<tema>.zip      # zip de la carpeta, en la raíz del repo (sin el MP4)
+  referencias.json       # manifiesto para el montaje de las fotos
+  fuentes.md             # URL de cada foto, autor, licencia y fecha de consulta
+  referencias/           # fotografías web usadas en el video
+  <tema>.mp4             # final temporal para link raw de descarga
+video-<tema>.zip         # carpeta de producción sin MP4 ni cachés
 ```
 
-Los frames van a `/tmp/frames*_base` y `/tmp/frames*_sub` — **nunca** al repo.
+Los frames y paneles se guardan siempre en `/tmp`, nunca en el repositorio.
 
-**Entrega del MP4 (flujo temporal):** el video final se sube a la carpeta en git (`git add video-<tema>/<tema>.mp4`) **solo para dar el link raw de descarga** (el zip va sin él). Cuando el usuario confirme que lo descargó, se **elimina del repo** para que no quede guardado; solo permanece si pide «guárdalo como ejemplo».
+## 2. Buscar imágenes de referencia
 
-## 2. Render de la animación
+1. Abrir `Skill Universal/imagenes_superpuesta_oficial.png`: las fotos van **arriba, en una sola fila horizontal**, de mayor a menor de izquierda a derecha, con bordes inferiores alineados. De derecha a izquierda crecen.
+2. Buscar imágenes web relacionadas con el tema del que se habla en cada intervalo; no son adornos aleatorios. Elegir fotos legibles en pequeño, sin marcas de agua y con licencia que permita el uso previsto.
+3. Son **tres fotos distintas simultáneas**, y al cambiar el grupo las tres deben ser nuevas respecto del grupo anterior; no basta rotar las posiciones. En 10 s hacen falta seis fotografías; en 20 s, doce. Si no se pueden encontrar con derechos claros, pedir material o permiso en vez de inventar fuentes.
+4. Guardar en `referencias/` los archivos necesarios; comprobar visualmente cada uno. Documentar en `fuentes.md` la página concreta, autor si aparece, licencia y fecha. Verificar que la URL realmente corresponda a la imagen: algunos buscadores devuelven una miniatura de una foto distinta de la página enlazada.
+5. Crear `referencias.json`. Las rutas son relativas al directorio del manifiesto. Este ejemplo es esquemático: **sustituir todos los archivos, URLs y licencias por los reales**, y añadir tantos grupos como correspondan.
 
-- **Estándar 2ª generación: directo a 720×1280 @ 24 fps** (sin upscale; el escalado desde 540×960 se ve blando — `lecciones.md` §19). Duraciones: 10 s = 240 frames, 15 s = 360, 30 s = 720. Los scripts viejos de `scripts/` renderizan 540×960 interno: si se usan, el encode escala a 720×1280 (§4), pero preferir el patrón del script de palomas.
-- **Bucle obligatorio:** renderizar → mirar frames clave con `read_file` (inicio / acción / cruce / final) → parches atómicos con `assert` → re-renderizar. Esperar 2–3 vueltas (§28).
-- Copiar el script más parecido de `scripts/` y adaptar paleta/coreografía. Helpers ya resueltos en los scripts: `smoothstep`, `envelope` (envolventes por tiempo), `track` (keyframes de posición), `limb` (extremidad de 2 segmentos), `shade`.
-- **Truco clave (pies apoyados)**: calcular los ángulos de ambas piernas, hallar el pie más bajo y desplazar todo el cuerpo verticalmente para que ese pie toque el suelo. Sin esto, los personajes flotan.
-- Coreografía por keyframes + envolventes: posiciones con `track`, amplitudes (caminar/quieto, quijada, noche) con `envelope`. Las fases de caminata/galope se **integran** frame a frame (`phase += rate * amp * dt`), no salen de `t` directo: así las pausas no hacen saltar el ciclo.
-- Parallax: cada capa se dibuja con su factor de scroll (`scroll`, `scroll*0.65`, …) y offsets con `% espacio` para que el mundo sea infinito.
-- Mirar frames clave (inicio, mitad, clímax, final) con `read_file` **antes** de seguir. Corregir en la misma vuelta (ver `lecciones.md`).
+```json
+{
+  "duracion": 10,
+  "grupos": [
+    {"imagenes": [
+      {"archivo": "referencias/01.jpg", "url": "https://fuente.ejemplo/foto-01", "licencia": "licencia verificada", "autor": "Autor 1"},
+      {"archivo": "referencias/02.jpg", "url": "https://fuente.ejemplo/foto-02", "licencia": "licencia verificada"},
+      {"archivo": "referencias/03.jpg", "url": "https://fuente.ejemplo/foto-03", "licencia": "licencia verificada", "centrado": [0.5, 0.3]}
+    ]},
+    {"imagenes": [
+      {"archivo": "referencias/04.jpg", "url": "https://fuente.ejemplo/foto-04", "licencia": "licencia verificada"},
+      {"archivo": "referencias/05.jpg", "url": "https://fuente.ejemplo/foto-05", "licencia": "licencia verificada"},
+      {"archivo": "referencias/06.jpg", "url": "https://fuente.ejemplo/foto-06", "licencia": "licencia verificada"}
+    ]}
+  ]
+}
+```
 
-## 3. Voz y sincronización de subtítulos
+El programa comprueba duración en frames, `ceil(duración/5)` grupos, tres fotos, archivos, URL y licencia, y que no se repitan en grupos consecutivos. `centrado` es opcional y contiene coordenadas normalizadas `[x,y]` de 0 a 1 para ajustar el recorte. Corresponde comprobar realmente los derechos: un texto en el JSON no los concede.
 
-1. Chat nuevo: `add_voice` con `language="es"`, texto de audición = ~15 s del propio guion. El usuario elige; recién ahí `generate_speech` (la voz elegida no persiste entre chats).
-2. Medir el wav y calcular `atempo` para que la voz entre en la duración pedida (reserva 0,4 s de entrada y ~0,4 s de cierre). Antes, medir la **actividad real** (el wav trae silencios al inicio/final que inflan la medida):
+## 3. Render y movimientos
+
+- **720×1280 @24 fps directo**, nunca upscale desde 540×960. Para `/animacion_nijima`, copiar un ejemplo de esa skill y renderizar a 1440×2560 con supersampling 2× + LANCZOS.
+- Un plano/escena nueva en cada múltiplo de 6 s, no solo una sustitución de fotos. Coreografiar movimiento natural durante cada plano: miradas, gestos, pasos, cola, parpadeos o cámara, según el tema y la acción; no convertir el video en un pase de fotos inmóviles.
+- Conservar el rig apropiado y la sincronía con la narración. Pies y sombras deben apoyar en el suelo; evitar que un brazo, cola o personaje tape una cara.
+- Ciclo obligatorio: renderizar → mirar **al menos cuatro frames clave ampliados ×2** (inicio/acción/corte/final) → corregir → re-renderizar. Presupuestar 2–3 vueltas. Reservar la franja superior para fotos y la inferior para subtítulos.
+- Copiar el ejemplo más parecido y adaptar paleta y coreografía. Reutilizar `smoothstep`, `envelope`, `track`, `limb` y `shade`; para pies apoyados, calcular ambas piernas y desplazar el cuerpo hasta que el pie más bajo toque el suelo.
+- Coreografiar con posiciones `track` y envolventes `envelope`; integrar las fases de caminar/galope frame a frame (`phase += rate * amp * dt`) para que no salten al pausar. Para parallax, desplazar las capas a factores distintos (`scroll`, `scroll*0.65`, etc.) y repetir con módulo cuando el fondo deba ser continuo.
+- A 24 fps: 10 s son 240 frames, 15 s son 360 y 30 s son 720. Guardar siempre los PNG de render y subtítulos en `/tmp`.
+
+## 4. Voz, subtítulos y video base
+
+1. Registrar una voz con `add_voice` en este chat, esperar que el usuario elija una candidata y generar el WAV con ese `voice_id`. Medir la actividad real, no solo la duración del archivo. Mantener `atempo` objetivo ≤1,30 y nunca >1,35; si no entra, recortar el guion o regenerar la voz.
+2. Generar `timings.json` y `subtitulos.srt` de acuerdo con el audio y sincronizar los movimientos. En `/animacion_nijima`: mayúsculas bold, contorno negro grueso, caja roja en `hl`, `--text-y 1000`; partir las líneas largas con `\n`. Copiar `scripts/overlay_subs_reel.py` a la carpeta del video y usarlo con `--font-size 58`: mide el prefijo real para alinear la caja roja.
+3. Para el render genérico también se conserva `scripts/overlay_subs.py`: colocar `--text-y` debajo de los pies de los personajes y comprobar que no corte líneas ni tape cuerpos. En Nijima usar la variante de resaltado indicada arriba.
+4. Para iniciar `timings.json`, se puede repartir el tiempo útil por fracciones de palabra: `0.4 + (DUR−0.8) × palabras_acumuladas/total`, hasta `DUR−0.4`. Es solo una estimación: escuchar el audio, verificar y ajustar las marcas reales antes de afirmar sincronía palabra por palabra; mover la coreografía al momento hablado, no al revés. Generar el SRT desde las marcas corregidas.
+5. Quemar los subtítulos en los frames HD. Codificar primero un **video base terminado** sin fotos, por ejemplo con `$SPEED` y `$DELAY_MS` calculados a partir del WAV:
+
+```bash
+"$FF" -y -framerate 24 -start_number 0 -i /tmp/frames_sub/frame_%04d.png -i voz.wav \
+  -filter_complex "[0:v]fps=24,format=yuv420p[v];[1:a]atempo=$SPEED,asetpts=N/SR/TB,adelay=$DELAY_MS:all=1,asetpts=N/SR/TB,apad,atrim=0:$DUR,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,asetpts=N/SR/TB[a]" \
+  -map '[v]' -map '[a]' -c:v libx264 -pix_fmt yuv420p -preset medium -crf 17 \
+  -c:a aac -b:a 160k -t "$DUR" -movflags +faststart /tmp/video_base.mp4
+```
+
+Ejemplo de medición para un WAV mono PCM de 16 bits (definir `DUR` antes):
 
 ```python
-import wave, contextlib, numpy as np
-with contextlib.closing(wave.open("voz.wav")) as w:
-    dur_raw = w.getnframes() / w.getframerate()
-    data = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(float)
-win = int(w.getframerate() * 0.05)
-env = np.abs(data[:len(data)//win*win].reshape(-1, win)).max(axis=1)
-act = np.where(env > 300)[0]           # voz real ≈ act[0]*0.05 … (act[-1]+1)*0.05
-speed = max(1.0, dur_raw / (DUR - 0.8))   # atempo; ~1,30 se acepta en vertical; >1,35 → recortar guion y regenerar
+import wave, numpy as np
+DUR = 10.0
+with wave.open("voz.wav", "rb") as w:
+    assert w.getnchannels() == 1 and w.getsampwidth() == 2
+    fs = w.getframerate()
+    total = w.getnframes() / fs
+    audio = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.int32)
+ventana = int(fs * 0.05)
+env = np.abs(audio[:len(audio)//ventana*ventana].reshape(-1, ventana)).max(axis=1)
+act = np.flatnonzero(env > 300)
+if not len(act):
+    raise ValueError("No se detectó voz")
+t0, t1 = act[0] * 0.05, (act[-1] + 1) * 0.05
+SPEED = max(1.0, (t1 - t0) / (DUR - 0.8))
+if SPEED > 1.35:
+    raise ValueError("Recortar o regenerar la voz")
+DELAY_MS = max(0, round(1000 * (0.4 - t0 / SPEED)))
+print(total, t0, t1, SPEED, DELAY_MS)
 ```
 
-3. `timings.json`: repartir la duración efectiva **por fracciones de palabra** (contar palabras del guion; cada frontera = `0,4 + (DUR−0,8) × palabras_acumuladas/total`), con offset 0,4 s. La última frase se estira hasta `DUR − 0,4`. **Sincronía:** con esas fracciones, ubicar la palabra del clímax visual y mover los keyframes de la coreografía para que caigan ahí (ej. palomas: agache en «si algo la asusta», despegue cubriendo «abre las alas») — §23. Generar `subtitulos.srt` desde los mismos timings (partir frases largas en 2 líneas).
-4. Quemar subtítulos: `python3 overlay_subs.py --in /tmp/frames_base --out /tmp/frames_sub --timings timings.json --fps 24 --text-y <Y>` eligiendo `--text-y` **debajo de los pies** de los personajes (el script achica la fuente sola si una línea no entra; nunca debe tapar cuerpos ni cortarse en los bordes).
+Los `asetpts` inmediatamente antes y después de `adelay` conservan el silencio inicial. Si la actividad cruda empieza en `t0`, tras acelerar comienza aproximadamente en `t0/$SPEED`; elegir el retraso para situarla cerca de 0,4 s y comprobar el audio decodificado.
 
-## 4. Encode (comando tipo, con $FF y $SPEED ya definidos)
+## 5. Agregar las tres imágenes **al final**
+
+El script `Skill Universal/scripts/agregar_imagenes_referenciales.py` genera paneles RGBA transparentes en `/tmp` y los superpone al video base, sin reemplazarlo. En 720×1280 coloca fotos con borde negro fino en `(x,y,ancho,alto)`:
+
+| Imagen | Rectángulo | Base |
+|---|---|---|
+| 1 | `(14, 62, 268, 180)` | `y=242` |
+| 2 | `(306, 108, 196, 134)` | `y=242` |
+| 3 | `(532, 130, 158, 112)` | `y=242` |
 
 ```bash
-$FF -y -framerate 24 -i /tmp/frames_sub/frame_%04d.png -i voz.wav \
-  -filter_complex "[0:v]scale=720:1280:flags=lanczos,fps=24[v];[1:a]atempo=$SPEED,adelay=400|400,apad,atrim=0:<DUR>,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100[a]" \
-  -map "[v]" -map "[a]" -c:v libx264 -pix_fmt yuv420p -preset medium -crf 20 \
-  -c:a aac -b:a 160k -t <DUR> -movflags +faststart <tema>.mp4
+python3 'Skill Universal/scripts/agregar_imagenes_referenciales.py' \
+  --manifiesto video-<tema>/referencias.json --video /tmp/video_base.mp4 \
+  --salida video-<tema>/<tema>.mp4 --paneles /tmp/paneles_<tema>
 ```
 
-Verificar: duración exacta (`Duration: 00:00:<DUR>.00`), 720×1280, y extraer 2–3 frames del MP4 final (`-ss <t> -frames:v 1`) para mirar subtítulos y escena ya codificados.
+Para revisar solo los paneles primero, usar `--solo-paneles --paneles /tmp/paneles_<tema>` con el manifiesto. Al montar, el programa comprueba que el video base sea 720×1280 @24 fps y coincida con la duración; conserva el audio AAC sin recodificar. No cambiar el audio, subtítulos ni movimientos para sincronizar los cortes de fotos.
 
-## 5. Zip, GitHub y entrega (esto es lo que hace que el usuario pueda descargar)
+## 6. Verificar el MP4 final
 
-El visor de Arena **no descarga .zip** (muestra código). Por eso la entrega es siempre por GitHub:
+Comprobar duración exacta, 720×1280, 24 fps, H.264/yuv420p y audio. **Mirar frames extraídos del MP4 final**, no solo las capas. El `-ss` va después de `-i`:
 
 ```bash
-rm -rf video-<tema>/__pycache__                          # nunca commitear pycache (§27)
-zip -r video-<tema>.zip video-<tema> -x "*/__pycache__/*" -x "*.mp4"   # zip en la raíz, SIN el mp4
-git fetch origin <rama>                                  # el remoto pudo avanzar (otro agente / upload web)
+"$FF" -i video-<tema>/<tema>.mp4 -ss 5.0 -frames:v 1 /tmp/foto_despues.png
+"$FF" -i video-<tema>/<tema>.mp4 -ss 6.0 -frames:v 1 /tmp/escena_despues.png
+# Para los frames exactos inmediatamente antes/después del cambio de fotos a 5 s:
+"$FF" -i video-<tema>/<tema>.mp4 -vf "select='eq(n,119)+eq(n,120)'" \
+  -fps_mode vfr /tmp/cambio_%d.png
+```
+
+Inspeccionar ambos lados de **cada** cambio de fotos y de escena (en 6 s son los frames 143/144 a 24 fps), además del inicio y final. Deben existir tres fotos completas, cambiar las tres, mantenerse las proporciones y no taparse personajes ni texto. Revisar que el audio se escuche sincronizado y la animación tenga movimiento.
+
+## 7. ZIP, GitHub y entrega
+
+El MP4 se sube **temporalmente** para dar el enlace raw; el ZIP no lo incluye. Solo se retira tras confirmación de descarga, salvo «guárdalo como ejemplo».
+
+```bash
+rm -rf video-<tema>/__pycache__
+zip -r video-<tema>.zip video-<tema> -x '*/__pycache__/*' -x '*.mp4'
+git fetch origin                         # integrar con rebase si la rama remota avanzó
 git add video-<tema> video-<tema>.zip
-git add video-<tema>/<tema>.mp4                          # mp4 aparte: es el link de descarga del usuario
-git commit -m "Agregar video: <título> (<DUR> s, <estilo>)"
-git push origin <rama>                                   # si lo rechaza: rebase (nunca force-push) — §26
-gh api "repos/yzynadi-lab/ypjhhg/contents/video-<tema>.zip?ref=<rama>" --jq '.size'          # verificar zip
-gh api "repos/yzynadi-lab/ypjhhg/contents/video-<tema>/<tema>.mp4?ref=<rama>" --jq '.size'   # verificar mp4
+git commit -m 'Agregar video: <tema>'
+git push origin <rama-asignada>            # nunca force-push ni cambiar a otra rama
 ```
 
-**El MP4 se sube temporalmente** para el link raw de descarga; el zip va sin él. **Cuando el usuario confirme que lo descargó, elimínalo del repo** (`git rm video-<tema>/<tema>.mp4` + commit + push). Solo permanece si pide «guárdalo como ejemplo».
-
-Links para el usuario (rama = la de la sesión, ej. `arena/0d479fcb-ypjhhg`):
-
-- Zip: `https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/<rama>/video-<tema>.zip`
-- Carpeta: `https://github.com/yzynadi-lab/ypjhhg/tree/<rama>/video-<tema>`
-- **MP4 (descarga)**: `https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/<rama>/video-<tema>/<tema>.mp4`
-
-Y `present_file` sobre el MP4 para preview en el visor. En el mensaje de entrega: título, duración, qué se ve por escena, specs verificadas, los 3 links, qué trae la carpeta y **el recordatorio de que el MP4 se eliminará del repo cuando confirme la descarga**. Nada de commit a otras ramas ni PRs salvo que se pidan.
+Verificar el ZIP y el MP4 con `gh api repos/.../contents/...?...`, entregar sus URLs raw junto con la carpeta y abrir el MP4 con `present_file`. Pedir confirmación de descarga antes de retirarlo.
