@@ -1,0 +1,15 @@
+1
+00:00:00,400 --> 00:00:03,980
+Tu caballo no corre por miedo:
+corre por alegría.
+
+2
+00:00:03,980 --> 00:00:06,610
+Galopa por el campo,
+salta el arroyo
+
+3
+00:00:06,610 --> 00:00:09,700
+y sigue a su mamá,
+con la crin al viento.
+

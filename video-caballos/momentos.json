@@ -1,0 +1,15 @@
+{
+  "paleta": { "oscuro": "#2a1d14", "claro": "#f7ecd2", "luz": "#ffb347" },
+  "nota": "Adaptación de momentos.json de Onizuka a rigging 2D flat vector: un momento por idea disparado por la palabra del guion; la protagonista (la yegua) cambia de estado y el potro la sigue.",
+  "cosas": {
+    "yegua": { "modelo": "caballo flat vector riggeado", "props": ["patas", "crin", "cola", "cuello"] },
+    "potro": { "modelo": "caballo flat vector riggeado chico", "props": ["patas", "crin", "cola"] },
+    "arroyo": { "icono": "agua en el sendero", "color": "protagonista" },
+    "campo": { "icono": "pradera con cerco y flores", "color": "regla" }
+  },
+  "momentos": [
+    { "palabra": "corre por alegría", "cosa": "yegua", "accion": "galopa a la derecha, crin y cola al viento", "pose": "galope" },
+    { "palabra": "salta el arroyo", "cosa": "yegua", "accion": "salta el arroyo con las patas recogidas; el potro salta detrás", "pose": "salto" },
+    { "palabra": "crin al viento", "cosa": "yegua", "accion": "siguen galopando juntos, la crin ondula con cada zancada", "pose": "galope" }
+  ]
+}
