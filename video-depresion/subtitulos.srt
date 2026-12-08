@@ -1,0 +1,28 @@
+1
+00:00:00,400 --> 00:00:02,400
+La Depresión No Es Debilidad
+
+2
+00:00:02,400 --> 00:00:03,600
+Es Una Enfermedad
+
+3
+00:00:03,600 --> 00:00:05,200
+No Es Pereza Ni
+
+4
+00:00:05,200 --> 00:00:06,000
+Tristeza Pasajera
+
+5
+00:00:06,000 --> 00:00:06,800
+Tiene Tratamiento
+
+6
+00:00:06,800 --> 00:00:08,000
+Mándaselo A Quien
+
+7
+00:00:08,000 --> 00:00:09,600
+Dice Que Es Flojera
+

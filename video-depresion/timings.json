@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.4,
+  "end": 2.4,
+  "text": "LA DEPRESIÓN NO ES DEBILIDAD"
+ },
+ {
+  "start": 2.4,
+  "end": 3.6,
+  "text": "ES UNA ENFERMEDAD",
+  "hl": "ENFERMEDAD"
+ },
+ {
+  "start": 3.6,
+  "end": 5.2,
+  "text": "NO ES PEREZA NI"
+ },
+ {
+  "start": 5.2,
+  "end": 6.0,
+  "text": "TRISTEZA PASAJERA"
+ },
+ {
+  "start": 6.0,
+  "end": 6.8,
+  "text": "TIENE TRATAMIENTO",
+  "hl": "TRATAMIENTO"
+ },
+ {
+  "start": 6.8,
+  "end": 8.0,
+  "text": "MÁNDASELO A QUIEN"
+ },
+ {
+  "start": 8.0,
+  "end": 9.6,
+  "text": "DICE QUE ES FLOJERA"
+ }
+]
