@@ -1,0 +1,26 @@
+{
+  "paleta": {
+    "pared": "#5b8fb0",
+    "manta": "#8a4b9e",
+    "piso": "#e2c99f",
+    "piel": "#eab98d",
+    "pelo": "#5b3a24",
+    "camisa": "#141414",
+    "nube": "#7b8698",
+    "nube_oscura": "#5d6675",
+    "sol": "#ffd35c",
+    "gota": "#9fc4e8"
+  },
+  "nota": "Momentos de /animacion_nijima para «No es flojera»: el protagonista chibi cambia de estado — triste bajo la nube → la nube se abre con el tratamiento → sonriente sin nube.",
+  "cosas": {
+    "chibi": { "modelo": "personaje 3D chibi (esfera-cabeza + torso redondeado)", "props": ["pelo", "brazos", "ojos", "boca sad/open", "cejas sad/rel"] },
+    "nube": { "icono": "nube de lluvia sobre la cabeza", "color": "tristeza" },
+    "sol": { "icono": "sol que aparece al abrirse la nube", "color": "tratamiento" },
+    "gotas": { "icono": "gotas cayendo de la nube", "color": "lluvia" }
+  },
+  "momentos": [
+    { "palabra": "no es debilidad", "cosa": "chibi", "accion": "sentado encorvado en la cama, ojos caídos y boca triste, bajo una nube que llueve sobre él", "pose": "triste" },
+    { "palabra": "tiene tratamiento", "cosa": "nube", "accion": "la nube se parte en dos y abre el sol; él levanta la cabeza y sonríe", "pose": "esperanza" },
+    { "palabra": "es flojera", "cosa": "chibi", "accion": "erguido y sonriente con sol, sin lluvia — la nube se desvanece", "pose": "erguido" }
+  ]
+}
