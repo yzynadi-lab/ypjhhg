@@ -1,11 +1,33 @@
 ---
 name: animacion_nijima
-description: Genera videos cortos verticales (10–30 s) con animación 3D chibi suave ALTA CALIDAD estilo reels de Instagram — cabeza esférica sombreada por normales, pelo casco con mechón, torso negro redondeado, habitación minimalista y subtítulos bold con caja roja — render directo 720×1280 con supersampling 2× (nada pixelado/borroso), voz en español sincronizada por palabra y entrega por link raw. Por defecto cambia de escena cada 6 s y superpone tres imágenes web del tema que cambian cada 5 s. Invócala como /animacion_nijima cuando pidan una animación «tipo Instagram/reel», «chibi 3D», «estilo HD» o «esas capturas». NO uses las recetas 2D de 540×960 de otras skills para este estilo: se ve mala.
+description: Genera videos cortos verticales (10–30 s) con animación 3D chibi suave ALTA CALIDAD estilo reels de Instagram — cabeza esférica sombreada por normales, pelo casco con mechón, torso negro redondeado, habitación minimalista y subtítulos bold con caja roja — render directo 720×1280 con supersampling 2× (nada pixelado/borroso), voz en español sincronizada por palabra y entrega por link raw. Por defecto cambia de escena cada 6 s y superpone tres imágenes web del tema que cambian cada 5 s. Incluye Cuentas 1–7 con personajes fijos aprobados; «con la cuenta N» selecciona su identidad. Invócala como /animacion_nijima cuando pidan una animación «tipo Instagram/reel», «chibi 3D», «estilo HD» o «esas capturas». NO uses las recetas 2D de 540×960 de otras skills para este estilo: se ve mala.
 ---
 
 # /animacion_nijima — Animación 3D chibi suave (estilo reel, calidad HD)
 
 Skill creada de los videos **«Cansado de dormir»** (`video-duermen-mucho/`) y **«No es flojera»** (`video-depresion/`): el usuario confirmó que **esta** es la calidad que quiere. Reproduce este resultado, no algo «parecido pero más borroso».
+
+## Cuentas — siete personajes fijos
+
+**Asignación aprobada por el usuario.** Si el pedido dice «con la cuenta 1», «cuenta 2», … «cuenta 7», usar el protagonista de esa cuenta en todas las escenas. No elegir un personaje al azar ni conservar la cuenta del video anterior cuando se indicó otra.
+
+| Cuenta | Identidad permanente |
+|---|---|
+| **Cuenta 1** | Castaño con mechón, remera negra: el personaje original. |
+| **Cuenta 2** | Rulos negros, anteojos redondos y buzo mostaza. |
+| **Cuenta 3** | Melena oscura, raya al costado, campera violeta y remera clara. |
+| **Cuenta 4** | Rubio hacia arriba, campera de jean y remera marfil. |
+| **Cuenta 5** | Pelirrojo ondulado, pecas, remera verde y pantalón beige. |
+| **Cuenta 6** | Rodete oscuro, aros pequeños y suéter bordó. |
+| **Cuenta 7** | Canoso con barba corta y camisa azul de mangas dobladas. |
+
+**Ejemplo:** «Haz un video de qué es el amor con la cuenta 1» → video sobre el amor con el personaje castaño de remera negra. El tema no cambia su identidad. Una frase presentada solo como ejemplo no es un encargo de producción.
+
+Antes de escribir el guion, leer [`cuentas/README.md`](cuentas/README.md), seleccionar el perfil de [`cuentas/perfiles.json`](cuentas/perfiles.json) y abrir su JPG de `cuentas/jpg/`. Guardar la selección con `cuentas/seleccionar.py --cuenta N --salida video-<tema>-cuenta-N/personaje.json` (crear primero la carpeta del proyecto). Esa identidad se incluye en el ZIP del video. Si falta la cuenta en un pedido de este sistema o es inválida, preguntar; no inventar una asignación.
+
+Se pueden cambiar expresiones, movimientos y escenas; **no cambiar automáticamente peinado, ropa, colores, tono de piel o accesorios**. La cuenta no selecciona una voz ni autoriza publicar en redes sociales. Para cambios permanentes de diseño pedir confirmación y conservar los originales.
+
+El constructor de las siete identidades y su core están incluidos en `cuentas/`. Es una base de diseño por capas, no un rig animado completo: adaptar los movimientos pertinentes al guion sin reemplazar al protagonista por una imagen fija. Las referencias de cuenta prevalecen sobre la remera negra y el pelo castaño de los ejemplos genéricos; las reglas de calidad HD se mantienen para las siete.
 
 ## ⚠️ Calidad HD — REGLAS OBLIGATORIAS (definen el resultado)
 
@@ -18,7 +40,7 @@ Si saltas alguna, el video se verá peor que los ejemplos. El usuario nota la di
 5. **Voz:** mide la actividad real del wav; `atempo` **objetivo ≤ 1,30, nunca > 1,35**. El TTS varía entre muestras (1,8–2,2 palabras/s): si sale lento, **regenera el mismo texto** hasta conseguir muestra buena.
 6. **Subtítulos estilo reel:** bold MAYÚSCULAS, contorno negro grueso, **caja roja** en la palabra clave (`"hl"` en timings.json), `--text-y 1000` (sobre la manta, nunca tapa la cara), `\n` para partir líneas largas.
 7. **Verifica el MP4 final:** duración exacta, 720×1280, 24 fps y frames **del MP4** con `-i archivo -ss <t>` (el `-ss` va DESPUÉS de `-i`). Revisa los frames de ambos lados de cada corte y cambio de fotografías, además de subtítulos y escena ya codificados.
-8. **Entrega** por el flujo de `Skill Universal/`: carpeta + zip sin MP4 → sube el MP4 para el link raw → al confirmar la descarga, `git rm` del MP4, salvo que el usuario lo quiera conservar como ejemplo.
+8. **Entrega** por el flujo de `Skill Universal/`: carpeta + zip sin MP4 → sube el MP4 para el link raw. **Preferencia vigente del usuario: conservar los MP4 y los recursos anteriores; no eliminar sin autorización explícita.** Esta preferencia sustituye la retirada automática tras descarga de recetas antiguas.
 9. **Escenas y movimiento:** cambia de escena cada 6 s (6, 12, 18…) y mantén movimientos naturales pertinentes al tema en cada escena. El tramo final puede durar menos de 6 s.
 10. **Tres imágenes referenciales:** sobre el video terminado, coloca tres fotos web del tema siguiendo `referencia/imagenes_superpuesta_oficial.png`. Cambia las tres por otras distintas cada 5 s, independientemente de los cortes de escena. Conserva fuentes y licencias. Estas reglas son por defecto, salvo indicación explícita distinta del usuario.
 
@@ -46,7 +68,7 @@ Claves: chibi de **cabeza esférica grande** con pelo castaño tipo casco y mech
 | `referencia/imagenes_superpuesta_oficial.png` | Referencia exacta para posición y tamaño de las imágenes |
 | `tests/` | Pruebas de cronología, fotos, subtítulos y referencia oficial |
 
-El paquete `animacion_nijima.zip` contiene esta carpeta completa, incluidos los renders y capturas originales; mantenerlo sincronizado cuando se actualice la skill. Los proyectos de ejemplo permanecen por separado en el repositorio.
+El paquete actualizado es **`animacion_nijima-cuentas.zip`**: incluye esta carpeta completa y las siete identidades con JPG, perfiles y constructores. `animacion_nijima.zip` se conserva como archivo histórico anterior a Cuentas; no usarlo para pedidos por cuenta. Los proyectos de ejemplo y los JPG originales permanecen intactos.
 
 Los renders comparten: fondo pre-renderizado y cacheado, esfera por normales, pelo con fleco ondulado y laterales afilados, torso con cadera que nunca asoma bajo la manta, brazos en cápsula, manta en 2 capas (el doblez se dibuja DESPUÉS del personaje), supersampling 2× + LANCZOS.
 
@@ -64,6 +86,10 @@ Los renders comparten: fondo pre-renderizado y cacheado, esfera por normales, pe
 Cuando pidan animación **estilo reel de Instagram / chibi 3D / «como las capturas» / «calidad HD»**. Para flat vector, 2D articulado o 3D low-poly, usa las recetas de `Skill Universal/` (otro estilo, otra skill).
 
 ## Flujo completo
+
+### 0. Seleccionar cuenta si se solicita
+
+Aplicar la sección **Cuentas** antes del guion. Dejar constancia del perfil en `personaje.json`; no reinterpretar su diseño por el tema del video.
 
 ### 1. Entorno (una vez por sandbox)
 
@@ -169,10 +195,12 @@ Los paneles son transparentes fuera de los tres recuadros; el audio AAC se conse
 
 ### 8. Entrega (ver `Skill Universal/`)
 
-Carpeta + zip sin MP4 → sube el MP4 (solo el archivo) → links raw (zip, carpeta, MP4) + `present_file` → al confirmar el usuario que lo descargó, `git rm` del MP4 (salvo «guárdalo como ejemplo»). El preview del sandbox **no le llega al usuario**: el link raw es el canal que funciona.
+Carpeta + zip sin MP4 → sube el MP4 → links raw (zip, carpeta, MP4) + `present_file`. Conservar el MP4 hasta autorización explícita de borrado. Incluir `personaje.json` y la cuenta elegida en el ZIP cuando corresponda. El preview del sandbox **no le llega al usuario**: el link raw es el canal que funciona.
 
 ## Definition of done (checklist antes de entregar)
 
+- [ ] Cuenta solicitada resuelta; perfil guardado en `personaje.json` y JPG aprobado revisado
+- [ ] Cabello, ropa, colores y accesorios de esa cuenta se mantienen en todos los planos
 - [ ] Miré las 2 capturas de estilo y `referencia/imagenes_superpuesta_oficial.png` antes de animar
 - [ ] Escenas distintas cada 6 s con movimientos naturales; último tramo parcial si corresponde
 - [ ] Tres fotografías referenciales simultáneas de mayor a menor, con fuente y licencia, cambian las tres cada 5 s
@@ -183,7 +211,7 @@ Carpeta + zip sin MP4 → sube el MP4 (solo el archivo) → links raw (zip, carp
 - [ ] Subtítulos con caja roja en la palabra clave, `--text-y 1000`
 - [ ] Fotos añadidas al video base en una pasada final; audio preservado
 - [ ] MP4 verificado (duración exacta + frames anteriores y posteriores a cambios de 5 y 6 s)
-- [ ] Entrega por flujo raw-link + recordatorio de eliminar el MP4
+- [ ] Entrega por flujo raw-link; MP4 conservado hasta autorización explícita
 
 ## Ejemplos canónicos (estudia sus scripts)
 

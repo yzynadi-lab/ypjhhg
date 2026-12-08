@@ -32,6 +32,14 @@ Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variaci�
 
 **Entrega del MP4 (flujo temporal):** el video final **sí se sube** a `video-<tema>/` en git para entregar el link `raw.githubusercontent.com` de descarga (el preview del sandbox no le llega al usuario). **En cuanto el usuario confirme que lo descargó, elimina el MP4 del repo** (carpeta y zip) para que no quede guardado — a menos que pida explícitamente «guárdalo como ejemplo», en cuyo caso se queda. El visor no descarga `.zip` (muestra código): zip y MP4 se entregan por links raw de GitHub.
 
+## Cuentas — selección de personaje
+
+Cuando el usuario pida un video «con la cuenta 1», «cuenta 2», … «cuenta 7», aplicar **`animacion_nijima/SKILL.md` → Cuentas** y leer `animacion_nijima/cuentas/README.md` antes del guion. Son siete identidades visuales aprobadas, no conexiones a redes sociales. El catálogo canónico es `animacion_nijima/cuentas/perfiles.json`: no mantener otro catálogo en esta skill ni sustituirlo por un personaje de las recetas 2D. Guardar la selección en `personaje.json` del video. Si no está claro qué cuenta usar, preguntar.
+
+La distribución actual de ese módulo es `animacion_nijima-cuentas.zip`, con los siete JPG y constructores incluidos. Mantener su ropa, cabello y accesorios; variar la expresión y el movimiento según el tema.
+
+**Preferencia vigente del usuario sobre conservación:** no borrar los MP4 ni recursos anteriores sin autorización explícita. Esta instrucción sustituye las indicaciones de borrado automático tras descarga del flujo temporal y archivos históricos.
+
 ## Flujo obligatorio (en orden)
 
 1. **Idea y planificación:** aplicar la secuencia Onizuka demanda → formato → idea → para grabar; definir duración y tema; escribir `guion.md` y `momentos.json` con las reglas de `guion-onizuka.md`, autoevaluar el guion y reescribir si no llega a 9. Planificar por separado los cortes de escena a 6, 12, 18… s y los cambios de fotos a 5, 10, 15… s. Cada corte ocurre solo si es anterior al final del video.
