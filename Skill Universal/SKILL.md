@@ -25,7 +25,7 @@ Esta skill junta **todo lo aprendido haciendo los 5 videos** de este repo (del c
 
 Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variación de los anteriores. Entrega por GitHub: carpeta `video-<tema>/` (guion, momentos, script, voz, srt, timings) + `.zip` en la raíz + links directos de descarga.
 
-**⚠️ El MP4 NO se guarda en GitHub.** El video final **no se commitea** (ni dentro de `video-<tema>/` ni dentro del `.zip`): se entrega solo para descarga con `present_file` sobre el MP4, que el usuario baja desde el visor. **Solo se guarda el MP4 en el repo (carpeta + zip) si el usuario lo pide explícitamente** (ej. «guárdalo como ejemplo»). El visor no descarga `.zip` (muestra código), por eso el zip va por GitHub y el MP4 va por el visor.
+**Entrega del MP4 (flujo temporal):** el video final **sí se sube** a `video-<tema>/` en git para entregar el link `raw.githubusercontent.com` de descarga (el preview del sandbox no le llega al usuario). **En cuanto el usuario confirme que lo descargó, elimina el MP4 del repo** (carpeta y zip) para que no quede guardado — a menos que pida explícitamente «guárdalo como ejemplo», en cuyo caso se queda. El visor no descarga `.zip` (muestra código): zip y MP4 se entregan por links raw de GitHub.
 
 ## Flujo obligatorio (en orden)
 
@@ -39,7 +39,7 @@ Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variaci�
 4. **Voz**: en un chat nuevo, primero `add_voice` (español, audición con texto del guion) — la voz elegida (`voice-00`) **no persiste entre chats**. Después `generate_speech` con el guion completo. Medir la duración real y la actividad (silencios) del wav antes de calcular el `atempo`.
 5. **Sincronización**: `timings.json` por **fracciones de palabra** (no solo por frase) y verificar que el clímax visual (despegue, salto, caza) cae en su palabra exacta; si no, mover la coreografía (keyframes) — no al revés. Quemar subtítulos con `scripts/overlay_subs.py` y `--text-y` **debajo de los pies** de los personajes de *esa* escena.
 6. **Encode** a 720×1280 con el comando de `pipeline-produccion.md`. Verificar duración exacta y frames extraídos **del MP4 final**.
-7. **Entrega**: `.zip` de la carpeta **sin el MP4** en la raíz del repo (excluir `__pycache__`; el MP4 queda fuera de git — ver «Cuándo se usa») → `git fetch` **antes** del push (si el remoto avanzó: rebase, nunca force-push) → commit + push a tu rama de trabajo (revisar con `git status` que **ningún `.mp4` se haya colado**) → verificar con `gh api` que el zip existe → dar links `raw.githubusercontent.com` (zip y carpeta) + **entregar el MP4 con `present_file` para que el usuario lo descargue**. El MP4 solo se sube al repo si el usuario lo pide explícitamente («guárdalo como ejemplo»): en ese caso sí va en la carpeta y en el zip.
+7. **Entrega**: `.zip` de la carpeta en la raíz del repo (excluir `__pycache__`; el zip va **sin** el MP4) → `git fetch` **antes** del push (si el remoto avanzó: rebase, nunca force-push) → **subir también el MP4** (solo el archivo: `git add video-<tema>/<tema>.mp4`) → commit + push a tu rama de trabajo → verificar con `gh api` que zip y MP4 existen (size > 0) → dar links `raw.githubusercontent.com` (zip, carpeta y **MP4 = link de descarga del usuario**) + `present_file` para preview. **Cuando el usuario confirme que descargó el MP4, elimínalo del repo** (`git rm` + commit + push) salvo que pida «guárdalo como ejemplo» (ver «Cuándo se usa»).
 
 ## Recetas de animación (scripts/ — copiar y adaptar)
 

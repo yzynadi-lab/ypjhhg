@@ -1,0 +1,26 @@
+{
+  "paleta": {
+    "pared": "#5b8fb0",
+    "pared_oscura": "#3f6f8f",
+    "manta": "#8a4b9e",
+    "manta_oscura": "#6d3a7e",
+    "sabana": "#f3f0ea",
+    "piso": "#e2c99f",
+    "piel": "#eab98d",
+    "pelo": "#5b3a24",
+    "camisa": "#141414"
+  },
+  "nota": "Adaptación de momentos.json de Onizuka: un momento por idea disparado por la palabra exacta del guion; el protagonista (el chibi) cambia de estado — duerme → despierta → cabecea → vuelve a dormir.",
+  "cosas": {
+    "chibi": { "modelo": "personaje 3D chibi (esfera-cabeza + torso redondeado)", "props": ["pelo", "brazos", "ojos", "boca"] },
+    "cama": { "icono": "cama con cabecera blanca y manta morada", "color": "escenario" },
+    "alarma": { "icono": "reloj de mesa que suena", "color": "disparador" },
+    "zzz": { "icono": "letras Zzz flotantes", "color": "sueño" }
+  },
+  "momentos": [
+    { "palabra": "no es pereza", "cosa": "chibi", "accion": "duerme tranquilo, la manta sube y baja con la respiración, flotan Zzz", "pose": "dormido" },
+    { "palabra": "puede ser apnea", "cosa": "alarma", "accion": "la alarma suena, el chibi se sobresalta y se sienta bostezando con brazos arriba", "pose": "despierta" },
+    { "palabra": "cortan el sueño profundo", "cosa": "chibi", "accion": "sentado en la orilla se le cae la cabeza y se despierta de un salto; cabecea dos veces", "pose": "cabeceo" },
+    { "palabra": "Mándaselo a quien", "cosa": "chibi", "accion": "se tira, jala la manta y se vuelve a dormir con Zzz (vuelve al gancho)", "pose": "dormido" }
+  ]
+}
