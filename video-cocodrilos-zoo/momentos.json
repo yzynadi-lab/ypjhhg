@@ -1,0 +1,21 @@
+{
+  "paleta": { "oscuro": "#14204d", "claro": "#f7ecd2", "luz": "#ffb347" },
+  "nota": "Adaptación del formato momentos.json de Onizuka (skills/video-explicativo) a nuestro render 2D: un momento por idea, disparado por la palabra exacta del guion; un solo protagonista (el cocodrilo) que cambia de estado.",
+  "cosas": {
+    "cocodrilo": { "modelo": "protagonista 2D", "tam": 1.6, "props": ["quijada", "tercer párpado", "cola"] },
+    "cocodrilito": { "modelo": "protagonista 2D chico", "tam": 0.8 },
+    "guardian": { "icono": "persona con balde y pinzas", "tam": 1.1 },
+    "visitantes": { "icono": "adulto y niña en el sendero", "tam": 1.1 },
+    "laguna": { "icono": "agua del recinto", "color": "protagonista" },
+    "roca": { "icono": "roca de sol", "tam": 1.1 }
+  },
+  "momentos": [
+    { "palabra": "está mirando", "cosa": "cocodrilo", "accion": "quieto en la laguna, cabeza alta", "tarjeta": { "tipo": "titular", "texto": "Tu cocodrilo no está dormido" } },
+    { "palabra": "periscopio", "cosa": "cocodrilo", "accion": "se hunde: solo ojos y nariz fuera del agua", "pose": "acecha" },
+    { "palabra": "¿Y por qué no se mueve?", "cosa": "cocodrilo", "accion": "sale caminando a la roca y toma sol", "pose": "descansa" },
+    { "palabra": "no mastica", "cosa": "cocodrilo", "accion": "quijada abierta, caza el pescado al vuelo y traga en trozos", "pose": "caza" },
+    { "palabra": "tercer párpado", "cosa": "cocodrilo", "accion": "la membrana transparente barre el ojo al anochecer", "tema": "oscuro" },
+    { "palabra": "está esperando", "cosa": "cocodrilo", "accion": "ojo bien abierto de golpe, la cola golpea una vez", "pose": "alerta" },
+    { "palabra": "Mándaselo a quien", "cosa": "cocodrilo", "accion": "plano nocturno con el cocodrilito y luciérnagas", "pose": "cierre" }
+  ]
+}
