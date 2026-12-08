@@ -1,0 +1,17 @@
+{
+  "titulo": "Tu caballo también te reconoce",
+  "duracion": 20,
+  "fps": 24,
+  "cortes": [6, 12, 18],
+  "personajes": {
+    "persona": "Chibi de cabeza esférica y torso negro; cuida, monta y abraza al caballo.",
+    "caballo": "Caballo castaño con hocico claro, ojos brillantes, crin y cuatro patas articuladas."
+  },
+  "escenas": [
+    {"inicio": 0, "fin": 6, "lugar": "establo", "palabra": "reconoce", "accion": "La persona lo cepilla; él mueve las orejas y acerca el hocico."},
+    {"inicio": 6, "fin": 12, "lugar": "potrero de día", "palabra": "paseo", "accion": "Paseo montado con movimiento de patas, crin y cola."},
+    {"inicio": 12, "fin": 18, "lugar": "potrero al atardecer", "palabra": "paciencia", "accion": "La persona abraza el cuello y el caballo se acerca a ella."},
+    {"inicio": 18, "fin": 20, "lugar": "primer plano al atardecer", "palabra": "caballos", "accion": "Corte a un primer plano en el que los dos miran al frente."}
+  ],
+  "paleta": {"establo": "ámbar y madera", "potrero": "azul y verde", "atardecer": "dorado y melocotón", "caballo": "castaño", "persona": "pelo castaño y camiseta negra"}
+}

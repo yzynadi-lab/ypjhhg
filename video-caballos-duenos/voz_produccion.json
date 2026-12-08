@@ -1,0 +1,73 @@
+{
+  "sample_rate": 44100,
+  "duracion_raw_s": 22.385,
+  "actividad_s": [
+    0.075,
+    22.34
+  ],
+  "atempo": 1.15963,
+  "adelay_ms": 335,
+  "offset_voz_s": 0.4,
+  "segmentos": [
+    {
+      "n": 1,
+      "text": "Tu caballo no solo te escucha: también te reconoce.",
+      "offset_raw": 0.0,
+      "trim_start": 0.039931972789115644,
+      "activity_start_original": 0.09995464852607709,
+      "activity_end_original": 4.248072562358277,
+      "start": 0.387,
+      "end": 3.964
+    },
+    {
+      "n": 2,
+      "text": "Aprende tu voz y tus gestos.",
+      "offset_raw": 4.388140589569161,
+      "trim_start": 0.039931972789115644,
+      "activity_start_original": 0.09995464852607709,
+      "activity_end_original": 2.2989569160997734,
+      "start": 4.171,
+      "end": 6.067
+    },
+    {
+      "n": 3,
+      "text": "Con cada cuidado y cada paseo, construyen confianza.",
+      "offset_raw": 6.827165532879818,
+      "trim_start": 0.08993197278911565,
+      "activity_start_original": 0.14993197278911566,
+      "activity_end_original": 4.348027210884354,
+      "start": 6.274,
+      "end": 9.895
+    },
+    {
+      "n": 4,
+      "text": "Porque un vínculo no se impone: se gana con paciencia, paso a paso.",
+      "offset_raw": 11.265238095238095,
+      "trim_start": 0.08993197278911565,
+      "activity_start_original": 0.14993197278911566,
+      "activity_end_original": 5.972290249433106,
+      "start": 10.102,
+      "end": 15.122
+    },
+    {
+      "n": 5,
+      "text": "Juntos forman un gran equipo.",
+      "offset_raw": 17.327573696145123,
+      "trim_start": 0.11492063492063492,
+      "activity_start_original": 0.17492063492063492,
+      "activity_end_original": 2.2989569160997734,
+      "start": 15.329,
+      "end": 17.161
+    },
+    {
+      "n": 6,
+      "text": "Mándaselo a quien ama caballos.",
+      "offset_raw": 19.691609977324262,
+      "trim_start": 0.06494331065759637,
+      "activity_start_original": 0.12494331065759637,
+      "activity_end_original": 2.6987755102040816,
+      "start": 17.368,
+      "end": 19.588
+    }
+  ]
+}
