@@ -1,0 +1,17 @@
+1
+00:00:00,400 --> 00:00:02,240
+Tu paloma no camina: vuela.
+
+2
+00:00:02,240 --> 00:00:05,310
+En la plaza busca migas
+con la cabeza en vaivén,
+
+3
+00:00:05,310 --> 00:00:08,680
+y si algo la asusta,
+abre las alas y se va.
+
+4
+00:00:08,680 --> 00:00:09,600
+Camina, pica y vuela.
