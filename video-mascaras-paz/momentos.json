@@ -1,0 +1,129 @@
+{
+  "duracion": 70,
+  "fps": 24,
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 6,
+      "palabra": "esconde",
+      "accion": "Ante el espejo, máscara sonriente se aparta para revelar tristeza.",
+      "disparo": 1.85
+    },
+    {
+      "inicio": 6,
+      "fin": 12,
+      "palabra": "Octavio Paz",
+      "accion": "Biblioteca y cubierta didáctica; chibi señala el libro.",
+      "disparo": 6
+    },
+    {
+      "inicio": 12,
+      "fin": 18,
+      "palabra": "intimidad",
+      "accion": "Máscara y escudo como defensa.",
+      "disparo": 12
+    },
+    {
+      "inicio": 18,
+      "fin": 24,
+      "palabra": "hombría",
+      "accion": "Puerta cerrada y personaje contenido; no rajarse como ideal descrito, no recomendado.",
+      "disparo": 18
+    },
+    {
+      "inicio": 24,
+      "fin": 30,
+      "palabra": "distancia",
+      "accion": "Dos personajes separados por barrera translúcida.",
+      "disparo": 24
+    },
+    {
+      "inicio": 30,
+      "fin": 36,
+      "palabra": "broma / estoy bien",
+      "accion": "Teléfono pregunta cómo estás, gesto sonriente y risa; aparece respuesta antes de cambiar el rostro.",
+      "disparo": 34.73
+    },
+    {
+      "inicio": 36,
+      "fin": 42,
+      "palabra": "alegría / herida",
+      "accion": "Sonrisa auténtica y luego reserva, con una máscara al lado.",
+      "disparo": 39.2
+    },
+    {
+      "inicio": 42,
+      "fin": 48,
+      "palabra": "no toda sonrisa",
+      "accion": "Tres expresiones distintas; el texto evita generalizaciones.",
+      "disparo": 42
+    },
+    {
+      "inicio": 48,
+      "fin": 54,
+      "palabra": "pared",
+      "accion": "Escudo y barrera entre dos personas; personaje del otro lado espera.",
+      "disparo": 48
+    },
+    {
+      "inicio": 54,
+      "fin": 60,
+      "palabra": "escucharnos",
+      "accion": "Vuelve al espejo, baja la máscara y mira hacia dentro.",
+      "disparo": 54
+    },
+    {
+      "inicio": 60,
+      "fin": 66,
+      "palabra": "protege / encierra",
+      "accion": "Barrotes simbólicos a los lados se separan lentamente.",
+      "disparo": 63.1
+    },
+    {
+      "inicio": 66,
+      "fin": 70,
+      "palabra": "confianza",
+      "accion": "Máscara apoyada; otra persona escucha sin exigir una sonrisa.",
+      "disparo": 66
+    }
+  ],
+  "fotos": {
+    "cambios": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65
+    ],
+    "grupos": 14,
+    "recursos_unicos": 12,
+    "disposicion": [
+      [
+        14,
+        62,
+        268,
+        180
+      ],
+      [
+        306,
+        108,
+        196,
+        134
+      ],
+      [
+        532,
+        130,
+        158,
+        112
+      ]
+    ]
+  }
+}

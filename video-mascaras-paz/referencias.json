@@ -1,0 +1,425 @@
+{
+  "duracion": 70,
+  "grupos": [
+    {
+      "inicio": 0,
+      "fin": 5,
+      "imagenes": [
+        {
+          "archivo": "referencias/01-6826440.jpg",
+          "url": "https://www.pexels.com/photo/6826440/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Helena Jankovičová Kováčová",
+          "descripcion": "Máscara veneciana y espejo; metáfora visual, no tradición mexicana",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/04-30276059.jpg",
+          "url": "https://www.pexels.com/photo/30276059/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Asafath",
+          "descripcion": "Palacio de Bellas Artes, Ciudad de México",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/10-10542541.jpg",
+          "url": "https://www.pexels.com/photo/10542541/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "yaodong che",
+          "descripcion": "Habitación vacía, metáfora de soledad",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 5,
+      "fin": 10,
+      "imagenes": [
+        {
+          "archivo": "referencias/07-8236200.jpg",
+          "url": "https://www.pexels.com/photo/8236200/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Melike B",
+          "descripcion": "Libro abierto genérico; no es una edición de Paz",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/05-17120909.jpg",
+          "url": "https://www.pexels.com/photo/17120909/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Jesus Toledo",
+          "descripcion": "Palacio de Bellas Artes, contexto cultural",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/03-31049214.jpg",
+          "url": "https://www.pexels.com/photo/31049214/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "ana simona bevecz",
+          "descripcion": "Máscara veneciana reflejada en espejo",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 10,
+      "fin": 15,
+      "imagenes": [
+        {
+          "archivo": "referencias/02-34052771.jpg",
+          "url": "https://www.pexels.com/photo/34052771/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Paolo Motti",
+          "descripcion": "Máscara veneciana ornamental; metáfora visual",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/08-9158770.jpg",
+          "url": "https://www.pexels.com/photo/9158770/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Mikhail Nilov",
+          "descripcion": "Lectura en biblioteca; ilustración de lectura, no retrato de Paz",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/11-10471482.jpg",
+          "url": "https://www.pexels.com/photo/10471482/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "curtain inin",
+          "descripcion": "Silla y sombras, metáfora de reserva",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 15,
+      "fin": 20,
+      "imagenes": [
+        {
+          "archivo": "referencias/09-4218981.jpg",
+          "url": "https://www.pexels.com/photo/4218981/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "kaboompics",
+          "descripcion": "Manos y libro genérico",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/06-15981086.jpg",
+          "url": "https://www.pexels.com/photo/15981086/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "HECTOR ESLAVA",
+          "descripcion": "Detalle de la fachada de Bellas Artes",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/12-39985883.jpg",
+          "url": "https://www.pexels.com/photo/39985883/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Сокіл Sokil",
+          "descripcion": "Silla y luz, metáfora de intimidad",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 20,
+      "fin": 25,
+      "imagenes": [
+        {
+          "archivo": "referencias/01-6826440.jpg",
+          "url": "https://www.pexels.com/photo/6826440/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Helena Jankovičová Kováčová",
+          "descripcion": "Máscara veneciana y espejo; metáfora visual, no tradición mexicana",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/04-30276059.jpg",
+          "url": "https://www.pexels.com/photo/30276059/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Asafath",
+          "descripcion": "Palacio de Bellas Artes, Ciudad de México",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/10-10542541.jpg",
+          "url": "https://www.pexels.com/photo/10542541/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "yaodong che",
+          "descripcion": "Habitación vacía, metáfora de soledad",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 25,
+      "fin": 30,
+      "imagenes": [
+        {
+          "archivo": "referencias/07-8236200.jpg",
+          "url": "https://www.pexels.com/photo/8236200/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Melike B",
+          "descripcion": "Libro abierto genérico; no es una edición de Paz",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/05-17120909.jpg",
+          "url": "https://www.pexels.com/photo/17120909/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Jesus Toledo",
+          "descripcion": "Palacio de Bellas Artes, contexto cultural",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/03-31049214.jpg",
+          "url": "https://www.pexels.com/photo/31049214/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "ana simona bevecz",
+          "descripcion": "Máscara veneciana reflejada en espejo",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 30,
+      "fin": 35,
+      "imagenes": [
+        {
+          "archivo": "referencias/02-34052771.jpg",
+          "url": "https://www.pexels.com/photo/34052771/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Paolo Motti",
+          "descripcion": "Máscara veneciana ornamental; metáfora visual",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/08-9158770.jpg",
+          "url": "https://www.pexels.com/photo/9158770/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Mikhail Nilov",
+          "descripcion": "Lectura en biblioteca; ilustración de lectura, no retrato de Paz",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/11-10471482.jpg",
+          "url": "https://www.pexels.com/photo/10471482/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "curtain inin",
+          "descripcion": "Silla y sombras, metáfora de reserva",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 35,
+      "fin": 40,
+      "imagenes": [
+        {
+          "archivo": "referencias/09-4218981.jpg",
+          "url": "https://www.pexels.com/photo/4218981/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "kaboompics",
+          "descripcion": "Manos y libro genérico",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/06-15981086.jpg",
+          "url": "https://www.pexels.com/photo/15981086/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "HECTOR ESLAVA",
+          "descripcion": "Detalle de la fachada de Bellas Artes",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/12-39985883.jpg",
+          "url": "https://www.pexels.com/photo/39985883/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Сокіл Sokil",
+          "descripcion": "Silla y luz, metáfora de intimidad",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 40,
+      "fin": 45,
+      "imagenes": [
+        {
+          "archivo": "referencias/01-6826440.jpg",
+          "url": "https://www.pexels.com/photo/6826440/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Helena Jankovičová Kováčová",
+          "descripcion": "Máscara veneciana y espejo; metáfora visual, no tradición mexicana",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/04-30276059.jpg",
+          "url": "https://www.pexels.com/photo/30276059/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Asafath",
+          "descripcion": "Palacio de Bellas Artes, Ciudad de México",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/10-10542541.jpg",
+          "url": "https://www.pexels.com/photo/10542541/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "yaodong che",
+          "descripcion": "Habitación vacía, metáfora de soledad",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 45,
+      "fin": 50,
+      "imagenes": [
+        {
+          "archivo": "referencias/07-8236200.jpg",
+          "url": "https://www.pexels.com/photo/8236200/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Melike B",
+          "descripcion": "Libro abierto genérico; no es una edición de Paz",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/05-17120909.jpg",
+          "url": "https://www.pexels.com/photo/17120909/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Jesus Toledo",
+          "descripcion": "Palacio de Bellas Artes, contexto cultural",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/03-31049214.jpg",
+          "url": "https://www.pexels.com/photo/31049214/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "ana simona bevecz",
+          "descripcion": "Máscara veneciana reflejada en espejo",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 50,
+      "fin": 55,
+      "imagenes": [
+        {
+          "archivo": "referencias/02-34052771.jpg",
+          "url": "https://www.pexels.com/photo/34052771/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Paolo Motti",
+          "descripcion": "Máscara veneciana ornamental; metáfora visual",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/08-9158770.jpg",
+          "url": "https://www.pexels.com/photo/9158770/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Mikhail Nilov",
+          "descripcion": "Lectura en biblioteca; ilustración de lectura, no retrato de Paz",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/11-10471482.jpg",
+          "url": "https://www.pexels.com/photo/10471482/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "curtain inin",
+          "descripcion": "Silla y sombras, metáfora de reserva",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 55,
+      "fin": 60,
+      "imagenes": [
+        {
+          "archivo": "referencias/09-4218981.jpg",
+          "url": "https://www.pexels.com/photo/4218981/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "kaboompics",
+          "descripcion": "Manos y libro genérico",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/06-15981086.jpg",
+          "url": "https://www.pexels.com/photo/15981086/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "HECTOR ESLAVA",
+          "descripcion": "Detalle de la fachada de Bellas Artes",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/12-39985883.jpg",
+          "url": "https://www.pexels.com/photo/39985883/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Сокіл Sokil",
+          "descripcion": "Silla y luz, metáfora de intimidad",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 60,
+      "fin": 65,
+      "imagenes": [
+        {
+          "archivo": "referencias/01-6826440.jpg",
+          "url": "https://www.pexels.com/photo/6826440/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Helena Jankovičová Kováčová",
+          "descripcion": "Máscara veneciana y espejo; metáfora visual, no tradición mexicana",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/04-30276059.jpg",
+          "url": "https://www.pexels.com/photo/30276059/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Asafath",
+          "descripcion": "Palacio de Bellas Artes, Ciudad de México",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/10-10542541.jpg",
+          "url": "https://www.pexels.com/photo/10542541/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "yaodong che",
+          "descripcion": "Habitación vacía, metáfora de soledad",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "inicio": 65,
+      "fin": 70,
+      "imagenes": [
+        {
+          "archivo": "referencias/07-8236200.jpg",
+          "url": "https://www.pexels.com/photo/8236200/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Melike B",
+          "descripcion": "Libro abierto genérico; no es una edición de Paz",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/05-17120909.jpg",
+          "url": "https://www.pexels.com/photo/17120909/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "Jesus Toledo",
+          "descripcion": "Palacio de Bellas Artes, contexto cultural",
+          "fecha_consulta": "2026-12-08"
+        },
+        {
+          "archivo": "referencias/03-31049214.jpg",
+          "url": "https://www.pexels.com/photo/31049214/",
+          "licencia": "Pexels License https://www.pexels.com/license/",
+          "autor": "ana simona bevecz",
+          "descripcion": "Máscara veneciana reflejada en espejo",
+          "fecha_consulta": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}
