@@ -1,0 +1,60 @@
+{
+  "duracion_s": 16.0,
+  "fps": 24,
+  "frames": 384,
+  "cortes_escena_s": [
+    6.0,
+    12.0
+  ],
+  "cambios_tres_fotos_s": [
+    5.0,
+    10.0,
+    15.0
+  ],
+  "escenas": [
+    {
+      "inicio_frame": 0,
+      "fin_frame_exclusivo": 144,
+      "inicio_s": 0.0,
+      "fin_s": 6.0
+    },
+    {
+      "inicio_frame": 144,
+      "fin_frame_exclusivo": 288,
+      "inicio_s": 6.0,
+      "fin_s": 12.0
+    },
+    {
+      "inicio_frame": 288,
+      "fin_frame_exclusivo": 384,
+      "inicio_s": 12.0,
+      "fin_s": 16.0
+    }
+  ],
+  "intervalos_fotos": [
+    {
+      "inicio_frame": 0,
+      "fin_frame_exclusivo": 120,
+      "inicio_s": 0.0,
+      "fin_s": 5.0
+    },
+    {
+      "inicio_frame": 120,
+      "fin_frame_exclusivo": 240,
+      "inicio_s": 5.0,
+      "fin_s": 10.0
+    },
+    {
+      "inicio_frame": 240,
+      "fin_frame_exclusivo": 360,
+      "inicio_s": 10.0,
+      "fin_s": 15.0
+    },
+    {
+      "inicio_frame": 360,
+      "fin_frame_exclusivo": 384,
+      "inicio_s": 15.0,
+      "fin_s": 16.0
+    }
+  ]
+}

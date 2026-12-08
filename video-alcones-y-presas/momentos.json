@@ -1,0 +1,45 @@
+{
+  "duracion": 16,
+  "fps": 24,
+  "resolucion": [
+    720,
+    1280
+  ],
+  "supersampling": 2,
+  "escenas": [
+    {
+      "inicio": 0,
+      "fin": 6,
+      "accion": "Naturalista chibi observa dos aves en un mirador. Respira, parpadea y señala; aleteo y giro de la presa.",
+      "palabra": "giro",
+      "disparo": 5.36
+    },
+    {
+      "inicio": 6,
+      "fin": 12,
+      "accion": "Plano aéreo más cercano. Halcón pliega alas y desciende; paloma vira arriba a la derecha sin contacto. Observador en cornisa.",
+      "palabra": "picado / esquivarlo",
+      "disparos": [
+        7.65,
+        9.18
+      ]
+    },
+    {
+      "inicio": 12,
+      "fin": 16,
+      "accion": "Nuevo encuadre del mirador al atardecer, naturalista centrado; ambas aves siguen vivas, en trayectorias separadas.",
+      "palabra": "sobrevivir",
+      "disparo": 13.65
+    }
+  ],
+  "fotos": {
+    "cambios": [
+      5,
+      10,
+      15
+    ],
+    "grupos": 4,
+    "total": 12
+  },
+  "nota": "Animación estilizada, sin violencia gráfica ni contacto entre las aves."
+}

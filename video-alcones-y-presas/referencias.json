@@ -1,0 +1,125 @@
+{
+  "duracion": 16,
+  "grupos": [
+    {
+      "inicio": 0,
+      "fin": 5,
+      "imagenes": [
+        {
+          "archivo": "referencias/01-pexels-35965512.jpg",
+          "url": "https://www.pexels.com/photo/35965512/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Adriaan Westra",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Halcón peregrino, retrato"
+        },
+        {
+          "archivo": "referencias/02-pexels-15833268.jpg",
+          "url": "https://www.pexels.com/photo/15833268/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "chris clark",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Cernícalo en vuelo (género Falco)"
+        },
+        {
+          "archivo": "referencias/03-pexels-18686521.jpg",
+          "url": "https://www.pexels.com/photo/18686521/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Atahan Demir",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Paloma en vuelo"
+        }
+      ]
+    },
+    {
+      "inicio": 5,
+      "fin": 10,
+      "imagenes": [
+        {
+          "archivo": "referencias/04-pexels-36968634.jpg",
+          "url": "https://www.pexels.com/photo/36968634/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Adriaan Westra",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Halcón peregrino en vuelo"
+        },
+        {
+          "archivo": "referencias/05-pexels-32161417.jpg",
+          "url": "https://www.pexels.com/photo/32161417/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Ali",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Paloma en vuelo"
+        },
+        {
+          "archivo": "referencias/06-pexels-18686523.jpg",
+          "url": "https://www.pexels.com/photo/18686523/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Atahan Demir",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Paloma, alas extendidas"
+        }
+      ]
+    },
+    {
+      "inicio": 10,
+      "fin": 15,
+      "imagenes": [
+        {
+          "archivo": "referencias/07-pexels-12264387.jpg",
+          "url": "https://www.pexels.com/photo/12264387/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Oliver Wagenblatt",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Halcón, mirada"
+        },
+        {
+          "archivo": "referencias/08-pexels-12056185.jpg",
+          "url": "https://www.pexels.com/photo/12056185/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Dániel Méhes",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Paloma, maniobra de vuelo"
+        },
+        {
+          "archivo": "referencias/09-pexels-17969528.jpg",
+          "url": "https://www.pexels.com/photo/17969528/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Petr Ganaj",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Halcón en vuelo"
+        }
+      ]
+    },
+    {
+      "inicio": 15,
+      "fin": 16,
+      "imagenes": [
+        {
+          "archivo": "referencias/10-pexels-12826666.jpg",
+          "url": "https://www.pexels.com/photo/12826666/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Wolfgang Wendefeuer",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Halcón, perfil"
+        },
+        {
+          "archivo": "referencias/11-pexels-18686528.jpg",
+          "url": "https://www.pexels.com/photo/18686528/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Atahan Demir",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Paloma en vuelo"
+        },
+        {
+          "archivo": "referencias/12-pexels-30536033.jpg",
+          "url": "https://www.pexels.com/photo/30536033/",
+          "licencia": "Pexels License — https://www.pexels.com/license/",
+          "autor": "Georg Wietschorke",
+          "fecha_consulta": "2026-12-08",
+          "descripcion": "Cernícalo en vuelo (género Falco)"
+        }
+      ]
+    }
+  ]
+}
