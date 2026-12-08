@@ -27,9 +27,10 @@
 - [ ] Frames extraídos **del MP4 final** mirados: subtítulo legible, escena correcta, nada tapado
 
 ## Entrega descargable
-- [ ] Carpeta `video-<tema>/` completa (guion, momentos, script, voz, srt, timings, MP4) y `.zip` en la raíz (sin `__pycache__`)
+- [ ] Carpeta `video-<tema>/` completa (guion, momentos, script, voz, srt, timings) y `.zip` en la raíz (sin `__pycache__` y **sin el MP4**)
+- [ ] **El MP4 NO está commiteado** (ni en la carpeta ni en el zip) — salvo que el usuario lo haya pedido explícitamente («guárdalo como ejemplo»)
 - [ ] `git fetch` antes del push; si el remoto avanzó, rebase (nunca force-push)
-- [ ] Commit + push **solo a la rama de trabajo**; zip verificado en GitHub con `gh api …/contents/…` (size > 0)
-- [ ] Links raw entregados: zip, carpeta y MP4 (el visor no descarga .zip: no alcanza con `present_file`)
-- [ ] MP4 presentado en el visor para preview inmediato
+- [ ] Commit + push **solo a la rama de trabajo**; `git status` sin `.mp4` colados; zip verificado en GitHub con `gh api …/contents/…` (size > 0)
+- [ ] Links raw entregados: zip y carpeta (el visor no descarga .zip: no alcanza con `present_file`)
+- [ ] MP4 entregado con `present_file`: preview inmediato **y descarga** para el usuario (esta es la entrega del video)
 - [ ] Mensaje de entrega con: título, duración, qué se ve por escena, specs verificadas y qué trae la carpeta

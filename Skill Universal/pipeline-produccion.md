@@ -21,11 +21,13 @@ video-<tema>/
   voz.wav             # narración (generate_speech)
   timings.json        # [{start, end, text}] calculado desde la duración real del wav
   subtitulos.srt
-  <tema>.mp4          # video final 720x1280
-video-<tema>.zip      # zip de la carpeta, en la raíz del repo
+  <tema>.mp4          # video final 720x1280 — NO se commitea (ver regla del MP4 abajo)
+video-<tema>.zip      # zip de la carpeta, en la raíz del repo (sin el MP4)
 ```
 
 Los frames van a `/tmp/frames*_base` y `/tmp/frames*_sub` — **nunca** al repo.
+
+**Regla del MP4:** el video final se genera en la carpeta del video (para mirarlo y codificarlo), pero **no se hace `git add` de él ni entra en el zip**. Se entrega con `present_file` (el usuario lo descarga desde el visor). **Excepción: solo se guarda el MP4 en GitHub si el usuario lo pide explícitamente** (ej. «guárdalo como ejemplo»).
 
 ## 2. Render de la animación
 
@@ -73,18 +75,21 @@ El visor de Arena **no descarga .zip** (muestra código). Por eso la entrega es 
 
 ```bash
 rm -rf video-<tema>/__pycache__                          # nunca commitear pycache (§27)
-zip -r video-<tema>.zip video-<tema> -x "*/__pycache__/*"  # zip en la raíz del repo, con la carpeta adentro
+zip -r video-<tema>.zip video-<tema> -x "*/__pycache__/*" -x "*.mp4"   # zip en la raíz del repo, SIN el mp4
 git fetch origin <rama>                                  # el remoto pudo avanzar (otro agente / upload web)
-git add video-<tema> video-<tema>.zip
+git add video-<tema> video-<tema>.zip ":(exclude)video-<tema>/*.mp4"   # el mp4 no entra a git
+git status                                               # confirmar que no se coló ningún .mp4
 git commit -m "Agregar video: <título> (<DUR> s, <estilo>)"
 git push origin <rama>                                   # si lo rechaza: rebase (nunca force-push) — §26
 gh api "repos/yzynadi-lab/ypjhhg/contents/video-<tema>.zip?ref=<rama>" --jq '.size'   # verificar que subió
 ```
 
+**El MP4 no se sube a GitHub** (regla de entrega): solo se entrega con `present_file` para descarga directa desde el visor. Si el usuario pide explícitamente guardarlo («guárdalo como ejemplo»), ahí sí se hace `git add` del `.mp4` y el zip lo incluye.
+
 Links para el usuario (rama = la de la sesión, ej. `arena/0d479fcb-ypjhhg`):
 
 - Zip: `https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/<rama>/video-<tema>.zip`
 - Carpeta: `https://github.com/yzynadi-lab/ypjhhg/tree/<rama>/video-<tema>`
-- MP4: `https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/<rama>/video-<tema>/<tema>.mp4`
+- ~~MP4~~: no está en GitHub (se entrega por el visor; solo existirá este link si el usuario pidió guardarlo como ejemplo)
 
-Y `present_file` sobre el MP4 para que lo vea al instante. En el mensaje de entrega: título, duración, qué se ve por escena, specs verificadas, los 3 links y qué trae la carpeta. Nada de commit a otras ramas ni PRs salvo que se pidan.
+Y **`present_file` sobre el MP4 es la entrega del video** (preview + descarga para el usuario). En el mensaje de entrega: título, duración, qué se ve por escena, specs verificadas, los links y qué trae la carpeta. Nada de commit a otras ramas ni PRs salvo que se pidan.
