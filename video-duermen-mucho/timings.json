@@ -1,0 +1,43 @@
+[
+ {
+  "start": 0.4,
+  "end": 1.55,
+  "text": "DORMIR DOCE HORAS"
+ },
+ {
+  "start": 1.55,
+  "end": 2.7,
+  "text": "Y SEGUIR CANSADO"
+ },
+ {
+  "start": 2.7,
+  "end": 3.85,
+  "text": "NO ES PEREZA"
+ },
+ {
+  "start": 3.85,
+  "end": 5.0,
+  "text": "PUEDE SER APNEA",
+  "hl": "APNEA"
+ },
+ {
+  "start": 5.0,
+  "end": 6.15,
+  "text": "PAUSAS AL RESPIRAR"
+ },
+ {
+  "start": 6.15,
+  "end": 7.683,
+  "text": "CORTAN EL SUEÑO\nPROFUNDO"
+ },
+ {
+  "start": 7.683,
+  "end": 8.833,
+  "text": "MÁNDASELO A QUIEN"
+ },
+ {
+  "start": 8.833,
+  "end": 9.6,
+  "text": "DUERME MUCHO"
+ }
+]
