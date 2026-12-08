@@ -1,0 +1,17 @@
+1
+00:00:00,400 --> 00:00:02,940
+Tu auto no corre:
+pelea con el aire.
+
+2
+00:00:02,940 --> 00:00:07,060
+A cien por hora, la mitad de su fuerza
+va contra el viento.
+
+3
+00:00:07,060 --> 00:00:08,330
+Liso como una gota.
+
+4
+00:00:08,330 --> 00:00:09,600
+Pelea con el aire.

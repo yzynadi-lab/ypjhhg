@@ -1,0 +1,17 @@
+{
+  "paleta": { "oscuro": "#232946", "claro": "#f7ecd2", "luz": "#ffb347" },
+  "nota": "momentos.json estilo Onizuka adaptado a rigging 2D: un momento por idea; la protagonista (la paloma) cambia de estado: camina → pica → vuela.",
+  "cosas": {
+    "paloma": { "modelo": "paloma flat vector riggeada", "props": ["alas", "vaivén de cabeza", "picoteo", "cola"] },
+    "compañeras": { "modelo": "palomas flat vector riggeadas", "props": ["picoteo", "vuelo"] },
+    "plaza": { "icono": "fuente, adoquines y skyline al amanecer", "color": "regla" },
+    "migas": { "icono": "miguitas en el suelo", "tam": 0.6 }
+  },
+  "momentos": [
+    { "palabra": "vuela", "cosa": "paloma", "accion": "camina con vaivén de cabeza entre las migas", "pose": "camina" },
+    { "palabra": "vaivén", "cosa": "paloma", "accion": "la cabeza va y viene con cada paso", "pose": "detalle" },
+    { "palabra": "abre las alas", "cosa": "paloma", "accion": "se agacha y despliega las alas articuladas", "pose": "despegue" },
+    { "palabra": "se va", "cosa": "paloma", "accion": "vuela en diagonal aleteando hacia el sol", "pose": "vuelo" },
+    { "palabra": "Camina, pica y vuela", "cosa": "paloma", "accion": "planea con las alas abiertas; otra paloma sigue picoteando", "pose": "planeo" }
+  ]
+}

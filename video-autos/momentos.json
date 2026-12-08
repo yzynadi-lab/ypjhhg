@@ -1,0 +1,17 @@
+{
+  "paleta": { "oscuro": "#1b2340", "claro": "#f7ecd2", "luz": "#ffb347" },
+  "nota": "momentos.json estilo Onizuka adaptado: un momento por idea; el protagonista (el auto dibujado) cambia de estado: cruza la ruta -> pelea con viento fuerte -> acelera. Los momentos 2 y 3 son sobreposiciones de fotos reales de Wikimedia Commons con credito en pantalla.",
+  "cosas": {
+    "auto": { "modelo": "auto flat vector riggeado de perfil", "props": ["ruedas que giran", "rebote", "cabeceo"] },
+    "viento": { "icono": "lineas de viento en contra", "color": "regla" },
+    "ruta": { "icono": "asfalto, guardarraíl, montañas al atardecer", "color": "regla" },
+    "foto_prius": { "tipo": "sobreposicion", "fuente": "Toyota Prius (2004) - Kowloonese - Wikimedia Commons - CC BY-SA 3.0", "archivo": "fotos/toyota-prius-2004.jpg" },
+    "foto_xl1": { "tipo": "sobreposicion", "fuente": "Volkswagen XL1 - Thomas Wolf - Wikimedia Commons - CC BY-SA 3.0 DE", "archivo": "fotos/volkswagen-xl1.jpg" }
+  },
+  "momentos": [
+    { "palabra": "aire", "cosa": "auto", "accion": "viaja por la ruta; el viento le pega de frente", "pose": "crucero" },
+    { "palabra": "mitad", "cosa": "foto_prius", "accion": "tarjeta con foto real del Prius y su credito; el viento se intensifica", "pose": "sobreposicion" },
+    { "palabra": "gota", "cosa": "foto_xl1", "accion": "tarjeta con foto real del XL1, el auto-gota, y su credito", "pose": "sobreposicion" },
+    { "palabra": "Pelea con el aire", "cosa": "auto", "accion": "acelera a fondo contra el viento", "pose": "aceleracion" }
+  ]
+}
