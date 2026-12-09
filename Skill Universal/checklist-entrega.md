@@ -1,5 +1,15 @@
 # Checklist de entrega
 
+## Bloqueo por cuenta (cuentas-v2)
+
+- [ ] Cuenta pedida coincide con `personaje.json`; no se tomó la de un video anterior.
+- [ ] JPG aprobado abierto, constructor disponible y renderer conectado al perfil correcto.
+- [ ] Frame de escena real aprobado ANTES de render largo; no basta la ficha estática.
+- [ ] Cabello, ropa, colores y accesorios comprobados en al menos cuatro frames del MP4 final.
+- [ ] Si es Cuenta 3: melena oscura + campera violeta + remera clara; NO personaje original.
+- [ ] Si faltan recursos, no se entrega un personaje sustituto; se pide el paquete completo.
+
+
 Estas son las reglas por defecto. Si el usuario pide explícitamente otra cadencia, disposición o formato, registrar y aplicar esa excepción.
 
 ## Guion y planificación

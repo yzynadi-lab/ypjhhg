@@ -1,0 +1,68 @@
+{
+  "archivo": "halcones-y-presas-16s.mp4",
+  "duracion": 16.0,
+  "resolucion": [
+    720,
+    1280
+  ],
+  "fps": 24.0,
+  "frames": 384,
+  "video_codec": "H.264 High",
+  "pixel_format": "yuv420p",
+  "audio_codec": "AAC LC",
+  "audio_sample_rate": 44100,
+  "actividad_audio_final_s": [
+    0.4,
+    15.620000000000001
+  ],
+  "audio_AAC_igual_base": true,
+  "audio_sha256": "b571b3f80c09a72afca254c4c4a2d6910abf682e289ba3c2f1026ca2ce4c013f",
+  "sha256": "a52d2c4615bc0fa2daae507a400a01ef21815290c4bbc221601879708386b7b8",
+  "frames_extraidos": [
+    0,
+    24,
+    119,
+    120,
+    143,
+    144,
+    204,
+    239,
+    240,
+    287,
+    288,
+    359,
+    360,
+    383
+  ],
+  "metodo_extraccion": "ffmpeg -i MP4 -ss frame/24 -frames:v 1",
+  "diferencia_media_pixeles_fotos": {
+    "119/120": [
+      56.926,
+      75.072,
+      28.646
+    ],
+    "239/240": [
+      57.128,
+      119.921,
+      52.79
+    ],
+    "359/360": [
+      72.169,
+      95.752,
+      35.187
+    ],
+    "143/144": [
+      0.054,
+      0.087,
+      0.176
+    ],
+    "287/288": [
+      0.016,
+      0.108,
+      0.111
+    ]
+  },
+  "tests_skill": "13/13 OK",
+  "temporales": "/tmp",
+  "conservar_MP4": true
+}

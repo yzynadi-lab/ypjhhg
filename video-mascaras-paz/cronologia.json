@@ -1,0 +1,193 @@
+{
+  "duracion_s": 70.0,
+  "fps": 24,
+  "frames": 1680,
+  "cortes_escena_s": [
+    6.0,
+    12.0,
+    18.0,
+    24.0,
+    30.0,
+    36.0,
+    42.0,
+    48.0,
+    54.0,
+    60.0,
+    66.0
+  ],
+  "cambios_tres_fotos_s": [
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    55.0,
+    60.0,
+    65.0
+  ],
+  "escenas": [
+    {
+      "inicio_frame": 0,
+      "fin_frame_exclusivo": 144,
+      "inicio_s": 0.0,
+      "fin_s": 6.0
+    },
+    {
+      "inicio_frame": 144,
+      "fin_frame_exclusivo": 288,
+      "inicio_s": 6.0,
+      "fin_s": 12.0
+    },
+    {
+      "inicio_frame": 288,
+      "fin_frame_exclusivo": 432,
+      "inicio_s": 12.0,
+      "fin_s": 18.0
+    },
+    {
+      "inicio_frame": 432,
+      "fin_frame_exclusivo": 576,
+      "inicio_s": 18.0,
+      "fin_s": 24.0
+    },
+    {
+      "inicio_frame": 576,
+      "fin_frame_exclusivo": 720,
+      "inicio_s": 24.0,
+      "fin_s": 30.0
+    },
+    {
+      "inicio_frame": 720,
+      "fin_frame_exclusivo": 864,
+      "inicio_s": 30.0,
+      "fin_s": 36.0
+    },
+    {
+      "inicio_frame": 864,
+      "fin_frame_exclusivo": 1008,
+      "inicio_s": 36.0,
+      "fin_s": 42.0
+    },
+    {
+      "inicio_frame": 1008,
+      "fin_frame_exclusivo": 1152,
+      "inicio_s": 42.0,
+      "fin_s": 48.0
+    },
+    {
+      "inicio_frame": 1152,
+      "fin_frame_exclusivo": 1296,
+      "inicio_s": 48.0,
+      "fin_s": 54.0
+    },
+    {
+      "inicio_frame": 1296,
+      "fin_frame_exclusivo": 1440,
+      "inicio_s": 54.0,
+      "fin_s": 60.0
+    },
+    {
+      "inicio_frame": 1440,
+      "fin_frame_exclusivo": 1584,
+      "inicio_s": 60.0,
+      "fin_s": 66.0
+    },
+    {
+      "inicio_frame": 1584,
+      "fin_frame_exclusivo": 1680,
+      "inicio_s": 66.0,
+      "fin_s": 70.0
+    }
+  ],
+  "intervalos_fotos": [
+    {
+      "inicio_frame": 0,
+      "fin_frame_exclusivo": 120,
+      "inicio_s": 0.0,
+      "fin_s": 5.0
+    },
+    {
+      "inicio_frame": 120,
+      "fin_frame_exclusivo": 240,
+      "inicio_s": 5.0,
+      "fin_s": 10.0
+    },
+    {
+      "inicio_frame": 240,
+      "fin_frame_exclusivo": 360,
+      "inicio_s": 10.0,
+      "fin_s": 15.0
+    },
+    {
+      "inicio_frame": 360,
+      "fin_frame_exclusivo": 480,
+      "inicio_s": 15.0,
+      "fin_s": 20.0
+    },
+    {
+      "inicio_frame": 480,
+      "fin_frame_exclusivo": 600,
+      "inicio_s": 20.0,
+      "fin_s": 25.0
+    },
+    {
+      "inicio_frame": 600,
+      "fin_frame_exclusivo": 720,
+      "inicio_s": 25.0,
+      "fin_s": 30.0
+    },
+    {
+      "inicio_frame": 720,
+      "fin_frame_exclusivo": 840,
+      "inicio_s": 30.0,
+      "fin_s": 35.0
+    },
+    {
+      "inicio_frame": 840,
+      "fin_frame_exclusivo": 960,
+      "inicio_s": 35.0,
+      "fin_s": 40.0
+    },
+    {
+      "inicio_frame": 960,
+      "fin_frame_exclusivo": 1080,
+      "inicio_s": 40.0,
+      "fin_s": 45.0
+    },
+    {
+      "inicio_frame": 1080,
+      "fin_frame_exclusivo": 1200,
+      "inicio_s": 45.0,
+      "fin_s": 50.0
+    },
+    {
+      "inicio_frame": 1200,
+      "fin_frame_exclusivo": 1320,
+      "inicio_s": 50.0,
+      "fin_s": 55.0
+    },
+    {
+      "inicio_frame": 1320,
+      "fin_frame_exclusivo": 1440,
+      "inicio_s": 55.0,
+      "fin_s": 60.0
+    },
+    {
+      "inicio_frame": 1440,
+      "fin_frame_exclusivo": 1560,
+      "inicio_s": 60.0,
+      "fin_s": 65.0
+    },
+    {
+      "inicio_frame": 1560,
+      "fin_frame_exclusivo": 1680,
+      "inicio_s": 65.0,
+      "fin_s": 70.0
+    }
+  ]
+}

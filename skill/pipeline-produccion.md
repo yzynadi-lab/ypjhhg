@@ -1,5 +1,10 @@
 # Pipeline de producción (paso a paso)
 
+## Paso 0 obligatorio: personaje de Cuenta N (cuentas-v2)
+
+Antes del guion, aplicar `../CUENTAS.md`. Si el pedido tiene Cuenta 1–7, abrir su JPG y guardar el perfil con `../animacion_nijima/cuentas/seleccionar.py`. El renderer debe consumirlo; no copiar el personaje fijo del ejemplo. **Cuenta 3 lleva melena oscura y campera violeta**, no remera negra. Usar el adaptador `render_actor.py` para una prueba y revisar también un frame de la escena real antes de renderizar el video entero. Si faltan recursos, detenerse, nunca hacer fallback. Conservar el perfil en el proyecto y comparar contra frames del MP4 final.
+
+
 ## 0. Entorno (una sola vez por sandbox)
 
 ```bash

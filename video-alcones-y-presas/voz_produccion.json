@@ -1,0 +1,20 @@
+{
+  "voice_id": "voice-00",
+  "seleccion": "asignada automáticamente al omitir audición",
+  "duracion_original": 16.416507936507937,
+  "actividad_original": [
+    0.16,
+    16.22
+  ],
+  "atempo": 1.056578947368421,
+  "delay_ms": 400,
+  "metodo": "Actividad a 20 ms; límites de 9 frases ajustados a pausas reales de 0.28–0.40 s, no reparto proporcional por palabras",
+  "duracion_final": 16,
+  "archivo_final": "voz-final.wav",
+  "correccion": "Se restablecieron PTS después de atempo y adelay; la pasada intermedia voz.wav se conserva pero no se usa.",
+  "actividad_final_medida": [
+    0.4,
+    15.62
+  ],
+  "duracion_final_medida": 16.0
+}

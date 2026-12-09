@@ -1,9 +1,21 @@
 ---
 name: generar-videos-ypjhhg
-description: Genera videos cortos verticales (10–30 s) para el repo ypjhhg con el método de Onizuka (guion con gancho, remates y momentos) y animación por código en 4 estilos — corazón 3D low-poly, personajes 2D articulados, animales 2D (cocodrilos) y flat vector con rigging (caballos) — con voz en español, subtítulos quemados y entrega descargable por GitHub (carpeta + .zip). Úsala siempre que pidan hacer un video nuevo en este repo.
+description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) para el repo ypjhhg con el método de Onizuka (guion con gancho, remates y momentos) y animación por código en 4 estilos — corazón 3D low-poly, personajes 2D articulados, animales 2D (cocodrilos) y flat vector con rigging (caballos) — con voz en español, subtítulos quemados y entrega descargable por GitHub (carpeta + .zip). Úsala siempre que pidan hacer un video nuevo en este repo.
 ---
 
 # Generar videos (método Onizuka + pipelines de este repo)
+
+<!-- CUENTAS-V2: PRIORIDAD DE ENTRADA -->
+## OBLIGATORIO ANTES DE GENERAR: Cuenta 1–7
+
+**Si el pedido incluye una cuenta, esta regla prevalece sobre todos los personajes de los ejemplos.** Cuenta 1: castaño/remera negra. Cuenta 2: rulos/anteojos/buzo mostaza. **Cuenta 3: melena oscura/campera violeta/remera clara, NUNCA el personaje original.** Cuenta 4: rubio/campera de jean. Cuenta 5: pelirrojo/pecas/remera verde. Cuenta 6: rodete/aros/suéter bordó. Cuenta 7: canoso/barba/camisa azul.
+
+Leer **`../CUENTAS.md`** y `../animacion_nijima/cuentas/README.md` antes del guion. Abrir el JPG aprobado, guardar `personaje.json` con el selector y hacer que **el renderer consuma ese perfil**. Comprobar un frame de la escena real antes del render largo y volver a comprobarlo en el MP4 final. Etiquetar un video «Cuenta 3» no cambia al personaje.
+
+**Sin catálogo, JPG o constructor: DETENERSE. No sustituir por Cuenta 1.** Cargar el paquete completo **`skills-cuentas-v2.zip`**, que incluye todas las dependencias. No generar un video si el pedido de video aparece solo como ejemplo de cómo usar la skill.
+
+<!-- /CUENTAS-V2 -->
+
 
 Esta skill junta **todo lo aprendido haciendo los primeros 4 videos** de este repo y **lo bueno del proyecto Onizuka** (`onizuka.zip` en la rama `main` de este mismo repo; leído como datos, sin ejecutar su código). Un agente nuevo debe poder leer esta carpeta y producir un video igual de bien, sin redescubrir nada.
 

@@ -1,0 +1,56 @@
+[
+  {
+    "start": 0.4,
+    "end": 2.179,
+    "text": "EL HALCÓN\nNO SIEMPRE GANA",
+    "hl": "HALCÓN"
+  },
+  {
+    "start": 2.312,
+    "end": 3.116,
+    "text": "¿SU ARMA?",
+    "hl": "ARMA"
+  },
+  {
+    "start": 3.258,
+    "end": 4.28,
+    "text": "LA VELOCIDAD",
+    "hl": "VELOCIDAD"
+  },
+  {
+    "start": 4.432,
+    "end": 5.227,
+    "text": "¿Y LA PRESA?",
+    "hl": "PRESA"
+  },
+  {
+    "start": 5.359,
+    "end": 6.836,
+    "text": "UN GIRO\nINESPERADO",
+    "hl": "GIRO"
+  },
+  {
+    "start": 7.025,
+    "end": 9.013,
+    "text": "EL PEREGRINO\nSE LANZA EN PICADO",
+    "hl": "PICADO"
+  },
+  {
+    "start": 9.183,
+    "end": 11.417,
+    "text": "PERO UNA PALOMA\nPUEDE ESQUIVARLO",
+    "hl": "ESQUIVARLO"
+  },
+  {
+    "start": 11.568,
+    "end": 13.48,
+    "text": "CAZAR NO ES\nGANAR SIEMPRE",
+    "hl": "SIEMPRE"
+  },
+  {
+    "start": 13.65,
+    "end": 15.6,
+    "text": "ES UNA CARRERA\nPOR SOBREVIVIR",
+    "hl": "SOBREVIVIR"
+  }
+]

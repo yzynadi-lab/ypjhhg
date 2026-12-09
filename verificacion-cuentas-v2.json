@@ -1,0 +1,12 @@
+{
+  "version": "cuentas-v2",
+  "tests_nijima": 27,
+  "paquete_autocontenido": true,
+  "instalacion_aislada_cuenta3": true,
+  "fichas_aprobadas_reproducidas_exactamente": 7,
+  "paquetes_sincronizados": 6,
+  "zip_originales_respaldados": 5,
+  "sha256": "2bd102c3959e624f7302f14672304ba6bd66c63ca4e2326ab7803ede420d6619",
+  "limite": "No se inspeccionó el otro chat ni su MP4. El adaptador valida el perfil; la identidad del MP4 requiere revisión visual.",
+  "rama": "arena/67e7c69a-ypjhhg"
+}

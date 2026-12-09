@@ -1,9 +1,21 @@
 ---
 name: skill-universal
-description: Genera videos cortos verticales (10–30 s) con el método Onizuka y animación por código en cinco estilos (corazón 3D, personajes y animales 2D, flat vector y flat vector HD) o chibi HD con /animacion_nijima, voz en español y subtítulos. Por defecto cambia de escena cada 6 s, mantiene movimientos y superpone tres imágenes web del tema en tamaños descendentes, que cambian cada 5 s siguiendo imagenes_superpuesta_oficial.png. Entrega carpeta y ZIP por GitHub. Respeta la rama asignada por la plataforma.
+description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) con el método Onizuka y animación por código en cinco estilos (corazón 3D, personajes y animales 2D, flat vector y flat vector HD) o chibi HD con /animacion_nijima, voz en español y subtítulos. Por defecto cambia de escena cada 6 s, mantiene movimientos y superpone tres imágenes web del tema en tamaños descendentes, que cambian cada 5 s siguiendo imagenes_superpuesta_oficial.png. Entrega carpeta y ZIP por GitHub. Respeta la rama asignada por la plataforma.
 ---
 
 # Skill Universal — Generar videos (método Onizuka + pipelines probados)
+
+<!-- CUENTAS-V2: PRIORIDAD DE ENTRADA -->
+## OBLIGATORIO ANTES DE GENERAR: Cuenta 1–7
+
+**Si el pedido incluye una cuenta, esta regla prevalece sobre todos los personajes de los ejemplos.** Cuenta 1: castaño/remera negra. Cuenta 2: rulos/anteojos/buzo mostaza. **Cuenta 3: melena oscura/campera violeta/remera clara, NUNCA el personaje original.** Cuenta 4: rubio/campera de jean. Cuenta 5: pelirrojo/pecas/remera verde. Cuenta 6: rodete/aros/suéter bordó. Cuenta 7: canoso/barba/camisa azul.
+
+Leer **`../CUENTAS.md`** y `../animacion_nijima/cuentas/README.md` antes del guion. Abrir el JPG aprobado, guardar `personaje.json` con el selector y hacer que **el renderer consuma ese perfil**. Comprobar un frame de la escena real antes del render largo y volver a comprobarlo en el MP4 final. Etiquetar un video «Cuenta 3» no cambia al personaje.
+
+**Sin catálogo, JPG o constructor: DETENERSE. No sustituir por Cuenta 1.** Cargar el paquete completo **`skills-cuentas-v2.zip`**, que incluye todas las dependencias. No generar un video si el pedido de video aparece solo como ejemplo de cómo usar la skill.
+
+<!-- /CUENTAS-V2 -->
+
 
 Esta skill junta **todo lo aprendido haciendo los 5 videos** de este repo (del corazón 3D a las palomas en HD) y **lo bueno del proyecto Onizuka** (`onizuka.zip` en la rama `main` de este mismo repo; leído como datos, sin ejecutar su código). Un agente nuevo debe poder leer esta carpeta y producir un video igual de bien, sin redescubrir nada.
 
@@ -31,6 +43,14 @@ Esta skill junta **todo lo aprendido haciendo los 5 videos** de este repo (del c
 Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variación de los anteriores. Entrega por GitHub: carpeta `video-<tema>/` (guion, momentos, script, voz, srt, timings) + `.zip` en la raíz + links directos de descarga.
 
 **Entrega del MP4 (flujo temporal):** el video final **sí se sube** a `video-<tema>/` en git para entregar el link `raw.githubusercontent.com` de descarga (el preview del sandbox no le llega al usuario). **En cuanto el usuario confirme que lo descargó, elimina el MP4 del repo** (carpeta y zip) para que no quede guardado — a menos que pida explícitamente «guárdalo como ejemplo», en cuyo caso se queda. El visor no descarga `.zip` (muestra código): zip y MP4 se entregan por links raw de GitHub.
+
+## Cuentas — selección de personaje
+
+Cuando el usuario pida un video «con la cuenta 1», «cuenta 2», … «cuenta 7», aplicar **`animacion_nijima/SKILL.md` → Cuentas** y leer `animacion_nijima/cuentas/README.md` antes del guion. Son siete identidades visuales aprobadas, no conexiones a redes sociales. El catálogo canónico es `animacion_nijima/cuentas/perfiles.json`: no mantener otro catálogo en esta skill ni sustituirlo por un personaje de las recetas 2D. Guardar la selección en `personaje.json` del video. Si no está claro qué cuenta usar, preguntar.
+
+La distribución actual de ese módulo es `animacion_nijima-cuentas.zip`, con los siete JPG y constructores incluidos. Mantener su ropa, cabello y accesorios; variar la expresión y el movimiento según el tema.
+
+**Preferencia vigente del usuario sobre conservación:** no borrar los MP4 ni recursos anteriores sin autorización explícita. Esta instrucción sustituye las indicaciones de borrado automático tras descarga del flujo temporal y archivos históricos.
 
 ## Flujo obligatorio (en orden)
 
