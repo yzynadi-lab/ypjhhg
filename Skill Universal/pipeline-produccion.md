@@ -38,7 +38,7 @@ video-<tema>/
   referencias.json       # manifiesto para el montaje de las fotos
   fuentes.md             # URL de cada foto, autor, licencia y fecha de consulta
   referencias/           # fotografías web usadas en el video
-  <tema>.mp4             # final temporal para link raw de descarga
+  <tema>.mp4             # final: se sube a Drive y se borra del repo (no se commitea)
 video-<tema>.zip         # carpeta de producción sin MP4 ni cachés
 ```
 
@@ -154,17 +154,29 @@ Comprobar duración exacta, 720×1280, 24 fps, H.264/yuv420p y audio. **Mirar fr
 
 Inspeccionar ambos lados de **cada** cambio de fotos y de escena (en 6 s son los frames 143/144 a 24 fps), además del inicio y final. Deben existir tres fotos completas, cambiar las tres, mantenerse las proporciones y no taparse personajes ni texto. Revisar que el audio se escuche sincronizado y la animación tenga movimiento.
 
-## 7. ZIP, GitHub y entrega
+## 7. Google Drive, ZIP y entrega
 
-El MP4 se sube **temporalmente** para dar el enlace raw; el ZIP no lo incluye. Solo se retira tras confirmación de descarga, salvo «guárdalo como ejemplo».
+**Regla fija:** el MP4 se sube a Google Drive y **después** se borra del repositorio. El ZIP no lo incluye y sí se queda en GitHub.
 
 ```bash
 rm -rf video-<tema>/__pycache__
-zip -r video-<tema>.zip video-<tema> -x '*/__pycache__/*' -x '*.mp4'
-git fetch origin                         # integrar con rebase si la rama remota avanzó
-git add video-<tema> video-<tema>.zip
-git commit -m 'Agregar video: <tema>'
-git push origin <rama-asignada>            # nunca force-push ni cambiar a otra rama
+zip -r video-<tema>.zip video-<tema> -x '*/__pycache__/*' -x '*.mp4'   # ZIP sin MP4
 ```
 
-Verificar el ZIP y el MP4 con `gh api repos/.../contents/...?...`, entregar sus URLs raw junto con la carpeta y abrir el MP4 con `present_file`. Pedir confirmación de descarga antes de retirarlo.
+1. Crear (o reutilizar) la carpeta de Drive de la entrega y subir el MP4 con la herramienta `google_drive` (`upload_file`, `file_path` local). Anotar `id`, `web_view_link` y tamaño.
+2. Publicar la carpeta con `make_public` (rol `reader`, `allow_file_discovery: false`).
+3. Comprobar que el tamaño subido coincide con el del archivo local y que el enlace abre.
+4. Borrar el MP4 del repo y commitear el borrado por separado, con el ID de Drive en el mensaje:
+
+```bash
+git rm video-<tema>/<tema>.mp4
+git fetch origin                          # integrar con rebase si la rama remota avanzó
+git add video-<tema> video-<tema>.zip
+git commit -m 'Entrega <tema>: MP4 en Drive <ID> y se retira del repo'
+git push origin <rama-asignada>             # nunca force-push ni cambiar a otra rama
+git ls-files '*.mp4'                       # no debe listar el video entregado
+```
+
+5. Entregar al usuario el enlace de Drive del video, la carpeta de Drive y el enlace del ZIP; abrir el MP4 con `present_file` cuando el visor lo permita. Verificar el ZIP con `gh api repos/.../contents/...?...`. No se entregan enlaces `raw` de MP4: el archivo ya no está en el repo.
+
+Si Drive falla, el MP4 se queda en el repo y se avisa; nunca se borra antes de tener la copia en Drive con enlace comprobado.

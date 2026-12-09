@@ -1,6 +1,6 @@
 # Antes vs ahora: cómo cambiaron 5 grupos de K-pop desde su debut
 
-**Video:** `kpop-cuenta-5.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
+**Video (en Google Drive):** `kpop-cuenta-5.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
 H.264/yuv420p + AAC · 4.82 MB.
 
 **Cuenta 5** — Ondas cobrizas · Remera verde (PELIRROJO VERDE).
@@ -35,4 +35,10 @@ python3 ../animacion_nijima/scripts/overlay_subs_reel_hd.py --in /tmp/frames_kpo
   --out /tmp/frames_kpop_sub --timings timings.json --fps 24 --text-y 1000 --font-size 54
 ```
 
-El MP4 se conserva: no se elimina sin autorización.
+## Dónde está el video
+
+El MP4 vive en **Google Drive**: https://drive.google.com/file/d/11z00nuMz53YwGI3mIar7DKFEn1jl_JFC/view
+
+Por la regla vigente de la skill, el video se sube a Drive y después se retira del
+repositorio de GitHub, así que aquí quedan solo el proyecto, las fuentes y el ZIP
+(que nunca incluyó el MP4). ID de Drive: `11z00nuMz53YwGI3mIar7DKFEn1jl_JFC` · 4.82 MB · 70,00 s.

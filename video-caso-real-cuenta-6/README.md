@@ -1,6 +1,6 @@
 # El caso real que nunca se resolvió y que todavía da escalofríos (Parte 1)
 
-**Video:** `caso-real-cuenta-6.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
+**Video (en Google Drive):** `caso-real-cuenta-6.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
 H.264/yuv420p + AAC · 4.42 MB.
 
 **Cuenta 6** — Rodete oscuro · Suéter bordó (RODETE BORDÓ).
@@ -35,4 +35,10 @@ python3 ../animacion_nijima/scripts/overlay_subs_reel_hd.py --in /tmp/frames_cas
   --out /tmp/frames_caso-real_sub --timings timings.json --fps 24 --text-y 1000 --font-size 54
 ```
 
-El MP4 se conserva: no se elimina sin autorización.
+## Dónde está el video
+
+El MP4 vive en **Google Drive**: https://drive.google.com/file/d/1LjFtiJZt-oqVNveaFb1hF83IgPDpuoL-/view
+
+Por la regla vigente de la skill, el video se sube a Drive y después se retira del
+repositorio de GitHub, así que aquí quedan solo el proyecto, las fuentes y el ZIP
+(que nunca incluyó el MP4). ID de Drive: `1LjFtiJZt-oqVNveaFb1hF83IgPDpuoL-` · 4.42 MB · 70,00 s.

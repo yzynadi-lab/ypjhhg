@@ -1,6 +1,6 @@
 # 7 animes poco conocidos que son mejores que los famosos
 
-**Video:** `animes-cuenta-7.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
+**Video (en Google Drive):** `animes-cuenta-7.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
 H.264/yuv420p + AAC · 4.18 MB.
 
 **Cuenta 7** — Cabello canoso · Camisa azul (CANAS & AZUL).
@@ -35,4 +35,10 @@ python3 ../animacion_nijima/scripts/overlay_subs_reel_hd.py --in /tmp/frames_ani
   --out /tmp/frames_animes_sub --timings timings.json --fps 24 --text-y 1000 --font-size 54
 ```
 
-El MP4 se conserva: no se elimina sin autorización.
+## Dónde está el video
+
+El MP4 vive en **Google Drive**: https://drive.google.com/file/d/1SwmOOz4OQbsDpGYCWrAJhLstrGz3hzev/view
+
+Por la regla vigente de la skill, el video se sube a Drive y después se retira del
+repositorio de GitHub, así que aquí quedan solo el proyecto, las fuentes y el ZIP
+(que nunca incluyó el MP4). ID de Drive: `1SwmOOz4OQbsDpGYCWrAJhLstrGz3hzev` · 4.18 MB · 70,00 s.

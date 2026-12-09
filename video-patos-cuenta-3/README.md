@@ -4,7 +4,7 @@
 
 ## Descargas
 
-- MP4: https://github.com/yzynadi-lab/ypjhhg/raw/arena/35ce671f-ypjhhg/video-patos-cuenta-3/patos-alimentar-cuenta-3.mp4
+- MP4 (Google Drive): https://drive.google.com/file/d/15n8xM84I07vHx7iI4Vbzm9ljib07nRg5/view
 - Proyecto ZIP (sin MP4): https://github.com/yzynadi-lab/ypjhhg/raw/arena/35ce671f-ypjhhg/video-patos-cuenta-3/patos-alimentar-cuenta-3-proyecto.zip
 - Google Drive, carpeta «videos»: https://drive.google.com/drive/folders/1fOzpnbCFf8VHwKvfco1nJr4AWZuk204_ (archivo `patos-alimentar-cuenta-3.mp4`)
 
@@ -31,7 +31,7 @@ Gancho en el primer segundo («Dicen que no alimentes a los patos») y cierre co
 - `render_patos.py`: render de los 480 frames; `personaje.json`: perfil de la Cuenta 3 que consume el render (sin fallback a otro perfil).
 - `voz.wav`: voz final; `voz_bueno.wav`: respaldo del audio sin acelerar.
 
-El ZIP de entrega excluye el MP4 y las cachés; el video se descarga aparte. **Conservar el MP4: no eliminar sin autorización.** Ningún video o recurso previo se reemplaza.
+El ZIP de entrega excluye el MP4 y las cachés; el video se entrega por Google Drive. Según la regla vigente, el MP4 se retira del repositorio una vez verificado en Drive: el archivo quedó en la carpeta de Drive del proyecto. Ningún recurso previo se reemplaza.
 
 ## Reproducir
 

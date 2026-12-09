@@ -1,6 +1,6 @@
 ---
 name: animacion_nijima
-description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) con animación 3D chibi suave ALTA CALIDAD estilo reels de Instagram — cabeza esférica sombreada por normales, pelo casco con mechón, torso negro redondeado, habitación minimalista y subtítulos bold con caja roja — render directo 720×1280 con supersampling 2× (nada pixelado/borroso), voz en español sincronizada por palabra y entrega por link raw. Por defecto cambia de escena cada 6 s y superpone tres imágenes web del tema que cambian cada 5 s. Incluye Cuentas 1–7 con personajes fijos aprobados; «con la cuenta N» selecciona su identidad. Invócala como /animacion_nijima cuando pidan una animación «tipo Instagram/reel», «chibi 3D», «estilo HD» o «esas capturas». NO uses las recetas 2D de 540×960 de otras skills para este estilo: se ve mala.
+description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) con animación 3D chibi suave ALTA CALIDAD estilo reels de Instagram — cabeza esférica sombreada por normales, pelo casco con mechón, torso negro redondeado, habitación minimalista y subtítulos bold con caja roja — render directo 720×1280 con supersampling 2× (nada pixelado/borroso), voz en español sincronizada por palabra; el MP4 se entrega por Google Drive y no se conserva en GitHub. Por defecto cambia de escena cada 6 s y superpone tres imágenes web del tema que cambian cada 5 s. Incluye Cuentas 1–7 con personajes fijos aprobados; «con la cuenta N» selecciona su identidad. Invócala como /animacion_nijima cuando pidan una animación «tipo Instagram/reel», «chibi 3D», «estilo HD» o «esas capturas». NO uses las recetas 2D de 540×960 de otras skills para este estilo: se ve mala.
 ---
 
 # /animacion_nijima — Animación 3D chibi suave (estilo reel, calidad HD)
@@ -52,7 +52,7 @@ Si saltas alguna, el video se verá peor que los ejemplos. El usuario nota la di
 5. **Voz:** mide la actividad real del wav; `atempo` **objetivo ≤ 1,30, nunca > 1,35**. El TTS varía entre muestras (1,8–2,2 palabras/s): si sale lento, **regenera el mismo texto** hasta conseguir muestra buena.
 6. **Subtítulos estilo reel:** bold MAYÚSCULAS, contorno negro grueso, **caja roja** en la palabra clave (`"hl"` en timings.json), `--text-y 1000` (sobre la manta, nunca tapa la cara), `\n` para partir líneas largas.
 7. **Verifica el MP4 final:** duración exacta, 720×1280, 24 fps y frames **del MP4** con `-i archivo -ss <t>` (el `-ss` va DESPUÉS de `-i`). Revisa los frames de ambos lados de cada corte y cambio de fotografías, además de subtítulos y escena ya codificados.
-8. **Entrega** por el flujo de `Skill Universal/`: carpeta + zip sin MP4 → sube el MP4 para el link raw. **Preferencia vigente del usuario: conservar los MP4 y los recursos anteriores; no eliminar sin autorización explícita.** Esta preferencia sustituye la retirada automática tras descarga de recetas antiguas.
+8. **Entrega** por el flujo de `Skill Universal/`: carpeta + zip sin MP4 → **sube el MP4 a Google Drive**, publica el enlace y compruébalo → **después elimínalo del repo** (`git rm`) y anota el enlace de Drive en el README. Instrucción vigente del usuario (2026-12-09): cada video generado se agrega a Drive y luego se elimina de la raíz de GitHub; nunca antes de que la copia en Drive esté verificada.
 9. **Escenas y movimiento:** cambia de escena cada 6 s (6, 12, 18…) y mantén movimientos naturales pertinentes al tema en cada escena. El tramo final puede durar menos de 6 s.
 10. **Tres imágenes referenciales:** sobre el video terminado, coloca tres fotos web del tema siguiendo `referencia/imagenes_superpuesta_oficial.png`. Cambia las tres por otras distintas cada 5 s, independientemente de los cortes de escena. Conserva fuentes y licencias. Estas reglas son por defecto, salvo indicación explícita distinta del usuario.
 
@@ -207,7 +207,7 @@ Los paneles son transparentes fuera de los tres recuadros; el audio AAC se conse
 
 ### 8. Entrega (ver `Skill Universal/`)
 
-Carpeta + zip sin MP4 → sube el MP4 → links raw (zip, carpeta, MP4) + `present_file`. Conservar el MP4 hasta autorización explícita de borrado. Incluir `personaje.json` y la cuenta elegida en el ZIP cuando corresponda. El preview del sandbox **no le llega al usuario**: el link raw es el canal que funciona.
+Carpeta + zip sin MP4 → MP4 a Google Drive (enlace verificado) → borrar el MP4 del repo → enlaces de Drive + zip en GitHub + `present_file`. Incluir `personaje.json` y la cuenta elegida en el ZIP cuando corresponda. El preview del sandbox **no le llega al usuario**: el enlace de Drive es el canal del video.
 
 ## Definition of done (checklist antes de entregar)
 
@@ -223,7 +223,7 @@ Carpeta + zip sin MP4 → sube el MP4 → links raw (zip, carpeta, MP4) + `prese
 - [ ] Subtítulos con caja roja en la palabra clave, `--text-y 1000`
 - [ ] Fotos añadidas al video base en una pasada final; audio preservado
 - [ ] MP4 verificado (duración exacta + frames anteriores y posteriores a cambios de 5 y 6 s)
-- [ ] Entrega por flujo raw-link; MP4 conservado hasta autorización explícita
+- [ ] MP4 en Google Drive con enlace verificado y retirado del repo; ZIP (sin MP4) en GitHub
 
 ## Ejemplos canónicos (estudia sus scripts)
 

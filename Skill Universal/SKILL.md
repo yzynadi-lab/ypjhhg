@@ -1,6 +1,6 @@
 ---
 name: skill-universal
-description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) con el método Onizuka y animación por código en cinco estilos (corazón 3D, personajes y animales 2D, flat vector y flat vector HD) o chibi HD con /animacion_nijima, voz en español y subtítulos. Por defecto cambia de escena cada 6 s, mantiene movimientos y superpone tres imágenes web del tema en tamaños descendentes, que cambian cada 5 s siguiendo imagenes_superpuesta_oficial.png. Entrega carpeta y ZIP por GitHub. Respeta la rama asignada por la plataforma.
+description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) con el método Onizuka y animación por código en cinco estilos (corazón 3D, personajes y animales 2D, flat vector y flat vector HD) o chibi HD con /animacion_nijima, voz en español y subtítulos. Por defecto cambia de escena cada 6 s, mantiene movimientos y superpone tres imágenes web del tema en tamaños descendentes, que cambian cada 5 s siguiendo imagenes_superpuesta_oficial.png. Cada video generado se sube a Google Drive y se entrega por su enlace; el MP4 no se conserva en GitHub (solo la carpeta de producción y su ZIP). Respeta la rama asignada por la plataforma.
 ---
 
 # Skill Universal — Generar videos (método Onizuka + pipelines probados)
@@ -40,9 +40,11 @@ Esta skill junta **todo lo aprendido haciendo los 5 videos** de este repo (del c
 
 ## Cuándo se usa
 
-Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variación de los anteriores. Entrega por GitHub: carpeta `video-<tema>/` (guion, momentos, script, voz, srt, timings) + `.zip` en la raíz + links directos de descarga.
+Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variación de los anteriores. Entrega: **video en Google Drive** (enlace directo) + carpeta `video-<tema>/` (guion, momentos, script, srt, timings, fotos, fuentes) y su `.zip` en GitHub. El MP4 nunca queda en el repositorio.
 
-**Entrega del MP4 (flujo temporal):** el video final **sí se sube** a `video-<tema>/` en git para entregar el link `raw.githubusercontent.com` de descarga (el preview del sandbox no le llega al usuario). **En cuanto el usuario confirme que lo descargó, elimina el MP4 del repo** (carpeta y zip) para que no quede guardado — a menos que pida explícitamente «guárdalo como ejemplo», en cuyo caso se queda. El visor no descarga `.zip` (muestra código): zip y MP4 se entregan por links raw de GitHub.
+**Entrega del MP4 (regla obligatoria desde 2026-12-09):** todo video generado **se sube primero a Google Drive** (carpeta de la serie o `Serie …`) y se entrega por el enlace de Drive, que es el único canal del archivo de video. **Después de comprobar que la subida existe y el enlace abre, el MP4 se elimina del repositorio de GitHub** — de la carpeta `video-<tema>/` y de la raíz — y no se vuelve a commitear. En el repo quedan solo la carpeta de producción sin MP4, el ZIP (que nunca incluye el MP4), `fuentes.md` y el enlace de Drive anotado en el `README.md` del video y en el índice de la serie. La única excepción es que el usuario pida explícitamente «guárdalo en el repo como ejemplo».
+
+**Nunca al revés:** no se borra ningún MP4 del repo antes de que exista la copia en Drive con enlace verificado. Si Drive falla (app desconectada, cuota, error de subida), el MP4 se queda en el repo y se avisa al usuario.
 
 ## Cuentas — selección de personaje
 
@@ -50,7 +52,7 @@ Cuando el usuario pida un video «con la cuenta 1», «cuenta 2», … «cuenta 
 
 La distribución actual de ese módulo es `animacion_nijima-cuentas.zip`, con los siete JPG y constructores incluidos. Mantener su ropa, cabello y accesorios; variar la expresión y el movimiento según el tema.
 
-**Preferencia vigente del usuario sobre conservación:** no borrar los MP4 ni recursos anteriores sin autorización explícita. Esta instrucción sustituye las indicaciones de borrado automático tras descarga del flujo temporal y archivos históricos.
+**Conservación y borrado (instrucción vigente del usuario, 2026-12-09):** cada video generado **debe** agregarse a Google Drive y **luego** eliminarse de la raíz de GitHub. Es una autorización explícita de borrado del MP4 en el repo, limitada a videos que ya estén en Drive con enlace comprobado. Los recursos que no son video (guiones, fotos con licencia, fuentes, scripts, ZIP de producción) se conservan. Los videos históricos que todavía no están en Drive no se borran hasta subirlos.
 
 ## Flujo obligatorio (en orden)
 
@@ -61,7 +63,20 @@ La distribución actual de ese módulo es `animacion_nijima-cuentas.zip`, con lo
 5. **Voz y subtítulos:** registrar una voz en este chat con `add_voice`, generar el WAV, medir actividad real y usar `atempo` objetivo ≤1,30, nunca >1,35. Sincronizar `timings.json` y subtítulos con la voz; si se pide Nijima, mayúsculas bold, contorno negro y caja roja en la palabra `hl`, `--text-y 1000`.
 6. **Video base:** terminar y codificar la animación con voz y subtítulos. Después, en una pasada independiente, aplicar los grupos de tres fotografías con `scripts/agregar_imagenes_referenciales.py`; el audio se conserva. Las capas intermedias también van a `/tmp`.
 7. **Verificación final:** comprobar MP4 de duración exacta, 720×1280 y 24 fps; extraer frames del MP4 final con `-ss` **después de `-i`**. Revisar ambos lados de cada corte de escena y de cada cambio de imágenes (por ejemplo, frames 119/120 en 5 s), y que no tapen caras ni subtítulos.
-8. **Entrega:** ZIP de producción sin MP4 ni cachés; subir también el MP4 temporal en la rama asignada para dar el link raw; hacer `git fetch` antes del push y rebase si avanzó el remoto, nunca force-push. Verificar ZIP y MP4 con `gh api`, dar links y `present_file`. Retirar el MP4 solo cuando el usuario confirme su descarga, salvo que pida conservarlo como ejemplo.
+8. **Entrega:** subir el MP4 a Google Drive (herramienta `google_drive`: carpeta de la serie + `upload_file`), hacer pública la carpeta si hace falta y **comprobar el enlace**. Recién entonces eliminar el MP4 del repo (`git rm`) y anotar el enlace de Drive en `README.md`. Dejar en GitHub el ZIP de producción sin MP4 ni cachés; `git fetch` antes del push y rebase si avanzó el remoto, nunca force-push. Verificar el ZIP con `gh api`, dar el enlace de Drive y abrir el MP4 con `present_file`.
+
+## Entrega en Google Drive y limpieza de GitHub (obligatorio)
+
+El archivo de video vive en **Google Drive**, no en el repositorio. Secuencia exacta:
+
+1. **Subir:** `create_file` con `mime_type: application/vnd.google-apps.folder` para la carpeta de la entrega y `upload_file` con `file_path` del MP4 en el workspace, un archivo por video con nombre `cuenta-N-tema.mp4`.
+2. **Publicar:** `make_public` sobre la carpeta (rol `reader`, `allow_file_discovery: false`) o sobre cada archivo; sin esto el usuario no puede abrir el enlace.
+3. **Comprobar:** que `upload_file` devuelva `id` y `web_view_link` y que el tamaño subido coincida con el del MP4 local. Si algo no coincide se vuelve a subir; no se borra nada.
+4. **Anotar:** el enlace de Drive va en el `README.md` del video y en el índice de la serie, junto a duración, resolución y licencias.
+5. **Borrar del repo:** `git rm` del MP4 (carpeta y raíz) y commit explícito del borrado, mencionando el ID de Drive en el mensaje para dejar rastro. El ZIP se rearma **sin** el MP4 antes de ese commit.
+6. **Verificar:** `git ls-files '*.mp4'` no debe listar los videos entregados, salvo los que el usuario haya pedido conservar como ejemplo.
+
+En la entrega al usuario: enlace de Drive de cada video, carpeta de Drive con todo y enlaces del ZIP en GitHub. No se entregan enlaces `raw` de MP4, porque el archivo ya no está en el repo.
 
 ## Regla visual oficial: tres imágenes y dos relojes
 
@@ -127,5 +142,5 @@ Las recetas reutilizan helpers `smoothstep/envelope/track/limb/shade`, fases int
 
 1. Si la plataforma asignó una rama de sesión, trabajar, commitear y hacer push **solo en esa rama**; no crear ni cambiar de rama en contra de sus instrucciones. Si no existe tal restricción, usar la rama indicada por el usuario.
 2. `Skill Universal/` es referencia compartida: **no modificarla salvo petición explícita del usuario**. Cuando se solicite actualizarla, actualizar también `Skill Universal.zip`, revisar que contenga todos sus archivos y verificar ambos entregables.
-3. Antes de cada push: `git fetch`; si la rama remota avanzó, integrar mediante rebase sin force-push. No borrar trabajo ajeno ni MP4 antes de la confirmación de descarga.
+3. Antes de cada push: `git fetch`; si la rama remota avanzó, integrar mediante rebase sin force-push. No borrar trabajo ajeno. El MP4 se borra del repo **solo** después de subirlo a Drive y verificar el enlace.
 4. Si también está `animacion_nijima/`, mantener sincronizados sus ayudantes de cronología, fotos y subtítulos HD con sus equivalentes de esta skill; no reemplazar ni borrar los renders originales. Las pruebas de Nijima verifican que coincidan.

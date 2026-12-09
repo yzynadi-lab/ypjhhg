@@ -45,7 +45,8 @@ Estas son las reglas por defecto. Si el usuario pide explícitamente otra cadenc
 
 ## Entrega descargable
 - [ ] Carpeta y ZIP de producción completos, con fuentes y referencias; ZIP sin MP4 ni cachés
-- [ ] MP4 subido temporalmente para el enlace raw; no retirarlo hasta confirmar descarga, salvo petición de conservarlo como ejemplo
+- [ ] MP4 subido a Google Drive, enlace y tamaño comprobados, carpeta publicada y enlace anotado en el `README.md` del video
+- [ ] MP4 eliminado del repo (`git rm`) **después** de la subida verificada; `git ls-files '*.mp4'` no lo lista
 - [ ] `git fetch` antes del push; rebase si el remoto avanzó, nunca force-push; trabajar solo en la rama asignada
-- [ ] ZIP y MP4 verificados mediante `gh api`, links raw entregados y MP4 abierto con `present_file`
-- [ ] Mensaje con duración, enlace y recordatorio de eliminar el MP4 después de la descarga confirmada
+- [ ] ZIP verificado mediante `gh api`; enlaces de Drive entregados y MP4 abierto con `present_file`
+- [ ] Mensaje con duración, enlace de Drive y confirmación de que el MP4 ya no está en GitHub

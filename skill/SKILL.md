@@ -1,6 +1,6 @@
 ---
 name: generar-videos-ypjhhg
-description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) para el repo ypjhhg con el método de Onizuka (guion con gancho, remates y momentos) y animación por código en 4 estilos — corazón 3D low-poly, personajes 2D articulados, animales 2D (cocodrilos) y flat vector con rigging (caballos) — con voz en español, subtítulos quemados y entrega descargable por GitHub (carpeta + .zip). Úsala siempre que pidan hacer un video nuevo en este repo.
+description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) para el repo ypjhhg con el método de Onizuka (guion con gancho, remates y momentos) y animación por código en 4 estilos — corazón 3D low-poly, personajes 2D articulados, animales 2D (cocodrilos) y flat vector con rigging (caballos) — con voz en español y subtítulos quemados; el video se entrega por Google Drive y la carpeta + .zip quedan en GitHub (el MP4 no se conserva en el repo). Úsala siempre que pidan hacer un video nuevo en este repo.
 ---
 
 # Generar videos (método Onizuka + pipelines de este repo)
@@ -33,7 +33,7 @@ Esta skill junta **todo lo aprendido haciendo los primeros 4 videos** de este re
 
 ## Cuándo se usa
 
-Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variación de los anteriores. Siempre: carpeta `video-<tema>/` en el repo + `.zip` + links directos de descarga de GitHub. Nunca entregar solo el archivo en el visor (el visor no descarga `.zip`, muestra código).
+Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variación de los anteriores. Siempre: **MP4 en Google Drive** (enlace verificado) + carpeta `video-<tema>/` y `.zip` en GitHub. Después de confirmar la copia en Drive, el MP4 se elimina del repo (`git rm`). Nunca entregar solo el archivo en el visor (el visor no descarga `.zip`, muestra código).
 
 ## Flujo obligatorio (en orden)
 
@@ -47,7 +47,7 @@ Cuando el usuario pide un video nuevo (cualquier tema/duración), o una variaci�
 4. **Voz**: en un chat nuevo, primero `add_voice` (español, audición con texto del guion) — la voz elegida (`voice-00`) **no persiste entre chats**. Después `generate_speech` con el guion completo.
 5. **Subtítulos**: medir la duración real del wav, calcular `atempo` para que entre en la duración pedida, generar `timings.json` + `subtitulos.srt`, quemar con `scripts/overlay_subs.py` (elegir `--text-y` debajo de los pies de los personajes).
 6. **Encode** a 720×1280 con el comando de `pipeline-produccion.md`. Verificar duración exacta y frames extraídos del MP4 final.
-7. **Entrega**: `.zip` de la carpeta en la raíz del repo → commit + push a la rama de la sesión → verificar con `gh api` que el zip existe → dar links `raw.githubusercontent.com` (zip, carpeta y MP4) + presentar el MP4 en el visor.
+7. **Entrega**: subir el MP4 a Google Drive con la herramienta `google_drive` (carpeta de la entrega + `upload_file`), publicarla y comprobar el enlace → `.zip` de la carpeta en el repo → `git rm` del MP4 y commit + push a la rama de la sesión → verificar con `gh api` que el zip existe → dar el enlace de Drive del video y el del ZIP + presentar el MP4 en el visor.
 
 ## Recetas de animación (scripts/ — copiar y adaptar)
 

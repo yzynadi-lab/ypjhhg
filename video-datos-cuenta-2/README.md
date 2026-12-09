@@ -1,6 +1,6 @@
 # ¿Sabías que...? 7 datos que parecen mentira pero son reales
 
-**Video:** `datos-cuenta-2.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
+**Video (en Google Drive):** `datos-cuenta-2.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
 H.264/yuv420p + AAC · 5.14 MB.
 
 **Cuenta 2** — Rulos negros · Buzo mostaza (RULOS & MOSTAZA).
@@ -35,4 +35,10 @@ python3 ../animacion_nijima/scripts/overlay_subs_reel_hd.py --in /tmp/frames_dat
   --out /tmp/frames_datos_sub --timings timings.json --fps 24 --text-y 1000 --font-size 54
 ```
 
-El MP4 se conserva: no se elimina sin autorización.
+## Dónde está el video
+
+El MP4 vive en **Google Drive**: https://drive.google.com/file/d/194My8QUlHPhRH8KcnfDd8y23mh4RGepH/view
+
+Por la regla vigente de la skill, el video se sube a Drive y después se retira del
+repositorio de GitHub, así que aquí quedan solo el proyecto, las fuentes y el ZIP
+(que nunca incluyó el MP4). ID de Drive: `194My8QUlHPhRH8KcnfDd8y23mh4RGepH` · 5.14 MB · 70,00 s.

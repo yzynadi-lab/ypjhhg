@@ -1,6 +1,6 @@
 # 5 películas de cine de culto que casi nadie vio y te van a volar la cabeza
 
-**Video:** `cine-culto-cuenta-3.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
+**Video (en Google Drive):** `cine-culto-cuenta-3.mp4` · 1:10 (70.0 s) · 720×1280 · 24 fps · 1680 frames ·
 H.264/yuv420p + AAC · 4.31 MB.
 
 **Cuenta 3** — Melena oscura · Campera violeta (MELENA VIOLETA).
@@ -35,4 +35,10 @@ python3 ../animacion_nijima/scripts/overlay_subs_reel_hd.py --in /tmp/frames_cin
   --out /tmp/frames_cine-culto_sub --timings timings.json --fps 24 --text-y 1000 --font-size 54
 ```
 
-El MP4 se conserva: no se elimina sin autorización.
+## Dónde está el video
+
+El MP4 vive en **Google Drive**: https://drive.google.com/file/d/1XUcXO5gZ2GBvBB5qfld-7Jz0I-wTuVPG/view
+
+Por la regla vigente de la skill, el video se sube a Drive y después se retira del
+repositorio de GitHub, así que aquí quedan solo el proyecto, las fuentes y el ZIP
+(que nunca incluyó el MP4). ID de Drive: `1XUcXO5gZ2GBvBB5qfld-7Jz0I-wTuVPG` · 4.31 MB · 70,00 s.
