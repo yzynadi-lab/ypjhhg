@@ -41,3 +41,19 @@ Cada carpeta tiene `verificacion.json` con las métricas reales del MP4: 70,00 s
 
 Todas las fotos son de Pexels o Unsplash, con licencia de uso libre incluido comercial.
 La lista completa con URL y licencia está en `fuentes.md` y `referencias.json` de cada video.
+
+## Descargas
+
+Carpeta en Drive con todo (MP4 + ZIP): https://drive.google.com/drive/folders/1CF2nW-CiKyw-yCud4QUboqGh-KsQoS2i
+
+| Cuenta | Tema | Enlaces |
+|---|---|---|
+| 1 | 5 señales de que alguien te está manipulando con gaslighting | [MP4](https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/arena/35ce671f-ypjhhg/video-gaslighting-cuenta-1/gaslighting-cuenta-1.mp4) · [Drive](https://drive.google.com/file/d/1GhNo_wqk9t45szKNI0Z3Ej99prguA77e/view) · [proyecto ZIP](https://drive.google.com/file/d/1vTV2E4Br77M7v1WtJWxlhs54v2ZA1a1T/view) |
+| 2 | ¿Sabías que...? 7 datos que parecen mentira pero son reales | [MP4](https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/arena/35ce671f-ypjhhg/video-datos-cuenta-2/datos-cuenta-2.mp4) · [Drive](https://drive.google.com/file/d/194My8QUlHPhRH8KcnfDd8y23mh4RGepH/view) · [proyecto ZIP](https://drive.google.com/file/d/1yeHLse69OxAn1BqlsLpX0BZHnUhW9ha6/view) |
+| 3 | 5 películas de cine de culto que casi nadie vio y te van a volar la cabeza | [MP4](https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/arena/35ce671f-ypjhhg/video-cine-culto-cuenta-3/cine-culto-cuenta-3.mp4) · [Drive](https://drive.google.com/file/d/1XUcXO5gZ2GBvBB5qfld-7Jz0I-wTuVPG/view) · [proyecto ZIP](https://drive.google.com/file/d/1_s2lXMshMvhNmV59TwN6EYX5ri-C7UmC/view) |
+| 4 | 5 herramientas de IA gratis que parecen ilegales de lo buenas que son | [MP4](https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/arena/35ce671f-ypjhhg/video-ia-gratis-cuenta-4/ia-gratis-cuenta-4.mp4) · [Drive](https://drive.google.com/file/d/1smoaxFdHbmnhn73_Glb9QQbZvOWmRNMf/view) · [proyecto ZIP](https://drive.google.com/file/d/1Km1WJjHNCYKB8UkGMC86CyBMwrTuMVYz/view) |
+| 5 | Antes vs ahora: cómo cambiaron 5 grupos de K-pop desde su debut | [MP4](https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/arena/35ce671f-ypjhhg/video-kpop-cuenta-5/kpop-cuenta-5.mp4) · [Drive](https://drive.google.com/file/d/11z00nuMz53YwGI3mIar7DKFEn1jl_JFC/view) · [proyecto ZIP](https://drive.google.com/file/d/1ktJbNK73pwN2v3JBy4GCdN01nRaSwM7G/view) |
+| 6 | El caso real que nunca se resolvió y que todavía da escalofríos (Parte 1) | [MP4](https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/arena/35ce671f-ypjhhg/video-caso-real-cuenta-6/caso-real-cuenta-6.mp4) · [Drive](https://drive.google.com/file/d/1LjFtiJZt-oqVNveaFb1hF83IgPDpuoL-/view) · [proyecto ZIP](https://drive.google.com/file/d/1jt25-_xB_rMEQ4UzyRm6VqI09kZSzgys/view) |
+| 7 | 7 animes poco conocidos que son mejores que los famosos | [MP4](https://raw.githubusercontent.com/yzynadi-lab/ypjhhg/arena/35ce671f-ypjhhg/video-animes-cuenta-7/animes-cuenta-7.mp4) · [Drive](https://drive.google.com/file/d/1SwmOOz4OQbsDpGYCWrAJhLstrGz3hzev/view) · [proyecto ZIP](https://drive.google.com/file/d/1LhzQaHeTGoFr01t3U0ZNW5KTr8TPI1aU/view) |
+
+Los enlaces `raw` apuntan a la rama `arena/35ce671f-ypjhhg` del repositorio.
