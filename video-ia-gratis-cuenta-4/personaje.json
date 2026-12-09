@@ -1,0 +1,46 @@
+{
+  "catalogo": "animacion_nijima/cuentas",
+  "version": 1,
+  "personaje": {
+    "id": 4,
+    "slug": "rubio-denim",
+    "name": "RUBIO DENIM",
+    "hair": [
+      201,
+      155,
+      67
+    ],
+    "skin": [
+      242,
+      194,
+      152
+    ],
+    "style": "quiff",
+    "shirt": [
+      70,
+      119,
+      162
+    ],
+    "pants": [
+      47,
+      52,
+      61
+    ],
+    "shoes": [
+      216,
+      203,
+      179
+    ],
+    "accent": [
+      75,
+      123,
+      164
+    ],
+    "outfit": "denim",
+    "detail": "Rubio hacia arriba · Campera de jean",
+    "note": "Remera marfil y costuras visibles.",
+    "cuenta": "Cuenta 4",
+    "referencia": "jpg/04-rubio-denim.jpg",
+    "referencia_sha256": "7d3b8452c0c772b2804106abd0c3e5d003d40a585711fdc391c2b8b3a6bb908b"
+  }
+}

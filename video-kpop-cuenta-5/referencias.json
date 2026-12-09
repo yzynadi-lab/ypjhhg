@@ -1,0 +1,523 @@
+{
+  "duracion": 70,
+  "grupos": [
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/13608704/pexels-photo-13608704.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-1.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/1387174/pexels-photo-1387174.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-3.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-4.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/2675648/pexels-photo-2675648.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-5.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-concert-stage-purple-lights-cro-5.jpg",
+          "pagina": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9419229/pexels-photo-9419229.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-microphone-singer-stage-spotlight-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-in-black-shirt-standing-in-front-of-the-microphone-with-bright-spotlight-7715788/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/13608704/pexels-photo-13608704.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-1.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/1387174/pexels-photo-1387174.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-3.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-4.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/2675648/pexels-photo-2675648.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-5.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-concert-stage-purple-lights-cro-5.jpg",
+          "pagina": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9419229/pexels-photo-9419229.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-microphone-singer-stage-spotlight-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-in-black-shirt-standing-in-front-of-the-microphone-with-bright-spotlight-7715788/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/13608704/pexels-photo-13608704.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-1.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/1387174/pexels-photo-1387174.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-3.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-4.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/2675648/pexels-photo-2675648.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-5.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-concert-stage-purple-lights-cro-5.jpg",
+          "pagina": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9419229/pexels-photo-9419229.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-microphone-singer-stage-spotlight-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-in-black-shirt-standing-in-front-of-the-microphone-with-bright-spotlight-7715788/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/13608704/pexels-photo-13608704.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-1.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/1387174/pexels-photo-1387174.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-3.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-4.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/2675648/pexels-photo-2675648.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-5.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-concert-stage-purple-lights-cro-5.jpg",
+          "pagina": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9419229/pexels-photo-9419229.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-microphone-singer-stage-spotlight-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-in-black-shirt-standing-in-front-of-the-microphone-with-bright-spotlight-7715788/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/13608704/pexels-photo-13608704.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-1.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/1387174/pexels-photo-1387174.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-3.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-4.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/2675648/pexels-photo-2675648.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-5.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-concert-stage-purple-lights-cro-5.jpg",
+          "pagina": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9419229/pexels-photo-9419229.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-microphone-singer-stage-spotlight-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-in-black-shirt-standing-in-front-of-the-microphone-with-bright-spotlight-7715788/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/13608704/pexels-photo-13608704.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-1.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/1387174/pexels-photo-1387174.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-3.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-4.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/2675648/pexels-photo-2675648.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-5.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-concert-stage-purple-lights-cro-5.jpg",
+          "pagina": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9419229/pexels-photo-9419229.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-microphone-singer-stage-spotlight-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-in-black-shirt-standing-in-front-of-the-microphone-with-bright-spotlight-7715788/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/13608704/pexels-photo-13608704.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-1.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/1387174/pexels-photo-1387174.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-3.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/2263436/pexels-photo-2263436.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-4.jpg",
+          "pagina": "https://www.pexels.com/photo/stage-lights-2263435/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/2675648/pexels-photo-2675648.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-photo-music-concert-purple-lights-5.jpg",
+          "pagina": "https://www.pexels.com/photo/lights-over-band-on-stage-on-concert-15583331/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-concert-stage-purple-lights-cro-5.jpg",
+          "pagina": "https://unsplash.com/photos/concert-crowd-with-purple-confetti-3BcNKoySAq0"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9419229/pexels-photo-9419229.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-microphone-singer-stage-spotlight-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-in-black-shirt-standing-in-front-of-the-microphone-with-bright-spotlight-7715788/"
+        }
+      ]
+    }
+  ]
+}

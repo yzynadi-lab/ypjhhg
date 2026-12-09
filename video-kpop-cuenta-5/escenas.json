@@ -1,0 +1,280 @@
+{
+  "slug": "kpop",
+  "titulo": "Antes vs ahora: cómo cambiaron 5 grupos de K-pop desde su debut",
+  "duracion": 70,
+  "fps": 24,
+  "cuenta": 5,
+  "perfil": {
+    "id": 5,
+    "slug": "pelirrojo-verde",
+    "name": "PELIRROJO VERDE",
+    "hair": [
+      160,
+      67,
+      33
+    ],
+    "skin": [
+      243,
+      194,
+      152
+    ],
+    "style": "wavy",
+    "shirt": [
+      64,
+      122,
+      90
+    ],
+    "pants": [
+      188,
+      167,
+      128
+    ],
+    "shoes": [
+      118,
+      71,
+      46
+    ],
+    "accent": [
+      67,
+      125,
+      94
+    ],
+    "outfit": "tee",
+    "freckles": true,
+    "detail": "Ondas cobrizas · Remera verde",
+    "note": "Pecas y pantalón beige.",
+    "cuenta": "Cuenta 5",
+    "referencia": "jpg/05-pelirrojo-verde.jpg",
+    "referencia_sha256": "69e5c877be1e3086a2637c56fd1b58c28628b4b35d53894a411eb5a118b2852c"
+  },
+  "escenas": [
+    {
+      "i": 0,
+      "t0": 0,
+      "t1": 6,
+      "bg": "stage",
+      "icon": "note",
+      "icon2": "star",
+      "icon3": null,
+      "accion": "cheer",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 1,
+      "t0": 6,
+      "t1": 12,
+      "bg": "studio",
+      "icon": "heart",
+      "icon2": "sparkle",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 2,
+      "t0": 12,
+      "t1": 18,
+      "bg": "stage",
+      "icon": "star",
+      "icon2": "note",
+      "icon3": "sparkle",
+      "accion": "point",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 3,
+      "t0": 18,
+      "t1": 24,
+      "bg": "stage",
+      "icon": "sparkle",
+      "icon2": "heart",
+      "icon3": null,
+      "accion": "talk",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 4,
+      "t0": 24,
+      "t1": 30,
+      "bg": "studio",
+      "icon": "note",
+      "icon2": "star",
+      "icon3": null,
+      "accion": "open",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 5,
+      "t0": 30,
+      "t1": 36,
+      "bg": "stage",
+      "icon": "heart",
+      "icon2": "sparkle",
+      "icon3": "star",
+      "accion": "cheer",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 6,
+      "t0": 36,
+      "t1": 42,
+      "bg": "stage",
+      "icon": "star",
+      "icon2": "note",
+      "icon3": null,
+      "accion": "cheer",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 7,
+      "t0": 42,
+      "t1": 48,
+      "bg": "studio",
+      "icon": "sparkle",
+      "icon2": "heart",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 8,
+      "t0": 48,
+      "t1": 54,
+      "bg": "stage",
+      "icon": "note",
+      "icon2": "star",
+      "icon3": "heart",
+      "accion": "point",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 9,
+      "t0": 54,
+      "t1": 60,
+      "bg": "stage",
+      "icon": "heart",
+      "icon2": "sparkle",
+      "icon3": null,
+      "accion": "talk",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 10,
+      "t0": 60,
+      "t1": 66,
+      "bg": "studio",
+      "icon": "star",
+      "icon2": "note",
+      "icon3": null,
+      "accion": "open",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 11,
+      "t0": 66,
+      "t1": 70,
+      "bg": "stage",
+      "icon": "sparkle",
+      "icon2": "heart",
+      "icon3": "note",
+      "accion": "cheer",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 356
+    }
+  ]
+}

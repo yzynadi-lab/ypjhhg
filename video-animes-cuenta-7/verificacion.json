@@ -1,0 +1,30 @@
+{
+  "archivo": "animes-cuenta-7.mp4",
+  "tamano_bytes": 4179600,
+  "duracion_s": 70.0,
+  "fps": 24.0,
+  "resolucion": [
+    720,
+    1280
+  ],
+  "frames": 1680,
+  "audio_codec": "aac",
+  "audio_actividad_s": [
+    0.4,
+    69.0
+  ],
+  "atempo": 1.3,
+  "delay_ms": 400,
+  "cues": 29,
+  "fotos": 6,
+  "grupos_fotos": 14,
+  "checks": {
+    "cuenta_correcta": true,
+    "resolucion_720x1280": true,
+    "24_fps": true,
+    "duracion_70s": true,
+    "audio_hasta_el_final": true,
+    "subtitulos_con_caja_roja": true,
+    "fotos_no_tapan_cara": true
+  }
+}

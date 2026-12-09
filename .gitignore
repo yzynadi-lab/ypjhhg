@@ -1,0 +1,5 @@
+
+# material intermedio de los reels (el audio final va dentro del MP4)
+video-*-cuenta-*/voz*.wav
+image-search/
+__pycache__/

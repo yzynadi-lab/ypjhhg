@@ -1,0 +1,9 @@
+{
+  "atempo": 1.251193,
+  "delay_ms": 400,
+  "bruto_s": 86.52,
+  "habla_final_s": 69.18,
+  "cues": 29,
+  "wav_final": "/tmp/voz_caso-real_final.wav",
+  "pausa_max": null
+}

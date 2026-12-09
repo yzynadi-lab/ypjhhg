@@ -1,0 +1,141 @@
+{
+  "duracion": 20,
+  "grupos": [
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/photo/mallard-duck-swimming-in-a-tranquil-pond-29227941/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-mallard-ducks-pond-swimming-free--1.jpg"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/mallard-duck-swimming-in-a-pond-19604332/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-mallard-ducks-pond-swimming-free--3.jpg"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/close-up-shot-of-a-mallard-duck-swimming-on-a-pond-7241395/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-mallard-ducks-pond-swimming-free--4.jpg"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/photo/flock-of-brown-birds-on-snow-covered-ground-10922870/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-ducks-winter-snow-cold-water-pond-3.jpg"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/flock-of-mallard-ducks-in-snowy-winter-scene-29922447/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-ducks-winter-snow-cold-water-pond-4.jpg"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/father-and-daughter-feeding-ducks-by-pond-39985369/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-person-feeding-ducks-park-hand-3.jpg"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/07.jpg",
+          "url": "https://www.pexels.com/photo/pile-of-sweet-corns-603030/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-corn-kernels-sweetcorn-close-up-f-1.jpg"
+        },
+        {
+          "archivo": "referencias/08.jpg",
+          "url": "https://www.pexels.com/photo/full-frame-shot-of-green-peas-255469/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-green-peas-vegetable-close-up-1.jpg"
+        },
+        {
+          "archivo": "referencias/09.jpg",
+          "url": "https://www.pexels.com/photo/flat-lay-photography-of-delicious-oatmeal-on-white-ceramic-bowl-7655885/",
+          "licencia": "Pexels License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "pexels-oats-porridge-bowl-close-up-1.jpg"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/10.jpg",
+          "url": "https://unsplash.com/photos/a-mother-duck-with-her-three-ducklings-swimming-in-the-water-gWbi3muZJv0",
+          "licencia": "Unsplash License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "unsplash-ducklings-swimming-pond-photo-1.jpg"
+        },
+        {
+          "archivo": "referencias/11.jpg",
+          "url": "https://unsplash.com/photos/a-mother-duck-with-her-ducklings-swimming-in-a-pond-jpYAGhGQoVc",
+          "licencia": "Unsplash License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.45
+          ],
+          "titulo": "unsplash-ducklings-swimming-pond-photo-2.jpg"
+        },
+        {
+          "archivo": "referencias/12.jpg",
+          "url": "https://unsplash.com/photos/a-mother-duck-and-her-ducklings-swimming-in-a-pond-rr5nlOUSLrQ",
+          "licencia": "Unsplash License (uso libre, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "titulo": "unsplash-ducklings-swimming-pond-photo-4.jpg"
+        }
+      ]
+    }
+  ]
+}

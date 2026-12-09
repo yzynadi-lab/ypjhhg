@@ -1,0 +1,523 @@
+{
+  "duracion": 70,
+  "grupos": [
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-1.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/34804003/pexels-photo-34804003.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-3.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-coding-screen-34804019/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/34804000/pexels-photo-34804000.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-4.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/34803966/pexels-photo-34803966.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-5.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/8294597/pexels-photo-8294597.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-1.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-toy-on-black-surface-8294594/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9028868/pexels-photo-9028868.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-3.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-on-white-surface-9026289/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-1.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/34804003/pexels-photo-34804003.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-3.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-coding-screen-34804019/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/34804000/pexels-photo-34804000.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-4.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/34803966/pexels-photo-34803966.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-5.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/8294597/pexels-photo-8294597.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-1.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-toy-on-black-surface-8294594/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9028868/pexels-photo-9028868.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-3.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-on-white-surface-9026289/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-1.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/34804003/pexels-photo-34804003.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-3.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-coding-screen-34804019/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/34804000/pexels-photo-34804000.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-4.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/34803966/pexels-photo-34803966.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-5.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/8294597/pexels-photo-8294597.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-1.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-toy-on-black-surface-8294594/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9028868/pexels-photo-9028868.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-3.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-on-white-surface-9026289/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-1.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/34804003/pexels-photo-34804003.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-3.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-coding-screen-34804019/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/34804000/pexels-photo-34804000.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-4.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/34803966/pexels-photo-34803966.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-5.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/8294597/pexels-photo-8294597.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-1.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-toy-on-black-surface-8294594/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9028868/pexels-photo-9028868.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-3.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-on-white-surface-9026289/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-1.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/34804003/pexels-photo-34804003.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-3.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-coding-screen-34804019/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/34804000/pexels-photo-34804000.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-4.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/34803966/pexels-photo-34803966.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-5.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/8294597/pexels-photo-8294597.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-1.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-toy-on-black-surface-8294594/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9028868/pexels-photo-9028868.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-3.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-on-white-surface-9026289/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-1.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/34804003/pexels-photo-34804003.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-3.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-coding-screen-34804019/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/34804000/pexels-photo-34804000.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-4.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/34803966/pexels-photo-34803966.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-5.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/8294597/pexels-photo-8294597.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-1.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-toy-on-black-surface-8294594/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9028868/pexels-photo-9028868.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-3.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-on-white-surface-9026289/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/34803979/pexels-photo-34803979.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-1.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/34804003/pexels-photo-34804003.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-3.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-coding-screen-34804019/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/34804000/pexels-photo-34804000.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-4.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/34803966/pexels-photo-34803966.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-com-photo-laptop-desk-workspace-c-5.jpg",
+          "pagina": "https://www.pexels.com/photo/modern-workspace-with-laptop-and-code-display-34804001/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/8294597/pexels-photo-8294597.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-1.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-toy-on-black-surface-8294594/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/9028868/pexels-photo-9028868.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-robot-toy-white-background-techno-3.jpg",
+          "pagina": "https://www.pexels.com/photo/white-robot-on-white-surface-9026289/"
+        }
+      ]
+    }
+  ]
+}

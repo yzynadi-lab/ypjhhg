@@ -1,0 +1,16 @@
+{
+  "cuenta": 3,
+  "duracion_s": 20,
+  "fps": 24,
+  "frames": 480,
+  "cortes_escena_s": [6, 12, 18],
+  "cambios_tres_fotos_s": [5, 10, 15],
+  "escenas": [
+    {"inicio_s": 0, "fin_s": 6, "nombre": "Orilla del lago", "acciones": ["saludo", "negativa_con_cabeza", "pato_nadando"]},
+    {"inicio_s": 6, "fin_s": 12, "nombre": "Hora de comer", "acciones": ["reparte_avena_maiz", "patos_se_acercan", "grano_cae"]},
+    {"inicio_s": 12, "fin_s": 18, "nombre": "Patarritas", "acciones": ["se_inclina", "crias_comen", "madre_vigila"]},
+    {"inicio_s": 18, "fin_s": 20, "nombre": "Atardecer", "acciones": ["brazos_abiertos", "pato_y_crias", "corazon"]}
+  ],
+  "intervalos_fotos_s": [[0, 5], [5, 10], [10, 15], [15, 20]],
+  "nota": "Los tres relojes son independientes: escenas cada 6 s, fotos cada 5 s, momentos sincronizados con la voz."
+}

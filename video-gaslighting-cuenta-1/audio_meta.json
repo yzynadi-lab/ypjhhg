@@ -1,0 +1,9 @@
+{
+  "atempo": 1.257556,
+  "delay_ms": 400,
+  "bruto_s": 86.96,
+  "habla_final_s": 69.14,
+  "cues": 29,
+  "wav_final": "/tmp/voz_gaslighting_final.wav",
+  "pausa_max": null
+}

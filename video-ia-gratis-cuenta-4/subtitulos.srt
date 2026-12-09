@@ -1,0 +1,136 @@
+1
+00:00:00,400 --> 00:00:04,510
+Cinco herramientas de
+inteligencia artificial que
+son gratis
+
+2
+00:00:04,510 --> 00:00:07,600
+y parecen ilegales
+de lo buenas que son.
+
+3
+00:00:07,600 --> 00:00:09,340
+Aclaración rápida:
+son legales,
+
+4
+00:00:09,340 --> 00:00:11,660
+solo que nadie
+te las contó.
+
+5
+00:00:11,660 --> 00:00:14,540
+Una: NotebookLM. Le
+subes tus apuntes,
+
+6
+00:00:14,540 --> 00:00:16,060
+tus PDF o un
+video largo
+
+7
+00:00:16,060 --> 00:00:19,310
+y te responde con citas
+exactas del documento.
+
+8
+00:00:19,310 --> 00:00:23,160
+Dos: Perplexity. Busca
+en internet y te devuelve
+
+9
+00:00:23,160 --> 00:00:24,690
+la respuesta
+con fuentes,
+
+10
+00:00:24,690 --> 00:00:26,190
+en lugar de
+diez enlaces
+
+11
+00:00:26,190 --> 00:00:29,230
+para abrir uno por
+uno. Tres: Whisper.
+
+12
+00:00:29,230 --> 00:00:32,490
+Transcribe audio a
+texto con una
+precisión que asusta,
+
+13
+00:00:32,490 --> 00:00:34,100
+y es de código
+abierto:
+
+14
+00:00:34,100 --> 00:00:37,440
+puedes usarlo en tu
+computadora sin pagar nada.
+
+15
+00:00:37,440 --> 00:00:40,440
+Cuatro: Stable
+Diffusion, con ComfyUI,
+
+16
+00:00:40,440 --> 00:00:42,520
+para generar o
+editar imágenes
+
+17
+00:00:42,520 --> 00:00:45,100
+sin enviar tus archivos
+a ningún servidor.
+
+18
+00:00:45,100 --> 00:00:47,830
+Cinco: Suno.
+Escribes una idea
+
+19
+00:00:47,830 --> 00:00:49,270
+y te arma una
+canción con voz,
+
+20
+00:00:49,270 --> 00:00:52,290
+coro y todo. Y no
+hace falta tarjeta
+
+21
+00:00:52,290 --> 00:00:54,920
+de crédito para
+empezar en ninguna.
+
+22
+00:00:54,920 --> 00:00:57,570
+Todas tienen versión
+gratuita y límites,
+
+23
+00:00:57,570 --> 00:00:59,130
+no son magia
+infinita,
+
+24
+00:00:59,130 --> 00:01:00,700
+pero alcanzan
+para trabajar,
+
+25
+00:01:00,700 --> 00:01:03,580
+estudiar o crear
+sin gastar un peso.
+
+26
+00:01:03,580 --> 00:01:05,680
+Dime en los
+comentarios cuál vas
+
+27
+00:01:05,680 --> 00:01:09,600
+a probar hoy y qué te
+gustaría automatizar primero.

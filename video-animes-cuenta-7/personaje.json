@@ -1,0 +1,47 @@
+{
+  "catalogo": "animacion_nijima/cuentas",
+  "version": 1,
+  "personaje": {
+    "id": 7,
+    "slug": "canas-azul",
+    "name": "CANAS & AZUL",
+    "hair": [
+      157,
+      162,
+      168
+    ],
+    "skin": [
+      229,
+      179,
+      137
+    ],
+    "style": "silver",
+    "shirt": [
+      65,
+      115,
+      150
+    ],
+    "pants": [
+      74,
+      65,
+      58
+    ],
+    "shoes": [
+      96,
+      65,
+      46
+    ],
+    "accent": [
+      81,
+      123,
+      149
+    ],
+    "outfit": "shirt",
+    "beard": true,
+    "detail": "Cabello canoso · Camisa azul",
+    "note": "Barba corta y mangas dobladas.",
+    "cuenta": "Cuenta 7",
+    "referencia": "jpg/07-canas-azul.jpg",
+    "referencia_sha256": "fe94b57c30536e4a2802b17db3b1297c1ada40c7a2f50a4494550b196364a5dd"
+  }
+}

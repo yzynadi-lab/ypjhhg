@@ -1,0 +1,9 @@
+{
+  "atempo": 1.3,
+  "delay_ms": 400,
+  "bruto_s": 91.6,
+  "habla_final_s": 68.54,
+  "cues": 28,
+  "wav_final": "/tmp/voz_kpop_final.wav",
+  "pausa_max": 0.42
+}

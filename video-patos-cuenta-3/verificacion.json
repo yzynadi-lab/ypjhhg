@@ -1,0 +1,40 @@
+{
+  "archivo": "patos-alimentar-cuenta-3.mp4",
+  "tamano_bytes": 1477989,
+  "duracion_s": 20.0,
+  "fps": 24.0,
+  "resolucion": [
+    720,
+    1280
+  ],
+  "frames": 480,
+  "codec_video": "h264/yuv420p",
+  "codec_audio": "aac",
+  "audio_actividad_s": [
+    0.4,
+    19.6
+  ],
+  "cortes_escena_s": [
+    6,
+    12,
+    18
+  ],
+  "cambios_fotos_s": [
+    5,
+    10,
+    15
+  ],
+  "subtitulos": 9,
+  "fotos_licenciadas": 12,
+  "grupos_fotos": 4,
+  "supermuestreo": "2x (1440x2560 -> 720x1280 LANCZOS)",
+  "render": "procedural chibi 3D, Cuenta 3 (melena oscura + campera violeta)",
+  "checks": {
+    "cuenta_3_identidad": true,
+    "subtitulos_uppercase_caja_roja": true,
+    "ancho_subtitulos_max_px": 640,
+    "fotos_no_tapan_cara_ni_subtitulos": true,
+    "audio_sin_huecos_mayores_0_4s": true,
+    "cortes_independientes_de_fotos": true
+  }
+}

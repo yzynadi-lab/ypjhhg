@@ -1,0 +1,9 @@
+{
+  "atempo": 1.260448,
+  "delay_ms": 400,
+  "bruto_s": 87.16,
+  "habla_final_s": 69.12,
+  "cues": 27,
+  "wav_final": "/tmp/voz_datos_final.wav",
+  "pausa_max": null
+}

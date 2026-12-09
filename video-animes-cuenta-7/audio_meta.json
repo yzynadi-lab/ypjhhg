@@ -1,0 +1,9 @@
+{
+  "atempo": 1.3,
+  "delay_ms": 400,
+  "bruto_s": 96.44,
+  "habla_final_s": 68.52,
+  "cues": 29,
+  "wav_final": "/tmp/voz_animes_final.wav",
+  "pausa_max": 0.36
+}
