@@ -1,5 +1,7 @@
 # Cuentas
 
+**Contrato de entrada cuentas-v2:** leer `../../CUENTAS.md`. El renderer debe consumir el perfil; crear `personaje.json` sin cambiar al actor no cumple. Cuenta 3 nunca se sustituye por el castaño de remera negra.
+
 Asignación fija aprobada por el usuario. **Cuenta 1** a **Cuenta 7** son identidades visuales, no credenciales ni conexiones a redes sociales. No hace falta conectar ninguna cuenta para seleccionar un personaje.
 
 | Selección | Personaje permanente | Referencia aprobada |
@@ -36,6 +38,7 @@ Estas cuentas no asignan automáticamente una voz: usar voz española y el flujo
 - `nijima_core.py`: copia adaptada del core Nijima con color de cabello/piel, torso, barba y pecas parametrizados.
 - `render_modelos.py`: constructor `character(perfil)` que devuelve un sprite RGBA de cuerpo entero y `head(imagen, perfil)` con las siluetas y accesorios aprobados. Carga los parámetros del catálogo, sin una segunda lista de perfiles en código.
 - `seleccionar.py`: selector estricto y registro de identidad para el nuevo proyecto.
+- `render_actor.py`: adaptador con cuenta obligatoria, expresiones/parpadeo y validación de coincidencia entre cuenta y manifiesto. Sin fallback. No certifica visualmente un MP4 arbitrario.
 
 Desde la raíz del repositorio, con la carpeta del nuevo video ya creada:
 
@@ -53,13 +56,13 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path('animacion_nijima/cuentas').resolve()))
 from seleccionar import seleccionar
-from render_modelos import character
+from render_actor import actor
 
-perfil = seleccionar('Cuenta 1')
-sprite = character(perfil)  # RGBA, sin texto ni fondo de la ficha
+perfil = seleccionar('Cuenta 3')
+sprite = actor(cuenta=perfil['id'], t=0, expresion='sonrisa')  # RGBA, sin texto ni fondo de la ficha
 ```
 
-El constructor base es una **pose estática**, no un rig animado completo. Para el video copiar/adaptar el core de la skill y la construcción por capas de esta cuenta: mantener el perfil fijo, animar brazos/ropa juntos, piernas, respiración, cabello, cabeza y accesorios con sus respectivas transformaciones. Los ojos/boca/cejas del core ya admiten expresiones; conectar esos parámetros a la acción del guion. No convertir el video en un pase de JPG ni afirmar que el simple selector anima automáticamente al personaje.
+El constructor base es una **pose estática**, no un rig animado completo. El adaptador añade expresiones y parpadeo, pero no implementa todas las acciones de un guion. Para el video copiar/adaptar el core de la skill y la construcción por capas de esta cuenta: mantener el perfil fijo, animar brazos/ropa juntos, piernas, respiración, cabello, cabeza y accesorios con sus respectivas transformaciones. Los ojos/boca/cejas del core ya admiten expresiones; conectar esos parámetros a la acción del guion. No convertir el video en un pase de JPG ni afirmar que el simple selector anima automáticamente al personaje.
 
 Renderizar a la resolución de trabajo con supersampling suficiente; no agrandar un JPG o sprite pequeño para simular HD. Los JPG son referencias de diseño, no texturas para sustituir los personajes animados.
 

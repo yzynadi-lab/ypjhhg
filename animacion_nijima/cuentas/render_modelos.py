@@ -37,7 +37,7 @@ def sleeves(im,a,b,c,color,r=15):
     for x,y in [a,b,c]:d.ellipse(B(x-r,y-r,x+r,y+r),fill=rgb(color,.9))
     line(im,[(a[0]-4,a[1]),(b[0]-4,b[1]),(c[0]-4,c[1])],rgb(color,1.12),4)
 
-def head(im,p):
+def head(im,p,*,ojos="open",boca="neutral",cejas="rel"):
     # Hair silhouettes behind the sphere use the same normals-based lighting.
     hc=p['hair']; cx=180;cy=155
     if p['style']=='long':
@@ -45,7 +45,7 @@ def head(im,p):
     if p['style']=='bun':
         ell(im,218,42,87,76,hc)
         line(im,[(192,62),(217,69),(237,61)],(194,146,61),5)
-    h=core.make_head(R=108*SS,hair=hc,skin_rgb=p['skin'],style=p['style'],beard=p.get('beard',False),freckles=p.get('freckles',False))
+    h=core.make_head(eyes=ojos,mouth=boca,brow=cejas,R=108*SS,hair=hc,skin_rgb=p['skin'],style=p['style'],beard=p.get('beard',False),freckles=p.get('freckles',False))
     put(im,h,cx,cy)
     style=p['style']
     if style=='classic':
@@ -83,7 +83,7 @@ def head(im,p):
         for x in [90,270]:
             d=ImageDraw.Draw(im);d.ellipse(B(x-6,190,x+6,207),outline=(233,189,88),width=3*SS)
 
-def character(p):
+def character(p,*,ojos="open",boca="neutral",cejas="rel"):
     im=Image.new('RGBA',P(360,500));shirt=p['shirt'];skin=p['skin'];kind=p['outfit']
     # Back hair first, before clothing; neck and head rendered later.
     if p['style']=='long':
@@ -139,7 +139,7 @@ def character(p):
         if kind=='sweater':
             for x in range(130,235,8):line(im,[(x,393),(x,404)],rgb(shirt,1.28),1)
             for x in range(114,250,12):line(im,[(x,291),(x,383)],rgb(shirt,1.07),1)
-    head(im,p)
+    head(im,p,ojos=ojos,boca=boca,cejas=cejas)
     return im
 
 def card(p):

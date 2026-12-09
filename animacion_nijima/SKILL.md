@@ -1,9 +1,21 @@
 ---
 name: animacion_nijima
-description: Genera videos cortos verticales (10–30 s) con animación 3D chibi suave ALTA CALIDAD estilo reels de Instagram — cabeza esférica sombreada por normales, pelo casco con mechón, torso negro redondeado, habitación minimalista y subtítulos bold con caja roja — render directo 720×1280 con supersampling 2× (nada pixelado/borroso), voz en español sincronizada por palabra y entrega por link raw. Por defecto cambia de escena cada 6 s y superpone tres imágenes web del tema que cambian cada 5 s. Incluye Cuentas 1–7 con personajes fijos aprobados; «con la cuenta N» selecciona su identidad. Invócala como /animacion_nijima cuando pidan una animación «tipo Instagram/reel», «chibi 3D», «estilo HD» o «esas capturas». NO uses las recetas 2D de 540×960 de otras skills para este estilo: se ve mala.
+description: CUENTAS-V2 — Si el usuario indica Cuenta 1–7, seleccionar obligatoriamente su personaje aprobado antes de usar cualquier receta; Cuenta 3 es melena oscura y campera violeta, no el original. Genera videos cortos verticales (10–30 s) con animación 3D chibi suave ALTA CALIDAD estilo reels de Instagram — cabeza esférica sombreada por normales, pelo casco con mechón, torso negro redondeado, habitación minimalista y subtítulos bold con caja roja — render directo 720×1280 con supersampling 2× (nada pixelado/borroso), voz en español sincronizada por palabra y entrega por link raw. Por defecto cambia de escena cada 6 s y superpone tres imágenes web del tema que cambian cada 5 s. Incluye Cuentas 1–7 con personajes fijos aprobados; «con la cuenta N» selecciona su identidad. Invócala como /animacion_nijima cuando pidan una animación «tipo Instagram/reel», «chibi 3D», «estilo HD» o «esas capturas». NO uses las recetas 2D de 540×960 de otras skills para este estilo: se ve mala.
 ---
 
 # /animacion_nijima — Animación 3D chibi suave (estilo reel, calidad HD)
+
+<!-- CUENTAS-V2: PRIORIDAD DE ENTRADA -->
+## OBLIGATORIO ANTES DE GENERAR: Cuenta 1–7
+
+**Si el pedido incluye una cuenta, esta regla prevalece sobre todos los personajes de los ejemplos.** Cuenta 1: castaño/remera negra. Cuenta 2: rulos/anteojos/buzo mostaza. **Cuenta 3: melena oscura/campera violeta/remera clara, NUNCA el personaje original.** Cuenta 4: rubio/campera de jean. Cuenta 5: pelirrojo/pecas/remera verde. Cuenta 6: rodete/aros/suéter bordó. Cuenta 7: canoso/barba/camisa azul.
+
+Leer **`../CUENTAS.md`** y `../animacion_nijima/cuentas/README.md` antes del guion. Abrir el JPG aprobado, guardar `personaje.json` con el selector y hacer que **el renderer consuma ese perfil**. Comprobar un frame de la escena real antes del render largo y volver a comprobarlo en el MP4 final. Etiquetar un video «Cuenta 3» no cambia al personaje.
+
+**Sin catálogo, JPG o constructor: DETENERSE. No sustituir por Cuenta 1.** Cargar el paquete completo **`skills-cuentas-v2.zip`**, que incluye todas las dependencias. No generar un video si el pedido de video aparece solo como ejemplo de cómo usar la skill.
+
+<!-- /CUENTAS-V2 -->
+
 
 Skill creada de los videos **«Cansado de dormir»** (`video-duermen-mucho/`) y **«No es flojera»** (`video-depresion/`): el usuario confirmó que **esta** es la calidad que quiere. Reproduce este resultado, no algo «parecido pero más borroso».
 
@@ -68,7 +80,7 @@ Claves: chibi de **cabeza esférica grande** con pelo castaño tipo casco y mech
 | `referencia/imagenes_superpuesta_oficial.png` | Referencia exacta para posición y tamaño de las imágenes |
 | `tests/` | Pruebas de cronología, fotos, subtítulos y referencia oficial |
 
-El paquete actualizado es **`animacion_nijima-cuentas.zip`**: incluye esta carpeta completa y las siete identidades con JPG, perfiles y constructores. `animacion_nijima.zip` se conserva como archivo histórico anterior a Cuentas; no usarlo para pedidos por cuenta. Los proyectos de ejemplo y los JPG originales permanecen intactos.
+El paquete portable completo y recomendado es **`skills-cuentas-v2.zip`**. Los nombres habituales `animacion_nijima.zip`, `animacion_nijima-cuentas.zip`, `Skill Universal.zip`, `Skill Universal-cuentas.zip` y `skill.zip` ahora contienen el mismo conjunto autocontenido de skills, catálogo, referencias y constructores. Las versiones anteriores se conservan en `versiones-anteriores-skills/pre-cuentas-v2/`.
 
 Los renders comparten: fondo pre-renderizado y cacheado, esfera por normales, pelo con fleco ondulado y laterales afilados, torso con cadera que nunca asoma bajo la manta, brazos en cápsula, manta en 2 capas (el doblez se dibuja DESPUÉS del personaje), supersampling 2× + LANCZOS.
 
