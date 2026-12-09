@@ -1,0 +1,47 @@
+{
+  "catalogo": "animacion_nijima/cuentas",
+  "version": 1,
+  "personaje": {
+    "id": 6,
+    "slug": "rodete-bordo",
+    "name": "RODETE BORDÓ",
+    "hair": [
+      34,
+      25,
+      32
+    ],
+    "skin": [
+      211,
+      150,
+      109
+    ],
+    "style": "bun",
+    "shirt": [
+      138,
+      54,
+      76
+    ],
+    "pants": [
+      48,
+      48,
+      58
+    ],
+    "shoes": [
+      53,
+      40,
+      42
+    ],
+    "accent": [
+      149,
+      71,
+      93
+    ],
+    "outfit": "sweater",
+    "earrings": true,
+    "detail": "Rodete oscuro · Suéter bordó",
+    "note": "Aros pequeños y tejido acanalado.",
+    "cuenta": "Cuenta 6",
+    "referencia": "jpg/06-rodete-bordo.jpg",
+    "referencia_sha256": "abfeeb569017515230ef06dcdd58b392bf0218ec1c929733c7df88dd6066d1b6"
+  }
+}

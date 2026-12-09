@@ -1,0 +1,131 @@
+{
+  "duracion": 70,
+  "cortes_escena_s": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66
+  ],
+  "cambios_fotos_s": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65
+  ],
+  "escenas": [
+    {
+      "n": 1,
+      "t0": 0,
+      "t1": 6,
+      "fondo": "night",
+      "accion": "present",
+      "icono": "play"
+    },
+    {
+      "n": 2,
+      "t0": 6,
+      "t1": 12,
+      "fondo": "cinema",
+      "accion": "point",
+      "icono": "sparkle"
+    },
+    {
+      "n": 3,
+      "t0": 12,
+      "t1": 18,
+      "fondo": "night",
+      "accion": "talk",
+      "icono": "star"
+    },
+    {
+      "n": 4,
+      "t0": 18,
+      "t1": 24,
+      "fondo": "night",
+      "accion": "open",
+      "icono": "chat"
+    },
+    {
+      "n": 5,
+      "t0": 24,
+      "t1": 30,
+      "fondo": "cinema",
+      "accion": "count",
+      "icono": "play"
+    },
+    {
+      "n": 6,
+      "t0": 30,
+      "t1": 36,
+      "fondo": "night",
+      "accion": "present",
+      "icono": "sparkle"
+    },
+    {
+      "n": 7,
+      "t0": 36,
+      "t1": 42,
+      "fondo": "night",
+      "accion": "present",
+      "icono": "star"
+    },
+    {
+      "n": 8,
+      "t0": 42,
+      "t1": 48,
+      "fondo": "cinema",
+      "accion": "point",
+      "icono": "chat"
+    },
+    {
+      "n": 9,
+      "t0": 48,
+      "t1": 54,
+      "fondo": "night",
+      "accion": "talk",
+      "icono": "play"
+    },
+    {
+      "n": 10,
+      "t0": 54,
+      "t1": 60,
+      "fondo": "night",
+      "accion": "open",
+      "icono": "sparkle"
+    },
+    {
+      "n": 11,
+      "t0": 60,
+      "t1": 66,
+      "fondo": "cinema",
+      "accion": "count",
+      "icono": "star"
+    },
+    {
+      "n": 12,
+      "t0": 66,
+      "t1": 70,
+      "fondo": "night",
+      "accion": "present",
+      "icono": "chat"
+    }
+  ],
+  "cuenta": 7
+}

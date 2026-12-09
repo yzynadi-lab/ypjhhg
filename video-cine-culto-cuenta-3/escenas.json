@@ -1,0 +1,279 @@
+{
+  "slug": "cine-culto",
+  "titulo": "5 películas de cine de culto que casi nadie vio y te van a volar la cabeza",
+  "duracion": 70,
+  "fps": 24,
+  "cuenta": 3,
+  "perfil": {
+    "id": 3,
+    "slug": "melena-violeta",
+    "name": "MELENA VIOLETA",
+    "hair": [
+      39,
+      29,
+      31
+    ],
+    "skin": [
+      234,
+      185,
+      141
+    ],
+    "style": "long",
+    "shirt": [
+      126,
+      85,
+      161
+    ],
+    "pants": [
+      49,
+      43,
+      63
+    ],
+    "shoes": [
+      225,
+      218,
+      211
+    ],
+    "accent": [
+      130,
+      94,
+      155
+    ],
+    "outfit": "jacket",
+    "detail": "Melena oscura · Campera violeta",
+    "note": "Raya al costado y remera clara.",
+    "cuenta": "Cuenta 3",
+    "referencia": "jpg/03-melena-violeta.jpg",
+    "referencia_sha256": "7901b1b471112dd442a6b5c88cc67c77218b56c38aca6970758c229a65acca67"
+  },
+  "escenas": [
+    {
+      "i": 0,
+      "t0": 0,
+      "t1": 6,
+      "bg": "cinema",
+      "icon": "film",
+      "icon2": "star",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 1,
+      "t0": 6,
+      "t1": 12,
+      "bg": "night",
+      "icon": "play",
+      "icon2": "sparkle",
+      "icon3": null,
+      "accion": "point",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 2,
+      "t0": 12,
+      "t1": 18,
+      "bg": "cinema",
+      "icon": "star",
+      "icon2": "film",
+      "icon3": "sparkle",
+      "accion": "talk",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 3,
+      "t0": 18,
+      "t1": 24,
+      "bg": "cinema",
+      "icon": "sparkle",
+      "icon2": "play",
+      "icon3": null,
+      "accion": "open",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 4,
+      "t0": 24,
+      "t1": 30,
+      "bg": "night",
+      "icon": "film",
+      "icon2": "star",
+      "icon3": null,
+      "accion": "count",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 5,
+      "t0": 30,
+      "t1": 36,
+      "bg": "cinema",
+      "icon": "play",
+      "icon2": "sparkle",
+      "icon3": "star",
+      "accion": "present",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 6,
+      "t0": 36,
+      "t1": 42,
+      "bg": "cinema",
+      "icon": "star",
+      "icon2": "film",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 7,
+      "t0": 42,
+      "t1": 48,
+      "bg": "night",
+      "icon": "sparkle",
+      "icon2": "play",
+      "icon3": null,
+      "accion": "point",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 8,
+      "t0": 48,
+      "t1": 54,
+      "bg": "cinema",
+      "icon": "film",
+      "icon2": "star",
+      "icon3": "play",
+      "accion": "talk",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 9,
+      "t0": 54,
+      "t1": 60,
+      "bg": "cinema",
+      "icon": "play",
+      "icon2": "sparkle",
+      "icon3": null,
+      "accion": "open",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 10,
+      "t0": 60,
+      "t1": 66,
+      "bg": "night",
+      "icon": "star",
+      "icon2": "film",
+      "icon3": null,
+      "accion": "count",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 11,
+      "t0": 66,
+      "t1": 70,
+      "bg": "cinema",
+      "icon": "sparkle",
+      "icon2": "play",
+      "icon3": "film",
+      "accion": "present",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 356
+    }
+  ]
+}

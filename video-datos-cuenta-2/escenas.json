@@ -1,0 +1,280 @@
+{
+  "slug": "datos",
+  "titulo": "¿Sabías que...? 7 datos que parecen mentira pero son reales",
+  "duracion": 70,
+  "fps": 24,
+  "cuenta": 2,
+  "perfil": {
+    "id": 2,
+    "slug": "rulos-mostaza",
+    "name": "RULOS & MOSTAZA",
+    "hair": [
+      30,
+      27,
+      26
+    ],
+    "skin": [
+      219,
+      163,
+      116
+    ],
+    "style": "curly",
+    "shirt": [
+      211,
+      157,
+      47
+    ],
+    "pants": [
+      43,
+      55,
+      65
+    ],
+    "shoes": [
+      229,
+      218,
+      194
+    ],
+    "accent": [
+      177,
+      123,
+      34
+    ],
+    "outfit": "hoodie",
+    "glasses": true,
+    "detail": "Rulos negros · Buzo mostaza",
+    "note": "Anteojos redondos y zapatillas claras.",
+    "cuenta": "Cuenta 2",
+    "referencia": "jpg/02-rulos-mostaza.jpg",
+    "referencia_sha256": "3bc2197d47b09f2a791cba7245672b15fea8b7e707e7cc548087712632ae98d7"
+  },
+  "escenas": [
+    {
+      "i": 0,
+      "t0": 0,
+      "t1": 6,
+      "bg": "studio",
+      "icon": "bulb",
+      "icon2": "sparkle",
+      "icon3": null,
+      "accion": "point",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 1,
+      "t0": 6,
+      "t1": 12,
+      "bg": "tech",
+      "icon": "globe",
+      "icon2": "question",
+      "icon3": null,
+      "accion": "count",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 2,
+      "t0": 12,
+      "t1": 18,
+      "bg": "studio",
+      "icon": "sparkle",
+      "icon2": "bulb",
+      "icon3": "question",
+      "accion": "open",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 3,
+      "t0": 18,
+      "t1": 24,
+      "bg": "studio",
+      "icon": "question",
+      "icon2": "globe",
+      "icon3": null,
+      "accion": "talk",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 4,
+      "t0": 24,
+      "t1": 30,
+      "bg": "tech",
+      "icon": "bulb",
+      "icon2": "sparkle",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 5,
+      "t0": 30,
+      "t1": 36,
+      "bg": "studio",
+      "icon": "globe",
+      "icon2": "question",
+      "icon3": "sparkle",
+      "accion": "point",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 6,
+      "t0": 36,
+      "t1": 42,
+      "bg": "studio",
+      "icon": "sparkle",
+      "icon2": "bulb",
+      "icon3": null,
+      "accion": "point",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 7,
+      "t0": 42,
+      "t1": 48,
+      "bg": "tech",
+      "icon": "question",
+      "icon2": "globe",
+      "icon3": null,
+      "accion": "count",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 8,
+      "t0": 48,
+      "t1": 54,
+      "bg": "studio",
+      "icon": "bulb",
+      "icon2": "sparkle",
+      "icon3": "globe",
+      "accion": "open",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 9,
+      "t0": 54,
+      "t1": 60,
+      "bg": "studio",
+      "icon": "globe",
+      "icon2": "question",
+      "icon3": null,
+      "accion": "talk",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 10,
+      "t0": 60,
+      "t1": 66,
+      "bg": "tech",
+      "icon": "sparkle",
+      "icon2": "bulb",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 11,
+      "t0": 66,
+      "t1": 70,
+      "bg": "studio",
+      "icon": "question",
+      "icon2": "globe",
+      "icon3": "bulb",
+      "accion": "point",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 356
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "start": 0.4,
+    "end": 4.51,
+    "text": "CINCO HERRAMIENTAS DE\nINTELIGENCIA ARTIFICIAL QUE\nSON GRATIS",
+    "hl": "GRATIS"
+  },
+  {
+    "start": 4.51,
+    "end": 7.6,
+    "text": "Y PARECEN ILEGALES\nDE LO BUENAS QUE SON.",
+    "hl": "LEGALES"
+  },
+  {
+    "start": 7.6,
+    "end": 9.34,
+    "text": "ACLARACIÓN RÁPIDA:\nSON LEGALES,",
+    "hl": "LEGALES"
+  },
+  {
+    "start": 9.34,
+    "end": 11.66,
+    "text": "SOLO QUE NADIE\nTE LAS CONTÓ.",
+    "hl": null
+  },
+  {
+    "start": 11.66,
+    "end": 14.54,
+    "text": "UNA: NOTEBOOKLM. LE\nSUBES TUS APUNTES,",
+    "hl": "NOTEBOOKLM"
+  },
+  {
+    "start": 14.54,
+    "end": 16.06,
+    "text": "TUS PDF O UN\nVIDEO LARGO",
+    "hl": null
+  },
+  {
+    "start": 16.06,
+    "end": 19.31,
+    "text": "Y TE RESPONDE CON CITAS\nEXACTAS DEL DOCUMENTO.",
+    "hl": "DOCUMENTO"
+  },
+  {
+    "start": 19.31,
+    "end": 23.16,
+    "text": "DOS: PERPLEXITY. BUSCA\nEN INTERNET Y TE DEVUELVE",
+    "hl": "PERPLEXITY"
+  },
+  {
+    "start": 23.16,
+    "end": 24.69,
+    "text": "LA RESPUESTA\nCON FUENTES,",
+    "hl": "RESPUESTA"
+  },
+  {
+    "start": 24.69,
+    "end": 26.19,
+    "text": "EN LUGAR DE\nDIEZ ENLACES",
+    "hl": null
+  },
+  {
+    "start": 26.19,
+    "end": 29.23,
+    "text": "PARA ABRIR UNO POR\nUNO. TRES: WHISPER.",
+    "hl": "WHISPER"
+  },
+  {
+    "start": 29.23,
+    "end": 32.49,
+    "text": "TRANSCRIBE AUDIO A\nTEXTO CON UNA\nPRECISIÓN QUE ASUSTA,",
+    "hl": "TRANSCRIBE"
+  },
+  {
+    "start": 32.49,
+    "end": 34.1,
+    "text": "Y ES DE CÓDIGO\nABIERTO:",
+    "hl": "CÓDIGO"
+  },
+  {
+    "start": 34.1,
+    "end": 37.44,
+    "text": "PUEDES USARLO EN TU\nCOMPUTADORA SIN PAGAR NADA.",
+    "hl": "COMPUTADORA"
+  },
+  {
+    "start": 37.44,
+    "end": 40.44,
+    "text": "CUATRO: STABLE\nDIFFUSION, CON COMFYUI,",
+    "hl": null
+  },
+  {
+    "start": 40.44,
+    "end": 42.52,
+    "text": "PARA GENERAR O\nEDITAR IMÁGENES",
+    "hl": "IMÁGENES"
+  },
+  {
+    "start": 42.52,
+    "end": 45.1,
+    "text": "SIN ENVIAR TUS ARCHIVOS\nA NINGÚN SERVIDOR.",
+    "hl": "ARCHIVOS"
+  },
+  {
+    "start": 45.1,
+    "end": 47.83,
+    "text": "CINCO: SUNO.\nESCRIBES UNA IDEA",
+    "hl": "SUNO"
+  },
+  {
+    "start": 47.83,
+    "end": 49.27,
+    "text": "Y TE ARMA UNA\nCANCIÓN CON VOZ,",
+    "hl": null
+  },
+  {
+    "start": 49.27,
+    "end": 52.29,
+    "text": "CORO Y TODO. Y NO\nHACE FALTA TARJETA",
+    "hl": null
+  },
+  {
+    "start": 52.29,
+    "end": 54.92,
+    "text": "DE CRÉDITO PARA\nEMPEZAR EN NINGUNA.",
+    "hl": null
+  },
+  {
+    "start": 54.92,
+    "end": 57.57,
+    "text": "TODAS TIENEN VERSIÓN\nGRATUITA Y LÍMITES,",
+    "hl": "GRATUITA"
+  },
+  {
+    "start": 57.57,
+    "end": 59.13,
+    "text": "NO SON MAGIA\nINFINITA,",
+    "hl": "INFINITA"
+  },
+  {
+    "start": 59.13,
+    "end": 60.7,
+    "text": "PERO ALCANZAN\nPARA TRABAJAR,",
+    "hl": "ALCANZAN"
+  },
+  {
+    "start": 60.7,
+    "end": 63.58,
+    "text": "ESTUDIAR O CREAR\nSIN GASTAR UN PESO.",
+    "hl": "ESTUDIAR"
+  },
+  {
+    "start": 63.58,
+    "end": 65.68,
+    "text": "DIME EN LOS\nCOMENTARIOS CUÁL VAS",
+    "hl": "COMENTARIOS"
+  },
+  {
+    "start": 65.68,
+    "end": 69.6,
+    "text": "A PROBAR HOY Y QUÉ TE\nGUSTARÍA AUTOMATIZAR PRIMERO.",
+    "hl": "AUTOMATIZAR"
+  }
+]

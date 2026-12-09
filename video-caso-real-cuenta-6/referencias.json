@@ -1,0 +1,523 @@
+{
+  "duracion": 70,
+  "grupos": [
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/10555794/pexels-photo-10555794.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-1.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/11179819/pexels-photo-11179819.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-2.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/1287367/pexels-photo-1287367.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-1.jpg",
+          "pagina": "https://www.pexels.com/photo/photo-of-foggy-mountain-1287367/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/18604763/pexels-photo-18604763.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-4.jpg",
+          "pagina": "https://www.pexels.com/photo/orange-tent-in-a-mountain-valley-in-winter-20809686/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/34363682/pexels-photo-34363682.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-5.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/20629886/pexels-photo-20629886.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-3.jpg",
+          "pagina": "https://www.pexels.com/photo/fog-over-a-snow-covered-mountain-20902700/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/10555794/pexels-photo-10555794.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-1.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/11179819/pexels-photo-11179819.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-2.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/1287367/pexels-photo-1287367.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-1.jpg",
+          "pagina": "https://www.pexels.com/photo/photo-of-foggy-mountain-1287367/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/18604763/pexels-photo-18604763.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-4.jpg",
+          "pagina": "https://www.pexels.com/photo/orange-tent-in-a-mountain-valley-in-winter-20809686/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/34363682/pexels-photo-34363682.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-5.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/20629886/pexels-photo-20629886.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-3.jpg",
+          "pagina": "https://www.pexels.com/photo/fog-over-a-snow-covered-mountain-20902700/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/10555794/pexels-photo-10555794.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-1.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/11179819/pexels-photo-11179819.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-2.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/1287367/pexels-photo-1287367.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-1.jpg",
+          "pagina": "https://www.pexels.com/photo/photo-of-foggy-mountain-1287367/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/18604763/pexels-photo-18604763.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-4.jpg",
+          "pagina": "https://www.pexels.com/photo/orange-tent-in-a-mountain-valley-in-winter-20809686/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/34363682/pexels-photo-34363682.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-5.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/20629886/pexels-photo-20629886.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-3.jpg",
+          "pagina": "https://www.pexels.com/photo/fog-over-a-snow-covered-mountain-20902700/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/10555794/pexels-photo-10555794.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-1.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/11179819/pexels-photo-11179819.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-2.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/1287367/pexels-photo-1287367.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-1.jpg",
+          "pagina": "https://www.pexels.com/photo/photo-of-foggy-mountain-1287367/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/18604763/pexels-photo-18604763.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-4.jpg",
+          "pagina": "https://www.pexels.com/photo/orange-tent-in-a-mountain-valley-in-winter-20809686/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/34363682/pexels-photo-34363682.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-5.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/20629886/pexels-photo-20629886.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-3.jpg",
+          "pagina": "https://www.pexels.com/photo/fog-over-a-snow-covered-mountain-20902700/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/10555794/pexels-photo-10555794.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-1.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/11179819/pexels-photo-11179819.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-2.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/1287367/pexels-photo-1287367.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-1.jpg",
+          "pagina": "https://www.pexels.com/photo/photo-of-foggy-mountain-1287367/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/18604763/pexels-photo-18604763.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-4.jpg",
+          "pagina": "https://www.pexels.com/photo/orange-tent-in-a-mountain-valley-in-winter-20809686/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/34363682/pexels-photo-34363682.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-5.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/20629886/pexels-photo-20629886.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-3.jpg",
+          "pagina": "https://www.pexels.com/photo/fog-over-a-snow-covered-mountain-20902700/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/10555794/pexels-photo-10555794.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-1.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/11179819/pexels-photo-11179819.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-2.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/1287367/pexels-photo-1287367.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-1.jpg",
+          "pagina": "https://www.pexels.com/photo/photo-of-foggy-mountain-1287367/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/18604763/pexels-photo-18604763.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-4.jpg",
+          "pagina": "https://www.pexels.com/photo/orange-tent-in-a-mountain-valley-in-winter-20809686/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/34363682/pexels-photo-34363682.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-5.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/20629886/pexels-photo-20629886.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-3.jpg",
+          "pagina": "https://www.pexels.com/photo/fog-over-a-snow-covered-mountain-20902700/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://images.pexels.com/photos/10555794/pexels-photo-10555794.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-1.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://images.pexels.com/photos/11179819/pexels-photo-11179819.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-2.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://images.pexels.com/photos/1287367/pexels-photo-1287367.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-1.jpg",
+          "pagina": "https://www.pexels.com/photo/photo-of-foggy-mountain-1287367/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://images.pexels.com/photos/18604763/pexels-photo-18604763.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-4.jpg",
+          "pagina": "https://www.pexels.com/photo/orange-tent-in-a-mountain-valley-in-winter-20809686/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://images.pexels.com/photos/34363682/pexels-photo-34363682.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-snowy-mountains-winter-hikers-ten-5.jpg",
+          "pagina": "https://www.pexels.com/photo/colourful-tents-in-mountains-during-winter-11179819/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://images.pexels.com/photos/20629886/pexels-photo-20629886.jpeg",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-mountain-peak-snow-fog-cold-lands-3.jpg",
+          "pagina": "https://www.pexels.com/photo/fog-over-a-snow-covered-mountain-20902700/"
+        }
+      ]
+    }
+  ]
+}

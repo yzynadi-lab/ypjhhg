@@ -1,0 +1,9 @@
+{
+  "atempo": 1.279826,
+  "delay_ms": 400,
+  "bruto_s": 88.5,
+  "habla_final_s": 69.18,
+  "cues": 28,
+  "wav_final": "/tmp/voz_cine-culto_final.wav",
+  "pausa_max": null
+}

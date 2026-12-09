@@ -1,0 +1,46 @@
+{
+  "catalogo": "animacion_nijima/cuentas",
+  "version": 1,
+  "personaje": {
+    "id": 1,
+    "slug": "original",
+    "name": "EL ORIGINAL",
+    "hair": [
+      98,
+      62,
+      38
+    ],
+    "skin": [
+      234,
+      185,
+      141
+    ],
+    "style": "classic",
+    "shirt": [
+      28,
+      29,
+      32
+    ],
+    "pants": [
+      41,
+      48,
+      58
+    ],
+    "shoes": [
+      40,
+      38,
+      35
+    ],
+    "accent": [
+      72,
+      103,
+      120
+    ],
+    "outfit": "tee",
+    "detail": "Mechón castaño · Remera negra",
+    "note": "La identidad del personaje actual.",
+    "cuenta": "Cuenta 1",
+    "referencia": "jpg/01-original.jpg",
+    "referencia_sha256": "b2522fa1a531df597db4d69b9a602e503e8c54c31a48987e47bd06429f16e275"
+  }
+}

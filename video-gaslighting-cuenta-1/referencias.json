@@ -1,0 +1,523 @@
+{
+  "duracion": 70,
+  "grupos": [
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/photo/a-couple-arguing-5616197/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-couple-arguing-5616197/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-1.jpg",
+          "pagina": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-silhouette-person-window-night--3.jpg",
+          "pagina": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-2.jpg",
+          "pagina": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-2.jpg",
+          "pagina": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-4.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/photo/a-couple-arguing-5616197/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-couple-arguing-5616197/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-1.jpg",
+          "pagina": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-silhouette-person-window-night--3.jpg",
+          "pagina": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-2.jpg",
+          "pagina": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-2.jpg",
+          "pagina": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-4.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/photo/a-couple-arguing-5616197/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-couple-arguing-5616197/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-1.jpg",
+          "pagina": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-silhouette-person-window-night--3.jpg",
+          "pagina": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-2.jpg",
+          "pagina": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-2.jpg",
+          "pagina": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-4.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/photo/a-couple-arguing-5616197/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-couple-arguing-5616197/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-1.jpg",
+          "pagina": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-silhouette-person-window-night--3.jpg",
+          "pagina": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-2.jpg",
+          "pagina": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-2.jpg",
+          "pagina": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-4.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/photo/a-couple-arguing-5616197/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-couple-arguing-5616197/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-1.jpg",
+          "pagina": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-silhouette-person-window-night--3.jpg",
+          "pagina": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-2.jpg",
+          "pagina": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-2.jpg",
+          "pagina": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-4.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/photo/a-couple-arguing-5616197/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-couple-arguing-5616197/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-1.jpg",
+          "pagina": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-silhouette-person-window-night--3.jpg",
+          "pagina": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-2.jpg",
+          "pagina": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-2.jpg",
+          "pagina": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-4.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/photo/a-couple-arguing-5616197/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-1.jpg",
+          "pagina": "https://www.pexels.com/photo/a-couple-arguing-5616197/"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-1.jpg",
+          "pagina": "https://www.pexels.com/photo/psychologist-and-patient-talking-6255877/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-silhouette-person-window-night--3.jpg",
+          "pagina": "https://www.pexels.com/photo/silhouette-of-person-standing-near-window-3334070/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-couple-arguing-tense-conversation-2.jpg",
+          "pagina": "https://www.pexels.com/photo/man-and-woman-arguing-5617692/"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-2.jpg",
+          "pagina": "https://www.pexels.com/photo/a-man-sitting-on-a-couch-talking-to-a-woman-23495752/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-psychology-therapy-session-talkin-4.jpg",
+          "pagina": "https://www.pexels.com/photo/a-woman-sitting-on-a-couch-talking-to-a-man-23496574/"
+        }
+      ]
+    }
+  ]
+}

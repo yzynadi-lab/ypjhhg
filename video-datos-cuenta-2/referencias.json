@@ -1,0 +1,523 @@
+{
+  "duracion": 70,
+  "grupos": [
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-1.jpg",
+          "pagina": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-1.jpg",
+          "pagina": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-honey-jar-honeycomb-close-up-1.jpg",
+          "pagina": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-2.jpg",
+          "pagina": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-2.jpg",
+          "pagina": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-3.jpg",
+          "pagina": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-1.jpg",
+          "pagina": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-1.jpg",
+          "pagina": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-honey-jar-honeycomb-close-up-1.jpg",
+          "pagina": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-2.jpg",
+          "pagina": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-2.jpg",
+          "pagina": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-3.jpg",
+          "pagina": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-1.jpg",
+          "pagina": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-1.jpg",
+          "pagina": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-honey-jar-honeycomb-close-up-1.jpg",
+          "pagina": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-2.jpg",
+          "pagina": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-2.jpg",
+          "pagina": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-3.jpg",
+          "pagina": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-1.jpg",
+          "pagina": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-1.jpg",
+          "pagina": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-honey-jar-honeycomb-close-up-1.jpg",
+          "pagina": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-2.jpg",
+          "pagina": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-2.jpg",
+          "pagina": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-3.jpg",
+          "pagina": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-1.jpg",
+          "pagina": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-1.jpg",
+          "pagina": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-honey-jar-honeycomb-close-up-1.jpg",
+          "pagina": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-2.jpg",
+          "pagina": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-2.jpg",
+          "pagina": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-3.jpg",
+          "pagina": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-1.jpg",
+          "pagina": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-1.jpg",
+          "pagina": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-honey-jar-honeycomb-close-up-1.jpg",
+          "pagina": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-2.jpg",
+          "pagina": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-2.jpg",
+          "pagina": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-3.jpg",
+          "pagina": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-1.jpg",
+          "pagina": "https://unsplash.com/photos/nebulae-and-stars-illuminate-the-vast-expanse-of-space-W_g46NO0xzM"
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-1.jpg",
+          "pagina": "https://www.pexels.com/photo/star-filled-night-sky-with-milky-way-40191981/"
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-honey-jar-honeycomb-close-up-1.jpg",
+          "pagina": "https://www.pexels.com/photo/honey-jar-with-honeycomb-design-label-and-honey-dipper-30666803/"
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-space-nebula-galaxy-stars-night-2.jpg",
+          "pagina": "https://unsplash.com/photos/a-glowing-red-nebula-in-deep-space-with-many-stars-aVqaHb7rNfE"
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-2.jpg",
+          "pagina": "https://www.pexels.com/photo/landscape-night-sky-with-stars-and-milky-way-13344261/"
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-milky-way-stars-night-sky-astroph-3.jpg",
+          "pagina": "https://www.pexels.com/photo/milky-way-galaxy-during-nighttime-1252890/"
+        }
+      ]
+    }
+  ]
+}

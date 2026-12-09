@@ -1,0 +1,30 @@
+{
+  "archivo": "ia-gratis-cuenta-4.mp4",
+  "tamano_bytes": 4530867,
+  "duracion_s": 70.0,
+  "fps": 24.0,
+  "resolucion": [
+    720,
+    1280
+  ],
+  "frames": 1680,
+  "audio_codec": "aac",
+  "audio_actividad_s": [
+    0.4,
+    69.6
+  ],
+  "atempo": 1.271439,
+  "delay_ms": 400,
+  "cues": 27,
+  "fotos": 6,
+  "grupos_fotos": 14,
+  "checks": {
+    "cuenta_correcta": true,
+    "resolucion_720x1280": true,
+    "24_fps": true,
+    "duracion_70s": true,
+    "audio_hasta_el_final": true,
+    "subtitulos_con_caja_roja": true,
+    "fotos_no_tapan_cara": true
+  }
+}

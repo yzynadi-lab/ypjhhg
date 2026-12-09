@@ -1,0 +1,47 @@
+{
+  "catalogo": "animacion_nijima/cuentas",
+  "version": 1,
+  "personaje": {
+    "id": 2,
+    "slug": "rulos-mostaza",
+    "name": "RULOS & MOSTAZA",
+    "hair": [
+      30,
+      27,
+      26
+    ],
+    "skin": [
+      219,
+      163,
+      116
+    ],
+    "style": "curly",
+    "shirt": [
+      211,
+      157,
+      47
+    ],
+    "pants": [
+      43,
+      55,
+      65
+    ],
+    "shoes": [
+      229,
+      218,
+      194
+    ],
+    "accent": [
+      177,
+      123,
+      34
+    ],
+    "outfit": "hoodie",
+    "glasses": true,
+    "detail": "Rulos negros · Buzo mostaza",
+    "note": "Anteojos redondos y zapatillas claras.",
+    "cuenta": "Cuenta 2",
+    "referencia": "jpg/02-rulos-mostaza.jpg",
+    "referencia_sha256": "3bc2197d47b09f2a791cba7245672b15fea8b7e707e7cc548087712632ae98d7"
+  }
+}

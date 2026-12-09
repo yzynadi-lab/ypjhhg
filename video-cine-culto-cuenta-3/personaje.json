@@ -1,0 +1,46 @@
+{
+  "catalogo": "animacion_nijima/cuentas",
+  "version": 1,
+  "personaje": {
+    "id": 3,
+    "slug": "melena-violeta",
+    "name": "MELENA VIOLETA",
+    "hair": [
+      39,
+      29,
+      31
+    ],
+    "skin": [
+      234,
+      185,
+      141
+    ],
+    "style": "long",
+    "shirt": [
+      126,
+      85,
+      161
+    ],
+    "pants": [
+      49,
+      43,
+      63
+    ],
+    "shoes": [
+      225,
+      218,
+      211
+    ],
+    "accent": [
+      130,
+      94,
+      155
+    ],
+    "outfit": "jacket",
+    "detail": "Melena oscura · Campera violeta",
+    "note": "Raya al costado y remera clara.",
+    "cuenta": "Cuenta 3",
+    "referencia": "jpg/03-melena-violeta.jpg",
+    "referencia_sha256": "7901b1b471112dd442a6b5c88cc67c77218b56c38aca6970758c229a65acca67"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "slug": "ia-gratis",
+  "titulo": "5 herramientas de IA gratis que parecen ilegales de lo buenas que son",
+  "duracion": 70,
+  "fps": 24,
+  "cuenta": 4,
+  "perfil": {
+    "id": 4,
+    "slug": "rubio-denim",
+    "name": "RUBIO DENIM",
+    "hair": [
+      201,
+      155,
+      67
+    ],
+    "skin": [
+      242,
+      194,
+      152
+    ],
+    "style": "quiff",
+    "shirt": [
+      70,
+      119,
+      162
+    ],
+    "pants": [
+      47,
+      52,
+      61
+    ],
+    "shoes": [
+      216,
+      203,
+      179
+    ],
+    "accent": [
+      75,
+      123,
+      164
+    ],
+    "outfit": "denim",
+    "detail": "Rubio hacia arriba · Campera de jean",
+    "note": "Remera marfil y costuras visibles.",
+    "cuenta": "Cuenta 4",
+    "referencia": "jpg/04-rubio-denim.jpg",
+    "referencia_sha256": "7d3b8452c0c772b2804106abd0c3e5d003d40a585711fdc391c2b8b3a6bb908b"
+  },
+  "escenas": [
+    {
+      "i": 0,
+      "t0": 0,
+      "t1": 6,
+      "bg": "tech",
+      "icon": "robot",
+      "icon2": "search",
+      "icon3": null,
+      "accion": "point",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 1,
+      "t0": 6,
+      "t1": 12,
+      "bg": "studio",
+      "icon": "sparkle",
+      "icon2": "bulb",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 2,
+      "t0": 12,
+      "t1": 18,
+      "bg": "tech",
+      "icon": "search",
+      "icon2": "robot",
+      "icon3": "bulb",
+      "accion": "count",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 3,
+      "t0": 18,
+      "t1": 24,
+      "bg": "tech",
+      "icon": "bulb",
+      "icon2": "sparkle",
+      "icon3": null,
+      "accion": "talk",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 4,
+      "t0": 24,
+      "t1": 30,
+      "bg": "studio",
+      "icon": "robot",
+      "icon2": "search",
+      "icon3": null,
+      "accion": "open",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 5,
+      "t0": 30,
+      "t1": 36,
+      "bg": "tech",
+      "icon": "sparkle",
+      "icon2": "bulb",
+      "icon3": "search",
+      "accion": "point",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 6,
+      "t0": 36,
+      "t1": 42,
+      "bg": "tech",
+      "icon": "search",
+      "icon2": "robot",
+      "icon3": null,
+      "accion": "point",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 7,
+      "t0": 42,
+      "t1": 48,
+      "bg": "studio",
+      "icon": "bulb",
+      "icon2": "sparkle",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 8,
+      "t0": 48,
+      "t1": 54,
+      "bg": "tech",
+      "icon": "robot",
+      "icon2": "search",
+      "icon3": "sparkle",
+      "accion": "count",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 9,
+      "t0": 54,
+      "t1": 60,
+      "bg": "tech",
+      "icon": "sparkle",
+      "icon2": "bulb",
+      "icon3": null,
+      "accion": "talk",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 10,
+      "t0": 60,
+      "t1": 66,
+      "bg": "studio",
+      "icon": "search",
+      "icon2": "robot",
+      "icon3": null,
+      "accion": "open",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 11,
+      "t0": 66,
+      "t1": 70,
+      "bg": "tech",
+      "icon": "bulb",
+      "icon2": "sparkle",
+      "icon3": "robot",
+      "accion": "point",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 356
+    }
+  ]
+}

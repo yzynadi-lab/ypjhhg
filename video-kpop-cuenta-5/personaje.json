@@ -1,0 +1,47 @@
+{
+  "catalogo": "animacion_nijima/cuentas",
+  "version": 1,
+  "personaje": {
+    "id": 5,
+    "slug": "pelirrojo-verde",
+    "name": "PELIRROJO VERDE",
+    "hair": [
+      160,
+      67,
+      33
+    ],
+    "skin": [
+      243,
+      194,
+      152
+    ],
+    "style": "wavy",
+    "shirt": [
+      64,
+      122,
+      90
+    ],
+    "pants": [
+      188,
+      167,
+      128
+    ],
+    "shoes": [
+      118,
+      71,
+      46
+    ],
+    "accent": [
+      67,
+      125,
+      94
+    ],
+    "outfit": "tee",
+    "freckles": true,
+    "detail": "Ondas cobrizas · Remera verde",
+    "note": "Pecas y pantalón beige.",
+    "cuenta": "Cuenta 5",
+    "referencia": "jpg/05-pelirrojo-verde.jpg",
+    "referencia_sha256": "69e5c877be1e3086a2637c56fd1b58c28628b4b35d53894a411eb5a118b2852c"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "duracion": 70,
+  "corte_cada": 6,
+  "videos": [
+    {
+      "n": 1,
+      "slug": "gaslighting",
+      "carpeta": "video-gaslighting-cuenta-1",
+      "titulo": "5 señales de que alguien te está manipulando con gaslighting",
+      "tema": "manipulación y gaslighting",
+      "guion": "Si después de hablar con alguien dudas de tu propia memoria, presta atención: puede ser gaslighting. Es una forma de manipulación en la que otra persona te hace creer que exageras, que eres demasiado sensible o que inventaste algo que sí pasó. Señal uno: niega cosas que dijo, incluso cuando tienes pruebas. «Yo nunca dije eso» se vuelve su frase favorita. Señal dos: cambia la versión de los hechos cada vez que la cuenta, y te acusa de confundirte. Señal tres: te aísla. Se burla de tus amigos, critica a tu familia y logra que consultes cada vez menos con otros. Señal cuatro: cuando te enojas, el problema pasa a ser tu carácter y no lo que ocurrió. Siempre terminas pidiendo perdón. Señal cinco: minimiza tus logros. Un ascenso, una buena nota, una idea propia: para esa persona nunca es suficiente. Si reconoces tres o más, no estás exagerando: estás siendo manipulado. Cuéntame en los comentarios cuál de estas cinco señales te tocó de cerca, y guarda este video para cuando necesites recordarlo.",
+      "bgs": [
+        "study",
+        "night",
+        "study"
+      ],
+      "iconos": [
+        "eye",
+        "spiral",
+        "chat",
+        "mask"
+      ],
+      "acciones": [
+        "warn",
+        "think",
+        "count",
+        "talk",
+        "present",
+        "warn"
+      ],
+      "carpeta_fotos": "gaslighting"
+    },
+    {
+      "n": 2,
+      "slug": "datos",
+      "carpeta": "video-datos-cuenta-2",
+      "titulo": "¿Sabías que...? 7 datos que parecen mentira pero son reales",
+      "tema": "datos curiosos verificados",
+      "guion": "¿Sabías que hay más árboles en la Tierra que estrellas en nuestra galaxia? Y ese es solo el primero de siete datos que parecen mentira, pero están comprobados. Uno: los plátanos son bayas y las frutillas no lo son, aunque las dos sean frutas. Dos: un rayo es más caliente que la superficie del Sol: puede superar los treinta mil grados. Tres: los pulpos tienen tres corazones y su sangre es azul. Cuatro: la miel bien conservada no se echa a perder; se encontró miel comestible en tumbas egipcias de hace miles de años. Cinco: en Venus, un día dura más que un año completo. Seis: tu cuerpo tiene más bacterias que células propias, y sin ellas no podrías digerir la comida. Siete: la Universidad de Oxford ya daba clases antes de que se fundara el imperio azteca. Y todos se pueden verificar en enciclopedias y estudios. Siete datos, siete excusas para presumir en una conversación. Dime en los comentarios cuál te voló la cabeza y cuál ya sabías, que seguro hay un sabelotodo en este video.",
+      "bgs": [
+        "studio",
+        "tech",
+        "studio"
+      ],
+      "iconos": [
+        "bulb",
+        "globe",
+        "sparkle",
+        "question"
+      ],
+      "acciones": [
+        "point",
+        "count",
+        "open",
+        "talk",
+        "present",
+        "point"
+      ],
+      "carpeta_fotos": "datos"
+    },
+    {
+      "n": 3,
+      "slug": "cine-culto",
+      "carpeta": "video-cine-culto-cuenta-3",
+      "titulo": "5 películas de cine de culto que casi nadie vio y te van a volar la cabeza",
+      "tema": "cine de culto poco visto",
+      "guion": "Hay películas que casi nadie vio y que te dejan pensando durante días. Si te gusta el cine raro, esta lista es para ti. Una: «Primer», de 2004. Dos ingenieros construyen una máquina del tiempo en un garaje y la película se vuelve un rompecabezas que exige verla dos veces. Dos: «Coherence», de 2013. Una cena entre amigos se desarma cuando un cometa pasa sobre la ciudad y las casas empiezan a repetirse. Tres: «La casa lobo», animación chilena de 2018, filmada con maquetas y plastilina, con una atmósfera que no se parece a nada. Cuatro: «The Fall», de 2006, una historia contada por un hombre herido a una niña en un hospital, con paisajes que parecen pinturas. Cinco: «El topo», de 1970, el western surrealista de Alejandro Jodorowsky que escandalizó a medio mundo. Ninguna es difícil de conseguir: están en plataformas y en copias de culto. Ninguna tuvo público masivo, todas tienen algo que las hace inolvidables. Escribe en los comentarios cuál vas a ver primero y si tienes otra joya escondida, súmala a la lista.",
+      "bgs": [
+        "cinema",
+        "night",
+        "cinema"
+      ],
+      "iconos": [
+        "film",
+        "play",
+        "star",
+        "sparkle"
+      ],
+      "acciones": [
+        "present",
+        "point",
+        "talk",
+        "open",
+        "count",
+        "present"
+      ],
+      "carpeta_fotos": "cine"
+    },
+    {
+      "n": 4,
+      "slug": "ia-gratis",
+      "carpeta": "video-ia-gratis-cuenta-4",
+      "titulo": "5 herramientas de IA gratis que parecen ilegales de lo buenas que son",
+      "tema": "herramientas de inteligencia artificial gratuitas",
+      "guion": "Cinco herramientas de inteligencia artificial que son gratis y parecen ilegales de lo buenas que son. Aclaración rápida: son legales, solo que nadie te las contó. Una: NotebookLM. Le subes tus apuntes, tus PDF o un video largo y te responde con citas exactas del documento. Dos: Perplexity. Busca en internet y te devuelve la respuesta con fuentes, en lugar de diez enlaces para abrir uno por uno. Tres: Whisper. Transcribe audio a texto con una precisión que asusta, y es de código abierto: puedes usarlo en tu computadora sin pagar nada. Cuatro: Stable Diffusion, con ComfyUI, para generar o editar imágenes sin enviar tus archivos a ningún servidor. Cinco: Suno. Escribes una idea y te arma una canción con voz, coro y todo. Y no hace falta tarjeta de crédito para empezar en ninguna. Todas tienen versión gratuita y límites, no son magia infinita, pero alcanzan para trabajar, estudiar o crear sin gastar un peso. Dime en los comentarios cuál vas a probar hoy y qué te gustaría automatizar primero.",
+      "bgs": [
+        "tech",
+        "studio",
+        "tech"
+      ],
+      "iconos": [
+        "robot",
+        "sparkle",
+        "search",
+        "bulb"
+      ],
+      "acciones": [
+        "point",
+        "present",
+        "count",
+        "talk",
+        "open",
+        "point"
+      ],
+      "carpeta_fotos": "ia"
+    },
+    {
+      "n": 5,
+      "slug": "kpop",
+      "carpeta": "video-kpop-cuenta-5",
+      "titulo": "Antes vs ahora: cómo cambiaron 5 grupos de K-pop desde su debut",
+      "tema": "K-pop antes y ahora",
+      "guion": "Cinco grupos de K-pop que debutaron siendo otros y hoy son otra cosa. Uno: BTS. Debutaron en 2013 con un sonido de hip hop y una estética de barrio; hoy son un fenómeno global, con carrera solista y giras por estadios. Dos: BLACKPINK. Llegaron en 2016 con cuatro integrantes y un concepto agresivo; ahora alternan proyectos solistas, marcas de lujo y regresos espaciados. Tres: TWICE. Debutaron en 2015 con nueve integrantes y un estilo dulce; con los años cambiaron el sonido, los looks y hasta el tono de las canciones. Cuatro: EXO. Eran doce en 2012, con una historia de superpoderes; hoy el grupo sigue con menos miembros y una carrera más madura. Cinco: Girls' Generation. Nueve chicas en 2007 marcaron una era; después de salidas y pausas, volvieron como ocho y ya no necesitan demostrar nada. Y cada cambio dejó fans que se quedaron y otros que se fueron. El K-pop cambia de piel cada temporada, y estos cinco son la prueba. ¿Cuál de estos grupos envejeció mejor para ti? Te leo en los comentarios.",
+      "bgs": [
+        "stage",
+        "studio",
+        "stage"
+      ],
+      "iconos": [
+        "note",
+        "heart",
+        "star",
+        "sparkle"
+      ],
+      "acciones": [
+        "cheer",
+        "present",
+        "point",
+        "talk",
+        "open",
+        "cheer"
+      ],
+      "carpeta_fotos": "kpop"
+    },
+    {
+      "n": 6,
+      "slug": "caso-real",
+      "carpeta": "video-caso-real-cuenta-6",
+      "titulo": "El caso real que nunca se resolvió y que todavía da escalofríos (Parte 1)",
+      "tema": "caso sin resolver del paso Dyatlov",
+      "guion": "Hay un caso que lleva más de sesenta años sin respuesta, y cada vez que lo cuento alguien pide que pare. Febrero de 1959, montañas Urales, Unión Soviética. Nueve excursionistas experimentados salen a una travesía de invierno y desaparecen. Cuando los buscan, encuentran la carpa cortada desde adentro, con los zapatos y los abrigos todavía ahí. Los cuerpos aparecen dispersos, a cientos de metros, algunos con ropa interior, otros con heridas que no se explican por una caída. No había huellas de pelea, no había señales de otro grupo, y la investigación oficial cerró el caso con una frase que todavía hoy suena absurda: una fuerza natural irresistible. Durante décadas se habló de avalanchas, de pruebas militares, de infrasonido, de un misil perdido. Ninguna explicación cerró del todo. En la parte dos te cuento qué encontraron las últimas expediciones y la teoría que hoy tiene más peso. Y cuando veas las fotos del caso, vas a entender por qué nadie duerme tranquilo. Mientras tanto, dime en los comentarios: ¿crees que fue la naturaleza o alguien más?",
+      "bgs": [
+        "forest",
+        "night",
+        "forest"
+      ],
+      "iconos": [
+        "moon",
+        "search",
+        "question",
+        "bulb"
+      ],
+      "acciones": [
+        "talk",
+        "think",
+        "present",
+        "warn",
+        "count",
+        "talk"
+      ],
+      "carpeta_fotos": "caso"
+    },
+    {
+      "n": 7,
+      "slug": "animes",
+      "carpeta": "video-animes-cuenta-7",
+      "titulo": "7 animes poco conocidos que son mejores que los famosos",
+      "tema": "anime de culto poco conocido",
+      "guion": "Siete animes que casi nadie vio y que le pasan el trapo a los famosos. Uno: «Ping Pong», de 2014. Un torneo de secundaria filmado con un estilo que parece dibujado a mano y una historia sobre talento y esfuerzo. Dos: «Kaiba», de 2008. Un mundo donde los recuerdos se compran y se roban, con un diseño de personajes que no vas a olvidar. Tres: «Dennou Coil», de 2007, sobre chicos que juegan con realidad aumentada y encuentran algo que no deberían. Cuatro: «The Tatami Galaxy», de 2010, donde un estudiante repite su primer año de universidad una y otra vez, a toda velocidad. Cinco: «Planetes», de 2003, sobre basureros espaciales: suena aburrido y termina siendo una de las historias más humanas del anime. Seis: «Texhnolyze», de 2003, lenta, oscura y devastadora. Siete: «Haibane Renmei», de 2002, tranquila por fuera y durísima por dentro. Ninguna necesita fans de culto: necesitan que alguien como tú les dé una oportunidad. ¿Cuál te animas a empezar? Escríbelo en los comentarios y te digo por dónde arrancar.",
+      "bgs": [
+        "night",
+        "cinema",
+        "night"
+      ],
+      "iconos": [
+        "play",
+        "sparkle",
+        "star",
+        "chat"
+      ],
+      "acciones": [
+        "present",
+        "point",
+        "talk",
+        "open",
+        "count",
+        "present"
+      ],
+      "carpeta_fotos": "anime"
+    }
+  ]
+}

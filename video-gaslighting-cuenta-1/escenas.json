@@ -1,0 +1,279 @@
+{
+  "slug": "gaslighting",
+  "titulo": "5 señales de que alguien te está manipulando con gaslighting",
+  "duracion": 70,
+  "fps": 24,
+  "cuenta": 1,
+  "perfil": {
+    "id": 1,
+    "slug": "original",
+    "name": "EL ORIGINAL",
+    "hair": [
+      98,
+      62,
+      38
+    ],
+    "skin": [
+      234,
+      185,
+      141
+    ],
+    "style": "classic",
+    "shirt": [
+      28,
+      29,
+      32
+    ],
+    "pants": [
+      41,
+      48,
+      58
+    ],
+    "shoes": [
+      40,
+      38,
+      35
+    ],
+    "accent": [
+      72,
+      103,
+      120
+    ],
+    "outfit": "tee",
+    "detail": "Mechón castaño · Remera negra",
+    "note": "La identidad del personaje actual.",
+    "cuenta": "Cuenta 1",
+    "referencia": "jpg/01-original.jpg",
+    "referencia_sha256": "b2522fa1a531df597db4d69b9a602e503e8c54c31a48987e47bd06429f16e275"
+  },
+  "escenas": [
+    {
+      "i": 0,
+      "t0": 0,
+      "t1": 6,
+      "bg": "study",
+      "icon": "eye",
+      "icon2": "chat",
+      "icon3": null,
+      "accion": "warn",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 1,
+      "t0": 6,
+      "t1": 12,
+      "bg": "night",
+      "icon": "spiral",
+      "icon2": "mask",
+      "icon3": null,
+      "accion": "think",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 2,
+      "t0": 12,
+      "t1": 18,
+      "bg": "study",
+      "icon": "chat",
+      "icon2": "eye",
+      "icon3": "mask",
+      "accion": "count",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 3,
+      "t0": 18,
+      "t1": 24,
+      "bg": "study",
+      "icon": "mask",
+      "icon2": "spiral",
+      "icon3": null,
+      "accion": "talk",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 4,
+      "t0": 24,
+      "t1": 30,
+      "bg": "night",
+      "icon": "eye",
+      "icon2": "chat",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 5,
+      "t0": 30,
+      "t1": 36,
+      "bg": "study",
+      "icon": "spiral",
+      "icon2": "mask",
+      "icon3": "chat",
+      "accion": "warn",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 6,
+      "t0": 36,
+      "t1": 42,
+      "bg": "study",
+      "icon": "chat",
+      "icon2": "eye",
+      "icon3": null,
+      "accion": "warn",
+      "zoom": 1.04,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 7,
+      "t0": 42,
+      "t1": 48,
+      "bg": "night",
+      "icon": "mask",
+      "icon2": "spiral",
+      "icon3": null,
+      "accion": "think",
+      "zoom": 1.07,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 8,
+      "t0": 48,
+      "t1": 54,
+      "bg": "study",
+      "icon": "eye",
+      "icon2": "chat",
+      "icon3": "spiral",
+      "accion": "count",
+      "zoom": 1.1,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 360
+    },
+    {
+      "i": 9,
+      "t0": 54,
+      "t1": 60,
+      "bg": "study",
+      "icon": "spiral",
+      "icon2": "mask",
+      "icon3": null,
+      "accion": "talk",
+      "zoom": 1.04,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centro_x": 348
+    },
+    {
+      "i": 10,
+      "t0": 60,
+      "t1": 66,
+      "bg": "night",
+      "icon": "chat",
+      "icon2": "eye",
+      "icon3": null,
+      "accion": "present",
+      "zoom": 1.07,
+      "dx": -0.05,
+      "dy": 0.0,
+      "tint": [
+        1.03,
+        0.99,
+        1.05
+      ],
+      "centro_x": 372
+    },
+    {
+      "i": 11,
+      "t0": 66,
+      "t1": 70,
+      "bg": "study",
+      "icon": "mask",
+      "icon2": "spiral",
+      "icon3": "eye",
+      "accion": "warn",
+      "zoom": 1.1,
+      "dx": 0.05,
+      "dy": 0.0,
+      "tint": [
+        0.98,
+        1.01,
+        0.97
+      ],
+      "centro_x": 356
+    }
+  ]
+}
