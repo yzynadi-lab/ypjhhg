@@ -2,6 +2,12 @@
 
 **Video final:** `patos-alimentar-cuenta-3.mp4` · 20.00 s · 720×1280 · 24 fps · 480 frames · H.264/yuv420p + AAC · 1.4 MB.
 
+## Descargas
+
+- MP4: https://github.com/yzynadi-lab/ypjhhg/raw/arena/35ce671f-ypjhhg/video-patos-cuenta-3/patos-alimentar-cuenta-3.mp4
+- Proyecto ZIP (sin MP4): https://github.com/yzynadi-lab/ypjhhg/raw/arena/35ce671f-ypjhhg/video-patos-cuenta-3/patos-alimentar-cuenta-3-proyecto.zip
+- Google Drive, carpeta «videos»: https://drive.google.com/drive/folders/1fOzpnbCFf8VHwKvfco1nJr4AWZuk204_ (archivo `patos-alimentar-cuenta-3.mp4`)
+
 Gancho en el primer segundo («Dicen que no alimentes a los patos») y cierre con llamada a compartir. Tesis: el problema no es darles de comer, es darles pan de más; con avena, maíz, arvejas y poca cantidad, la ayuda suma —sobre todo en invierno, cuando escasea la comida.
 
 ## Estilo y montaje
