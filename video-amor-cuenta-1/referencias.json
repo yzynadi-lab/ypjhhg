@@ -1,0 +1,152 @@
+{
+  "duracion": 11.208333333333334,
+  "grupos": [
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/es-es/foto/pareja-caminando-por-el-campo-tomados-de-la-mano-al-atardecer-30072081/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-pareja-tomados-de-la-mano-atardec-1.jpg",
+          "pagina": "https://www.pexels.com/es-es/foto/pareja-caminando-por-el-campo-tomados-de-la-mano-al-atardecer-30072081/",
+          "px": [
+            500,
+            750
+          ]
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/es-es/foto/pareja-que-se-abraza-en-silla-en-casa-5302983/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-pareja-abrazados-riendo-en-casa-a-1.jpg",
+          "pagina": "https://www.pexels.com/es-es/foto/pareja-que-se-abraza-en-silla-en-casa-5302983/",
+          "px": [
+            500,
+            750
+          ]
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://unsplash.com/photos/couple-holding-hands-on-the-beach-at-sunset-j7qtze8E1bM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-couple-holding-hands-sunset-lov-1.jpg",
+          "pagina": "https://unsplash.com/photos/couple-holding-hands-on-the-beach-at-sunset-j7qtze8E1bM",
+          "px": [
+            1400,
+            1900
+          ]
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/04.jpg",
+          "url": "https://www.pexels.com/es-es/foto/feliz-pareja-joven-tomados-de-la-mano-en-la-pradera-al-atardecer-5486575/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-pareja-tomados-de-la-mano-atardec-2.jpg",
+          "pagina": "https://www.pexels.com/es-es/foto/feliz-pareja-joven-tomados-de-la-mano-en-la-pradera-al-atardecer-5486575/",
+          "px": [
+            500,
+            750
+          ]
+        },
+        {
+          "archivo": "referencias/05.jpg",
+          "url": "https://unsplash.com/photos/couple-holding-hands-at-sunset-VMhDFv5tPys",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-couple-holding-hands-sunset-lov-2.jpg",
+          "pagina": "https://unsplash.com/photos/couple-holding-hands-at-sunset-VMhDFv5tPys",
+          "px": [
+            1400,
+            855
+          ]
+        },
+        {
+          "archivo": "referencias/06.jpg",
+          "url": "https://www.pexels.com/photo/romantic-couple-holding-hands-at-sunset-30452992/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-couple-holding-hands-sunset-lov-4.jpg",
+          "pagina": "https://www.pexels.com/photo/romantic-couple-holding-hands-at-sunset-30452992/",
+          "px": [
+            500,
+            750
+          ]
+        }
+      ]
+    },
+    {
+      "imagenes": [
+        {
+          "archivo": "referencias/01.jpg",
+          "url": "https://www.pexels.com/es-es/foto/pareja-caminando-por-el-campo-tomados-de-la-mano-al-atardecer-30072081/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-pareja-tomados-de-la-mano-atardec-1.jpg",
+          "pagina": "https://www.pexels.com/es-es/foto/pareja-caminando-por-el-campo-tomados-de-la-mano-al-atardecer-30072081/",
+          "px": [
+            500,
+            750
+          ]
+        },
+        {
+          "archivo": "referencias/02.jpg",
+          "url": "https://www.pexels.com/es-es/foto/pareja-que-se-abraza-en-silla-en-casa-5302983/",
+          "licencia": "Pexels License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "pexels-pareja-abrazados-riendo-en-casa-a-1.jpg",
+          "pagina": "https://www.pexels.com/es-es/foto/pareja-que-se-abraza-en-silla-en-casa-5302983/",
+          "px": [
+            500,
+            750
+          ]
+        },
+        {
+          "archivo": "referencias/03.jpg",
+          "url": "https://unsplash.com/photos/couple-holding-hands-on-the-beach-at-sunset-j7qtze8E1bM",
+          "licencia": "Unsplash License (uso libre, comercial, sin atribución obligatoria)",
+          "centrado": [
+            0.5,
+            0.5
+          ],
+          "origen": "unsplash-couple-holding-hands-sunset-lov-1.jpg",
+          "pagina": "https://unsplash.com/photos/couple-holding-hands-on-the-beach-at-sunset-j7qtze8E1bM",
+          "px": [
+            1400,
+            1900
+          ]
+        }
+      ]
+    }
+  ]
+}
