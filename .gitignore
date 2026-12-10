@@ -3,3 +3,7 @@
 video-*-cuenta-*/voz*.wav
 image-search/
 __pycache__/
+# el video se entrega por Drive: el MP4 no se commitea
+video-amor-cuenta-1/amor-*.mp4
+video-amor-cuenta-1/*_base.mp4
+google_drive/

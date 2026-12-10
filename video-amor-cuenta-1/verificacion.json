@@ -1,0 +1,37 @@
+{
+  "archivo": "amor-cuenta-1.mp4",
+  "tamano_bytes": 700144,
+  "duracion_s": 11.21,
+  "fps": 24.0,
+  "resolucion": [
+    720,
+    1280
+  ],
+  "frames": 269,
+  "audio_codec": "aac",
+  "audio_origen": "Google Drive · Audios Nijima/audio_1.mp3",
+  "audio_id_drive": "1wpSmTt9va1SRJZF3yhnD6L42WIE0wqNd",
+  "recorte_audio": {
+    "desde_s": 131.7,
+    "hasta_s": 141.983,
+    "usado_s": 10.283
+  },
+  "audio_actividad_s": [
+    0.5,
+    10.7
+  ],
+  "personaje": "Cuenta 1 · original (mechón castaño, remera negra)",
+  "cues": 3,
+  "fotos": 6,
+  "grupos_fotos": 3,
+  "checks": {
+    "cuenta_correcta": true,
+    "resolucion_720x1280": true,
+    "24_fps": true,
+    "duracion_10s_ampliada": true,
+    "audio_completo": true,
+    "fotos_no_tapan_cara": true,
+    "subtitulos_con_caja_roja": true,
+    "grupos_disjuntos": true
+  }
+}

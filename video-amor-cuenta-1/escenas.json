@@ -1,0 +1,90 @@
+{
+  "slug": "amor",
+  "titulo": "El amor no se dice: se nota (10 s)",
+  "duracion": 11.2083,
+  "fps": 24,
+  "cuenta": 1,
+  "perfil": {
+    "id": 1,
+    "slug": "original",
+    "name": "EL ORIGINAL",
+    "hair": [
+      98,
+      62,
+      38
+    ],
+    "skin": [
+      234,
+      185,
+      141
+    ],
+    "style": "classic",
+    "shirt": [
+      28,
+      29,
+      32
+    ],
+    "pants": [
+      41,
+      48,
+      58
+    ],
+    "shoes": [
+      40,
+      38,
+      35
+    ],
+    "accent": [
+      238,
+      92,
+      112
+    ],
+    "outfit": "tee",
+    "detail": "Mechón castaño · Remera negra",
+    "note": "La identidad del personaje actual.",
+    "cuenta": "Cuenta 1",
+    "referencia": "jpg/01-original.jpg",
+    "referencia_sha256": "b2522fa1a531df597db4d69b9a602e503e8c54c31a48987e47bd06429f16e275"
+  },
+  "centro_x": 360,
+  "escenas": [
+    {
+      "i": 0,
+      "t0": 0.0,
+      "t1": 6.0,
+      "bg": "stage",
+      "icon": "heart",
+      "icon2": "sparkle",
+      "icon3": "star",
+      "accion": "open",
+      "zoom": 1.06,
+      "dx": 0.0,
+      "dy": 0.0,
+      "tint": [
+        1.04,
+        0.99,
+        1.02
+      ],
+      "centro_x": 356
+    },
+    {
+      "i": 1,
+      "t0": 6.0,
+      "t1": 11.2083,
+      "bg": "studio",
+      "icon": "heart",
+      "icon2": "star",
+      "icon3": "heart",
+      "accion": "present",
+      "zoom": 1.04,
+      "dx": 0.0,
+      "dy": 0.0,
+      "tint": [
+        1.04,
+        1.0,
+        0.96
+      ],
+      "centro_x": 364
+    }
+  ]
+}
