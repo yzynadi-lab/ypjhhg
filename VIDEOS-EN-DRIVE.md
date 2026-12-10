@@ -1,7 +1,10 @@
-# Videos entregados — viven en Google Drive, no en este repositorio
+# Videos entregados — doble copia: Google Drive + este repositorio
 
-Regla vigente (2026-12-09): cada video se sube a Google Drive y, una vez verificado el enlace,
-se retira del repositorio. Acá quedan los proyectos, las fuentes y los enlaces.
+Regla vigente (2026-12-09): cada video se sube a Google Drive y **también queda en el repositorio
+como copia de seguridad**. Drive es la copia principal para compartir y GitHub/el repo es el respaldo
+permanente: no se borran los MP4 del repo si ya están en Drive.
+
+Este archivo es el índice: enlace de cada video en Drive y carpeta donde vive en el árbol.
 
 ## Carpeta de Drive
 
