@@ -33,7 +33,31 @@ https://drive.google.com/drive/folders/1jz_BHaEtWMDCzAKJQk1I29Y9fX3i3J2r (Videos
 - Video de amor: https://drive.google.com/file/d/1_J6e2Tjq4w7104R7-HQVeTboa-xUllI8/view
 - Patos (cuenta 3): https://drive.google.com/file/d/15n8xM84I07vHx7iI4Vbzm9ljib07nRg5/view
 
+## Proyectos nuevos — un ZIP por proyecto en Drive
+
+Carpeta `Series nuevas`
+(https://drive.google.com/drive/folders/1BRYPTmwMrsRFX5JrPl_QQFrj5k49VYcN):
+
+| Proyecto | ZIP en Drive |
+|---|---|
+| Cuenta 1 — gaslighting | https://drive.google.com/file/d/1Pjc-lrphbpT7eR535CHD4s92m7FmP-T6/view |
+| Cuenta 2 — datos | https://drive.google.com/file/d/1rtNZP1sJaLV36pFMyR7tHGuYALdfnVjb/view |
+| Cuenta 3 — patos | https://drive.google.com/file/d/1L5uIHA5PPGMSB-dWWzyNvG3ImM_NWES3/view |
+| Cuenta 3 — cine de culto | https://drive.google.com/file/d/14EQw1LM4kYtCITGQ5TTicgD9XZdPXQIT/view |
+| Cuenta 4 — IA gratis | https://drive.google.com/file/d/1X0uUzz8Kv54YtAK4Ucv4AJwTvktSRW0-/view |
+| Cuenta 5 — K-pop | https://drive.google.com/file/d/108q_am5z46Q8PtbraY4SbzUeVTCh-B1w/view |
+| Cuenta 6 — caso real | https://drive.google.com/file/d/1mpUXe9TdYZoxW431oXG5PJnEEGDSDHQY/view |
+| Cuenta 7 — animes | https://drive.google.com/file/d/1Sx2Vz9PFKjNGWo-w3bEU-3huqt2Q_H6m/view |
+| Amor 10 s (cuenta 1) | https://drive.google.com/file/d/1jnoIWgtnoU_P5EA8-rU5epm4sk8_R2ew/view |
+| Serie 7 reels 1:10 | https://drive.google.com/file/d/1fC3LpiXZGGlE95S93nsPL7dfJ_8lXNdm/view |
+
 ## Migración completa
 
 Todo el proyecto (skills, modelos, videos y documentación) quedó en Drive:
 https://drive.google.com/drive/folders/1VurTXg-sU-FWP5As24THi9_ZexQYPGnu
+
+Los siete paquetes de la migración viven en `Paquetes ZIP`
+(https://drive.google.com/drive/folders/1W9x65uIb8HyFHfrd69q0SiwqMd7NcH5X);
+`07-pendientes-puntuales.zip`
+(https://drive.google.com/file/d/1UOyaFLHad64VEUmeBR04KZstCnY4VSex/view)
+cierra los archivos que faltaban a nivel suelto.
