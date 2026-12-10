@@ -7,3 +7,8 @@ __pycache__/
 video-amor-cuenta-1/amor-*.mp4
 video-amor-cuenta-1/*_base.mp4
 google_drive/
+
+# ZIPs de migracion a Drive (fuente local, no se versionan)
+_migracion_drive/
+google_drive/
+image-search/
