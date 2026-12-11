@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un paseo en el parque — animación 3D de 20 segundos</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; background: #0b0b0f; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100dvh; }
+
+  .controls {
+    position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+    display: flex; gap: 12px; z-index: 50;
+  }
+  .btn {
+    appearance: none; border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(12, 12, 16, 0.45); color: #fff;
+    font: inherit; font-size: 13px; letter-spacing: 0.08em;
+    padding: 10px 20px; border-radius: 999px; cursor: pointer;
+    transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 160ms ease;
+  }
+  .btn:active { transform: scale(0.97); transition-duration: 120ms; }
+  @media (hover: hover) and (pointer: fine) {
+    .btn:hover { background: rgba(255, 255, 255, 0.16); transform: translateY(-1px); }
+    .btn:active { transform: scale(0.97); }
+  }
+  .credit {
+    position: fixed; left: 20px; bottom: 28px; z-index: 40;
+    font-family: ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+    font-size: 11px; letter-spacing: 0.12em; color: rgba(255, 255, 255, 0.45);
+    user-select: none; pointer-events: none;
+  }
+  .timecode {
+    position: fixed; right: 22px; top: 18px; z-index: 40;
+    font-family: ui-sans-serif, -apple-system, "Segoe UI", sans-serif;
+    font-size: 12px; letter-spacing: 0.14em; color: rgba(255, 255, 255, 0.55);
+    font-variant-numeric: tabular-nums;
+    user-select: none; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+  <div class="timecode" id="timecode">00:00 / 00:20</div>
+  <p class="credit">un paseo en el parque · animación 3D · three.js · 20 segundos</p>
+  <div class="controls" id="controls">
+    <button class="btn" id="btnReplay" aria-label="Repetir la animación">↻ repetir</button>
+    <button class="btn" id="btnPause" aria-label="Pausar o continuar">⏸ pausa</button>
+  </div>
+
+<script type="module">
+import * as THREE from "./vendor/three.module.js";
+
+/* ================================================================
+   Un paseo en el parque — pieza 3D de 20s
+   Todo el movimiento es función pura del tiempo: updateScene(t).
+   ================================================================ */
+
+const DUR = 20;
+const captureMode = new URLSearchParams(location.search).has("capture");
+
+/* ---------- utilidades de tiempo ---------- */
+const clamp01 = (v) => Math.max(0, Math.min(1, v));
+const seg = (t, a, b) => clamp01((t - a) / (b - a));
+const easeOutCubic = (v) => 1 - Math.pow(1 - v, 3);
+const easeInOutCubic = (v) => (v < 0.5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2);
+const easeOutBack = (v) => { const c1 = 1.4, c3 = c1 + 1; return 1 + c3 * Math.pow(v - 1, 3) + c1 * Math.pow(v - 1, 2); };
+const lerp = (a, b, v) => a + (b - a) * v;
+
+/* ---------- render / escena ---------- */
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.12;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0xcfe6f5, 30, 85);
+
+// cielo: gradiente vertical por textura de canvas
+const skyCanvas = document.createElement("canvas");
+skyCanvas.width = 2; skyCanvas.height = 256;
+const skyCtx = skyCanvas.getContext("2d");
+const skyGrad = skyCtx.createLinearGradient(0, 0, 0, 256);
+skyGrad.addColorStop(0, "#4d9fe0");
+skyGrad.addColorStop(0.55, "#8ec9f0");
+skyGrad.addColorStop(0.82, "#d9ecf7");
+skyGrad.addColorStop(1, "#ffe9c2");
+skyCtx.fillStyle = skyGrad;
+skyCtx.fillRect(0, 0, 2, 256);
+const skyTex = new THREE.CanvasTexture(skyCanvas);
+skyTex.colorSpace = THREE.SRGBColorSpace;
+scene.background = skyTex;
+
+const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 120);
+
+/* ---------- luces ---------- */
+scene.add(new THREE.HemisphereLight(0xbfe3ff, 0x7ec06a, 0.95));
+scene.add(new THREE.AmbientLight(0xffffff, 0.22));
+
+const sunLight = new THREE.DirectionalLight(0xfff2d8, 2.1);
+sunLight.position.set(-9, 13, 11);
+sunLight.castShadow = true;
+sunLight.shadow.mapSize.set(2048, 2048);
+sunLight.shadow.camera.left = -16;
+sunLight.shadow.camera.right = 16;
+sunLight.shadow.camera.top = 16;
+sunLight.shadow.camera.bottom = -16;
+sunLight.shadow.camera.near = 2;
+sunLight.shadow.camera.far = 45;
+sunLight.shadow.bias = -0.0004;
+sunLight.shadow.radius = 4;
+scene.add(sunLight);
+
+/* ================================================================
+   OBJETOS DEL PARQUE
+   ================================================================ */
+const grass = new THREE.Mesh(
+  new THREE.CircleGeometry(75, 48),
+  new THREE.MeshStandardMaterial({ color: 0x6fbf63, roughness: 1 })
+);
+grass.rotation.x = -Math.PI / 2;
+grass.receiveShadow = true;
+scene.add(grass);
+
+// sol visible
+const sunMesh = new THREE.Mesh(
+  new THREE.SphereGeometry(2.1, 24, 24),
+  new THREE.MeshBasicMaterial({ color: 0xffe9a8 })
+);
+sunMesh.position.set(-17, 13, -26);
+scene.add(sunMesh);
+
+// nubes
+const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1 });
+const clouds = [];
+for (let i = 0; i < 6; i++) {
+  const c = new THREE.Group();
+  const puffs = 3 + (i % 3);
+  for (let p = 0; p < puffs; p++) {
+    const r = 1.1 + ((i * 7 + p * 13) % 10) / 9;
+    const puff = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 18), cloudMat);
+    puff.position.set(p * 1.5 - puffs * 0.6, (p % 2) * 0.55, (p % 3) * 0.7 - 0.6);
+    c.add(puff);
+  }
+  c.position.set(-22 + i * 8.5, 10 + (i % 3) * 2.1, -14 - (i % 4) * 5);
+  c.userData.speed = 0.12 + (i % 3) * 0.04;
+  clouds.push(c);
+  scene.add(c);
+}
+
+// árboles
+function makeTree(x, z, scale) {
+  const t = new THREE.Group();
+  const trunk = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.16 * scale, 0.22 * scale, 1.3 * scale, 10),
+    new THREE.MeshStandardMaterial({ color: 0x8a5a34, roughness: 1 })
+  );
+  trunk.position.y = 0.65 * scale;
+  trunk.castShadow = true;
+  t.add(trunk);
+  const leafMat = new THREE.MeshStandardMaterial({ color: 0x4a9c5d, roughness: 1 });
+  const leafMat2 = new THREE.MeshStandardMaterial({ color: 0x63b76e, roughness: 1 });
+  const sizes = [0.95, 0.72, 0.5];
+  sizes.forEach((r, i) => {
+    const s = new THREE.Mesh(new THREE.SphereGeometry(r * scale, 18, 18), i % 2 ? leafMat2 : leafMat);
+    s.position.set(Math.sin(i * 2.4) * 0.18 * scale, (1.5 + i * 0.62) * scale, Math.cos(i * 2.4) * 0.15 * scale);
+    s.castShadow = true;
+    t.add(s);
+  });
+  t.position.set(x, 0, z);
+  return t;
+}
+[[-6.5, -4.2, 1.25], [-3.2, -7.5, 1.0], [5.6, -6.8, 1.3], [8.4, -2.2, 0.9], [-9.2, -0.8, 1.1], [3.2, -10.2, 1.15], [-12, -6, 1.35]]
+  .forEach(([x, z, s]) => scene.add(makeTree(x, z, s)));
+
+// rocas
+const rockMat = new THREE.MeshStandardMaterial({ color: 0x9aa3ab, roughness: 1, flatShading: true });
+[[-2.6, -2.1, 0.34], [4.4, -1.1, 0.26], [-7.2, -3.4, 0.5], [6.2, -5, 0.38]].forEach(([x, z, s]) => {
+  const r = new THREE.Mesh(new THREE.IcosahedronGeometry(s, 0), rockMat);
+  r.position.set(x, s * 0.62, z);
+  r.rotation.set(Math.random() * 2, Math.random() * 2, 0);
+  r.castShadow = true;
+  scene.add(r);
+});
+
+// flores (primer plano del arranque)
+const flowerColors = [0xff6b8a, 0xffd166, 0xf28ad4, 0xffffff, 0xff8c42];
+for (let i = 0; i < 12; i++) {
+  const f = new THREE.Group();
+  const stem = new THREE.Mesh(
+    new THREE.CylinderGeometry(0.015, 0.02, 0.26, 6),
+    new THREE.MeshStandardMaterial({ color: 0x3f8f4a, roughness: 1 })
+  );
+  stem.position.y = 0.13;
+  const head = new THREE.Mesh(
+    new THREE.SphereGeometry(0.055, 10, 10),
+    new THREE.MeshStandardMaterial({ color: flowerColors[i % flowerColors.length], roughness: 0.8 })
+  );
+  head.position.y = 0.28;
+  f.add(stem, head);
+  const ang = (i / 12) * Math.PI * 2;
+  f.position.set(-1.2 + Math.cos(ang) * (0.5 + (i % 4) * 0.3), 0, 1.1 + Math.sin(ang) * (0.4 + (i % 3) * 0.32));
+  scene.add(f);
+}
+
+// pelota (roja con franja blanca)
+const ball = new THREE.Group();
+const ballCore = new THREE.Mesh(
+  new THREE.SphereGeometry(0.14, 20, 20),
+  new THREE.MeshStandardMaterial({ color: 0xe23b2e, roughness: 0.45 })
+);
+ballCore.castShadow = true;
+const ballStripe = new THREE.Mesh(
+  new THREE.TorusGeometry(0.141, 0.018, 8, 28),
+  new THREE.MeshStandardMaterial({ color: 0xf7f2e8, roughness: 0.5 })
+);
+ball.add(ballCore, ballStripe);
+ball.position.set(-1.2, 0.14, 1.1);
+scene.add(ball);
+
+/* ================================================================
+   PERSONAJE (rig sencillo, estilo juguete)
+   ================================================================ */
+const skin = new THREE.MeshStandardMaterial({ color: 0xf2c99a, roughness: 0.75 });
+const hair = new THREE.MeshStandardMaterial({ color: 0x4a3427, roughness: 0.9 });
+const shirt = new THREE.MeshStandardMaterial({ color: 0x7a5cff, roughness: 0.85 });
+const pants = new THREE.MeshStandardMaterial({ color: 0x3b4a6b, roughness: 0.9 });
+const shoes = new THREE.MeshStandardMaterial({ color: 0xf0ebe0, roughness: 0.8 });
+const dark = new THREE.MeshStandardMaterial({ color: 0x2b2118, roughness: 0.6 });
+
+function limbCapsule(r, len, mat) {
+  const m = new THREE.Mesh(new THREE.CapsuleGeometry(r, len, 6, 12), mat);
+  m.castShadow = true;
+  return m;
+}
+
+const char = new THREE.Group();
+const charBody = new THREE.Group();
+char.add(charBody);
+
+// torso
+const torso = limbCapsule(0.26, 0.42, shirt);
+torso.position.y = 1.02;
+charBody.add(torso);
+
+// cabeza
+const headG = new THREE.Group();
+headG.position.y = 1.62;
+const face = new THREE.Mesh(new THREE.SphereGeometry(0.31, 24, 24), skin);
+face.castShadow = true;
+const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.335, 24, 24), hair);
+hairCap.position.set(0, 0.055, -0.05);
+hairCap.scale.set(1, 0.92, 1);
+hairCap.castShadow = true;
+headG.add(hairCap, face);
+// ojos + brillos + sonrisa + rubor
+[-1, 1].forEach((side) => {
+  const eye = new THREE.Mesh(new THREE.SphereGeometry(0.042, 12, 12), dark);
+  eye.position.set(0.115 * side, 0.035, 0.285);
+  const glint = new THREE.Mesh(new THREE.SphereGeometry(0.016, 8, 8), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+  glint.position.set(0.132 * side, 0.058, 0.318);
+  const blush = new THREE.Mesh(new THREE.SphereGeometry(0.05, 10, 10), new THREE.MeshStandardMaterial({ color: 0xf7a8a0, roughness: 1 }));
+  blush.position.set(0.19 * side, -0.055, 0.235);
+  blush.scale.set(1, 0.6, 0.5);
+  headG.add(eye, glint, blush);
+});
+const smile = new THREE.Mesh(new THREE.TorusGeometry(0.075, 0.013, 8, 20, Math.PI), dark);
+smile.position.set(0, -0.095, 0.283);
+smile.rotation.z = Math.PI;
+headG.add(smile);
+charBody.add(headG);
+
+// brazos (pivoto en hombro)
+function makeArm(side) {
+  const pivot = new THREE.Group();
+  pivot.position.set(0.33 * side, 1.3, 0);
+  const arm = limbCapsule(0.075, 0.42, shirt);
+  arm.position.y = -0.3;
+  const hand = new THREE.Mesh(new THREE.SphereGeometry(0.085, 12, 12), skin);
+  hand.position.y = -0.58;
+  hand.castShadow = true;
+  pivot.add(arm, hand);
+  pivot.userData.hand = hand;
+  charBody.add(pivot);
+  return pivot;
+}
+const armL = makeArm(-1);
+const armR = makeArm(1);
+
+// piernas (pivoto en cadera)
+function makeLeg(side) {
+  const pivot = new THREE.Group();
+  pivot.position.set(0.14 * side, 0.62, 0);
+  const leg = limbCapsule(0.095, 0.36, pants);
+  leg.position.y = -0.3;
+  const shoe = new THREE.Mesh(new THREE.SphereGeometry(0.115, 12, 12), shoes);
+  shoe.position.set(0, -0.56, 0.05);
+  shoe.scale.set(1, 0.72, 1.3);
+  shoe.castShadow = true;
+  pivot.add(leg, shoe);
+  charBody.add(pivot);
+  return pivot;
+}
+const legL = makeLeg(-1);
+const legR = makeLeg(1);
+scene.add(char);
+
+/* ================================================================
+   PERRO (rig sencillo)
+   ================================================================ */
+const fur = new THREE.MeshStandardMaterial({ color: 0xd99a5b, roughness: 0.9 });
+const furLight = new THREE.MeshStandardMaterial({ color: 0xeec18b, roughness: 0.9 });
+
+const dog = new THREE.Group();
+const dogBody = new THREE.Group();
+dog.add(dogBody);
+
+const dogTorso = limbCapsule(0.21, 0.52, fur);
+dogTorso.rotation.z = Math.PI / 2;
+dogTorso.position.y = 0.42;
+dogBody.add(dogTorso);
+
+const dogHeadG = new THREE.Group();
+dogHeadG.position.set(0.56, 0.62, 0);
+const dogHead = new THREE.Mesh(new THREE.SphereGeometry(0.2, 20, 20), fur);
+dogHead.castShadow = true;
+const dogSnout = new THREE.Mesh(new THREE.SphereGeometry(0.115, 14, 14), furLight);
+dogSnout.position.set(0.17, -0.045, 0);
+dogSnout.scale.set(1.15, 0.85, 1);
+const dogNose = new THREE.Mesh(new THREE.SphereGeometry(0.042, 10, 10), dark);
+dogNose.position.set(0.285, -0.03, 0);
+[-1, 1].forEach((side) => {
+  const eye = new THREE.Mesh(new THREE.SphereGeometry(0.032, 10, 10), dark);
+  eye.position.set(0.135, 0.055, 0.125 * side);
+  dogHeadG.add(eye);
+  const ear = new THREE.Mesh(new THREE.ConeGeometry(0.075, 0.17, 10), fur);
+  ear.position.set(-0.02, 0.17, 0.155 * side);
+  ear.rotation.x = -0.55 * side;
+  ear.rotation.z = 0.25 * side;
+  ear.castShadow = true;
+  dogHeadG.add(ear);
+});
+dogHeadG.add(dogHead, dogSnout, dogNose);
+dogBody.add(dogHeadG);
+
+// cola (pivoto)
+const tailPivot = new THREE.Group();
+tailPivot.position.set(-0.48, 0.52, 0);
+const tail = limbCapsule(0.05, 0.3, fur);
+tail.position.set(-0.1, 0.12, 0);
+tail.rotation.z = 0.9;
+tailPivot.add(tail);
+dogBody.add(tailPivot);
+
+// 4 patas
+function makeDogLeg(x, z) {
+  const pivot = new THREE.Group();
+  pivot.position.set(x, 0.38, z);
+  const leg = limbCapsule(0.062, 0.2, fur);
+  leg.position.y = -0.18;
+  pivot.add(leg);
+  dogBody.add(pivot);
+  return pivot;
+}
+const dogLegs = [
+  makeDogLeg(0.3, 0.13), makeDogLeg(0.3, -0.13),
+  makeDogLeg(-0.3, 0.13), makeDogLeg(-0.3, -0.13),
+];
+scene.add(dog);
+
+/* ================================================================
+   PÁJAROS (alas que baten)
+   ================================================================ */
+const birdMat = new THREE.MeshStandardMaterial({ color: 0x5a6b8c, roughness: 0.9 });
+const birds = [];
+for (let i = 0; i < 3; i++) {
+  const b = new THREE.Group();
+  const body = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 12), birdMat);
+  body.scale.set(1.5, 0.85, 0.9);
+  body.castShadow = true;
+  const beak = new THREE.Mesh(new THREE.ConeGeometry(0.045, 0.12, 8), new THREE.MeshStandardMaterial({ color: 0xffb347 }));
+  beak.rotation.z = -Math.PI / 2;
+  beak.position.x = 0.28;
+  b.add(body, beak);
+  [-1, 1].forEach((side) => {
+    const wing = new THREE.Group();
+    const w = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.03, 0.16), birdMat);
+    w.position.set(-0.02, 0, 0.2 * side);
+    w.castShadow = true;
+    wing.add(w);
+    wing.position.x = -0.02;
+    wing.userData.side = side;
+    b.add(wing);
+    b.userData[`wing${side}`] = wing;
+  });
+  b.userData.phase = i * 2.1;
+  b.userData.speed = 1.9 + i * 0.25;
+  birds.push(b);
+  scene.add(b);
+}
+
+/* ================================================================
+   CÁMARA — keyframes con ease-in-out por tramo
+   ================================================================ */
+const camKeys = [
+  { t: 0,    pos: [-0.35, 0.75, 3.0],  look: [-1.2, 0.28, 1.1] },  // primer plano: pelota entre flores
+  { t: 4.5,  pos: [3.4, 2.3, 7.6],    look: [0.3, 1.05, 0.2] },   // retroceso: revela al personaje llegando
+  { t: 8,    pos: [2.1, 1.85, 6.1],   look: [0, 1.25, 0.15] },    // acercamiento suave durante el saludo
+  { t: 10.5, pos: [4.6, 2.1, 7.9],    look: [3.6, 1.0, -1.0] },   // paneo siguiendo la pelota
+  { t: 13,   pos: [3.0, 2.25, 8.7],   look: [1.9, 1.0, -0.4] },   // sigue al perro de regreso
+  { t: 16.2, pos: [2.3, 1.95, 6.9],   look: [0.45, 1.15, 0.25] }, // se asienta en la pareja
+  { t: 20,   pos: [5.6, 3.9, 11.6],   look: [0.5, 1.3, -0.6] },   // plano general de cierre
+];
+
+function cameraAt(t) {
+  let a = camKeys[0], b = camKeys[camKeys.length - 1];
+  for (let i = 0; i < camKeys.length - 1; i++) {
+    if (t >= camKeys[i].t && t <= camKeys[i + 1].t) { a = camKeys[i]; b = camKeys[i + 1]; break; }
+  }
+  const v = easeInOutCubic(seg(t, a.t, b.t));
+  const pos = a.pos.map((p, i) => lerp(p, b.pos[i], v));
+  const look = a.look.map((p, i) => lerp(p, b.look[i], v));
+  // balanceo orgánico mínimo (cámara en mano)
+  pos[0] += Math.sin(t * 0.55) * 0.06;
+  pos[1] += Math.sin(t * 0.8) * 0.045;
+  camera.position.set(...pos);
+  camera.lookAt(...look);
+}
+
+/* ================================================================
+   ANIMACIÓN — todo derivado de t (determinista)
+   ================================================================ */
+const BALL_HOME = { x: -1.2, y: 0.14, z: 1.1 };
+const BALL_THROWN = { x: 6.8, y: 0.14, z: -1.6 };
+
+function updateScene(t) {
+  /* --- nubes: deriva continua --- */
+  clouds.forEach((c, i) => {
+    c.position.x = ((i * 8.5 + t * c.userData.speed) % 44 + 44) % 44 - 22;
+  });
+
+  /* --- pájaros: vuelo en arco + aleteo --- */
+  birds.forEach((b, i) => {
+    const p = b.userData.phase;
+    const x = -13 + ((t * b.userData.speed + i * 9) % 30);
+    const y = 6.2 + Math.sin(t * 0.75 + p) * 0.75 + i * 0.8;
+    const z = -7 - i * 2.6 + Math.sin(t * 0.45 + p) * 1.6;
+    b.position.set(x, y, z);
+    b.rotation.y = Math.PI - 0.12 * Math.sin(t * 0.45 + p);
+    const flap = Math.sin(t * 9 + p) * 0.75;
+    b.userData["wing1"].rotation.x = -flap;
+    b.userData["wing-1"].rotation.x = flap;
+  });
+
+  /* --- personaje --- */
+  // camina de x=-6 a x=0 entre 0 y 4.5s (easeOut), luego quieto
+  const walkIn = easeOutCubic(seg(t, 0, 4.5));
+  const charX = lerp(-6, 0, walkIn);
+  const moving = 1 - easeInOutCubic(seg(t, 3.9, 4.7)); // 1 mientras camina
+  const stride = t * 8.2;
+  const swing = Math.sin(stride) * 0.62 * moving;
+  legL.rotation.x = swing;
+  legR.rotation.x = -swing;
+  armL.rotation.x = -swing * 0.8;
+
+  // brazo izquierdo: camina → lanza (8.0–9.8)
+  const throwWind = easeInOutCubic(seg(t, 8.0, 8.5));
+  const throwRel = easeOutCubic(seg(t, 8.5, 8.8));
+  let armLX = -swing * 0.8;
+  armLX = lerp(armLX, lerp(-2.2, 1.15, throwRel), throwWind * (1 - seg(t, 9.2, 9.8)));
+  armL.rotation.x = armLX;
+
+  // brazo derecho: camina → saluda (5.3–7.8) → acaricia (15.3–18.8)
+  const wave = seg(t, 5.3, 5.9) * (1 - seg(t, 7.2, 7.8));
+  const waveOsc = Math.sin(t * 7) * 0.28 * wave;
+  const pet = seg(t, 15.3, 16.1);
+  const pat = Math.sin(t * 5.2) * 0.14 * (seg(t, 16.1, 18.2) * (1 - seg(t, 18.2, 18.8)));
+  let armRX = swing * 0.8;
+  armRX = lerp(armRX, -2.55 + waveOsc, wave);  // saludo: mano arriba, al lado de la cabeza
+  armRX = lerp(armRX, -1.0 + pat, pet);          // caricias al perro
+  armR.rotation.x = armRX;
+  armR.rotation.z = lerp(0, 0.7, wave) + lerp(0, 0.55, pet); // brazo hacia afuera, nunca cruzado
+
+  // cuerpo: balanceo al andar + micro idle
+  charBody.position.y = Math.abs(Math.sin(stride)) * 0.045 * moving + Math.sin(t * 1.7) * 0.012 * (1 - moving);
+  char.position.x = charX;
+  char.position.z = 0.15;
+  char.rotation.y = lerp(-Math.PI / 2 + 0.35, 0, easeInOutCubic(seg(t, 2.6, 4.6))); // entra de lado, gira a cámara
+  // mirada: sigue al perro cuando se va con la pelota
+  headG.rotation.y = lerp(0, 0.55, easeInOutCubic(seg(t, 9.4, 10.6))) * (1 - easeInOutCubic(seg(t, 14.2, 15.2)));
+
+  /* --- perro --- */
+  // trotín de x=-7.5 a 1.2 (0.4–4.8s) · espera · sale corriendo (8.85–10.95) · vuelve (11.4–14.3) · se sienta
+  const trotIn = easeInOutCubic(seg(t, 0.4, 4.8));
+  const dashOut = easeOutCubic(seg(t, 8.85, 10.95)); // arranque rápido: persigue la pelota
+  const runBack = easeInOutCubic(seg(t, 11.4, 14.3));
+  let dogX = lerp(-7.5, 1.2, trotIn);
+  dogX = lerp(dogX, BALL_THROWN.x - 0.15, dashOut);
+  dogX = lerp(dogX, 1.05, runBack);
+  let dogZ = lerp(2.3, 0.95, trotIn);
+  dogZ = lerp(dogZ, BALL_THROWN.z + 0.15, dashOut);
+  dogZ = lerp(dogZ, 0.75, runBack);
+  const dogSpeed = Math.max(
+    easeOutCubic(seg(t, 0.4, 1.2)) * (1 - easeInOutCubic(seg(t, 4.2, 4.8))),
+    seg(t, 8.75, 8.95) * (1 - seg(t, 10.85, 11.05)),
+    seg(t, 11.4, 11.7) * (1 - seg(t, 14.1, 14.35))
+  );
+  const dogStride = t * (6 + dogSpeed * 10);
+  const sit = easeInOutCubic(seg(t, 14.5, 15.2));
+  dogLegs.forEach((leg, i) => {
+    // las patas del perro se mueven adelante/atrás: rotación en Z (el cuerpo va hacia +x)
+    leg.rotation.z = Math.sin(dogStride + (i % 2) * Math.PI + i * 0.4) * 0.7 * dogSpeed * (1 - sit);
+  });
+  dog.position.set(dogX, Math.abs(Math.sin(dogStride)) * 0.03 * dogSpeed, dogZ);
+  // orientación: hacia donde corre — descansa mirando a cámara, sale hacia +x, regresa hacia -x
+  let dogAngle = 0;
+  dogAngle = lerp(dogAngle, -Math.PI / 2, easeInOutCubic(seg(t, 4.35, 5.05)));   // llega y mira a cámara
+  dogAngle = lerp(dogAngle, 0, easeInOutCubic(seg(t, 8.75, 9.3)));               // sale corriendo
+  dogAngle = lerp(dogAngle, Math.PI, easeInOutCubic(seg(t, 11.25, 11.9)));       // gira y regresa
+  dogAngle = lerp(dogAngle, Math.PI * 1.5, easeInOutCubic(seg(t, 14.2, 15.0)));  // se sienta mirando a cámara
+  dog.rotation.y = dogAngle;
+  // sentado al final: se endereza (nariz arriba), no se desploma
+  dogBody.rotation.z = lerp(0, 0.3, sit);
+  dogBody.position.y = lerp(0, -0.07, sit);
+  dogLegs[2].rotation.z = lerp(dogLegs[2].rotation.z, 1.15, sit); // patas traseras plegadas
+  dogLegs[3].rotation.z = lerp(dogLegs[3].rotation.z, 1.15, sit);
+  // cola: siempre contenta, más fuerte al final
+  tailPivot.rotation.y = Math.sin(t * (7 + sit * 6)) * (0.45 + sit * 0.35);
+  dogHeadG.rotation.z = lerp(0, 0.14, sit) + Math.sin(t * 2.2) * 0.04;
+
+  /* --- pelota --- */
+  // posiciones de mundo reales (mano izquierda / cabeza del perro) — updateWorldMatrix antes de leer
+  char.updateWorldMatrix(true, true);
+  dog.updateWorldMatrix(true, true);
+  const handWorld = new THREE.Vector3();
+  armL.userData.hand.getWorldPosition(handWorld);
+  const dogHeadWorld = new THREE.Vector3();
+  dogHeadG.getWorldPosition(dogHeadWorld);
+
+  const picking = easeOutCubic(seg(t, 4.15, 4.45));   // la recoge del suelo
+  const held = t >= 4.45 && t < 8.72;                 // en la mano del personaje
+  const flying = t >= 8.72 && t < 10.08;              // en el aire
+  const dogHas = t >= 10.95;                          // en la boca del perro
+  if (t < 4.15) {
+    ball.position.set(BALL_HOME.x, BALL_HOME.y + Math.sin(t * 2.2) * 0.02, BALL_HOME.z);
+    ball.rotation.y = t * 0.6;
+  } else if (picking < 1 && !flying && !dogHas) {
+    ball.position.lerpVectors(new THREE.Vector3(BALL_HOME.x, BALL_HOME.y, BALL_HOME.z), handWorld, picking);
+    ball.rotation.y = t * 2;
+  } else if (held) {
+    ball.position.copy(handWorld);
+    ball.rotation.y = t * 2;
+  } else if (flying) {
+    const v = seg(t, 8.72, 10.08);
+    const vx = lerp(handWorld.x, BALL_THROWN.x, v);
+    const vz = lerp(handWorld.z, BALL_THROWN.z, v);
+    const vy = lerp(handWorld.y, BALL_THROWN.y, v) + Math.sin(v * Math.PI) * 2.3;
+    ball.position.set(vx, vy, vz);
+    ball.rotation.x = v * 12;
+    ball.rotation.y = v * 7;
+  } else if (t < 10.95) {
+    // rebotes al aterrizar
+    const b = seg(t, 10.08, 10.95);
+    const bounce = Math.abs(Math.sin(b * Math.PI * 2.5)) * (1 - b) * 0.55;
+    ball.position.set(BALL_THROWN.x, BALL_THROWN.y + bounce, BALL_THROWN.z);
+    ball.rotation.y = t * 3;
+  } else if (dogHas) {
+    const forward = new THREE.Vector3(0.34, -0.06, 0).applyQuaternion(dog.quaternion);
+    ball.position.copy(dogHeadWorld).add(forward);
+    ball.rotation.y = t * 1.5;
+  }
+
+  cameraAt(t);
+}
+
+/* ================================================================
+   CONTROLES / MODO CAPTURA
+   ================================================================ */
+const $ = (id) => document.getElementById(id);
+let startWall = 0, elapsed = 0, paused = false, raf = null, loopTimer = null;
+
+function showTime(t) {
+  const sec = Math.min(20, Math.floor(t));
+  $("timecode").textContent = `00:${String(sec).padStart(2, "0")} / 00:20`;
+}
+
+function frame() {
+  if (paused) return;
+  const t = Math.min(DUR, (performance.now() - startWall) / 1000);
+  updateScene(t);
+  renderer.render(scene, camera);
+  showTime(t);
+  if (t >= DUR) {
+    loopTimer = setTimeout(restart, 800);
+    return;
+  }
+  raf = requestAnimationFrame(frame);
+}
+
+function restart() {
+  cancelAnimationFrame(raf);
+  clearTimeout(loopTimer);
+  startWall = performance.now();
+  elapsed = 0;
+  paused = false;
+  $("btnPause").textContent = "⏸ pausa";
+  frame();
+}
+
+function togglePause() {
+  if (paused) {
+    paused = false;
+    startWall = performance.now() - elapsed * 1000;
+    $("btnPause").textContent = "⏸ pausa";
+    frame();
+  } else {
+    elapsed = Math.min(DUR, (performance.now() - startWall) / 1000);
+    paused = true;
+    cancelAnimationFrame(raf);
+    $("btnPause").textContent = "▶ seguir";
+  }
+}
+
+if (captureMode) {
+  document.getElementById("controls").style.display = "none";
+  // render determinista: un seek exacto por frame
+  window.__seek = (t) => {
+    updateScene(t);
+    renderer.render(scene, camera);
+    showTime(t);
+  };
+  updateScene(0);
+  renderer.render(scene, camera);
+} else {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  $("btnReplay").addEventListener("click", restart);
+  $("btnPause").addEventListener("click", togglePause);
+  if (reduce) {
+    // movimiento reducido: comienza en pausa sobre un fotograma amable
+    paused = true;
+    elapsed = 6;
+    startWall = performance.now() - 6000;
+    updateScene(6);
+    renderer.render(scene, camera);
+    showTime(6);
+    $("btnPause").textContent = "▶ reproducir";
+  } else {
+    startWall = performance.now();
+    frame();
+  }
+}
+
+window.addEventListener("resize", () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+});
+</script>
+</body>
+</html>
