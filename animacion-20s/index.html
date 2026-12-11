@@ -271,6 +271,7 @@
 
   const DUR = 20; // segundos exactos de la pieza
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const captureMode = new URLSearchParams(location.search).has("capture"); // render determinista para exportar a MP4
   const $ = (id) => document.getElementById(id);
 
   const clock = { anims: [], t0: 0, elapsed: 0, paused: false, ended: false };
@@ -479,7 +480,7 @@
 
   /* ---------- reloj / timecode con pasos discretos (stepped) ---------- */
   function tick() {
-    if (clock.paused) return;
+    if (clock.paused || captureMode) return;
     const elapsed = clock.ended ? DUR : Math.min(DUR, (performance.now() - clock.t0) / 1000);
     const sec = Math.min(20, Math.floor(elapsed));
     $("timecode").textContent = `00:${String(sec).padStart(2, "0")} / 00:20`;
@@ -525,9 +526,20 @@
   $("btnPause").addEventListener("click", togglePause);
 
   buildTimeline();
-  clock.t0 = performance.now();
-  clock.anims.forEach((a) => a.play());
-  tickerTimer = setInterval(tick, 200);
+  if (captureMode) {
+    // Exportación: sin autoplay ni loop. Un seek por frame, timecode determinista.
+    // Los controles interactivos no forman parte de la pieza exportada.
+    document.querySelector(".controls").style.display = "none";
+    window.__seek = (t) => {
+      clock.anims.forEach((a) => { a.pause(); a.currentTime = t * 1000; });
+      const sec = Math.min(20, Math.floor(t));
+      $("timecode").textContent = `00:${String(sec).padStart(2, "0")} / 00:20`;
+    };
+  } else {
+    clock.t0 = performance.now();
+    clock.anims.forEach((a) => a.play());
+    tickerTimer = setInterval(tick, 200);
+  }
 })();
 </script>
 </body>
