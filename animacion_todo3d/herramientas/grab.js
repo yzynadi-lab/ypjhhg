@@ -12,6 +12,8 @@ const fs = require("fs");
 const URL_ = process.argv[2] || "http://localhost:8001/index.html?capture=1";
 const OUT = process.argv[3] || "/tmp/render/check";
 const TIMES = (process.argv[4] || "0,2,6.5,9.3,12,17,19.5").split(",").map(Number);
+const FRAME_W = Number(process.env.FRAME_W || 1920);
+const FRAME_H = Number(process.env.FRAME_H || 1080);
 
 (async () => {
   if (!fs.existsSync("/tmp/al2023/lib/libnspr4.so")) {
@@ -29,7 +31,7 @@ const TIMES = (process.argv[4] || "0,2,6.5,9.3,12,17,19.5").split(",").map(Numbe
     executablePath: await Chromium.executablePath(),
     headless: "shell",
     env,
-    defaultViewport: { width: 1920, height: 1080, deviceScaleFactor: 1 },
+    defaultViewport: { width: FRAME_W, height: FRAME_H, deviceScaleFactor: 1 },
   });
   const page = await browser.newPage();
   page.on("pageerror", (e) => console.log("PAGE ERROR:", e.message));

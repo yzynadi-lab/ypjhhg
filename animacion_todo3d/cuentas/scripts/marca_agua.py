@@ -188,6 +188,9 @@ def main() -> None:
     cmd = [ffmpeg(), "-y", *entradas, "-filter_complex", cadena,
            "-map", prev, "-map", "0:a?", "-c:v", "libx264", "-pix_fmt", "yuv420p",
            "-preset", "medium", "-crf", str(a.crf), "-c:a", "copy",
+           # limita la salida a la duración del video base: las capas con setpts
+           # (desplazadas a t0) si no, estiran el clip varios segundos de más.
+           "-t", f"{dur:.3f}",
            "-movflags", "+faststart", a.salida]
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:

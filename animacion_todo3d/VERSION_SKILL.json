@@ -1,8 +1,8 @@
 {
   "skill": "animacion_todo3d",
-  "version": "2.0.0-cuentas3d",
+  "version": "2.0.1-cuentas3d",
   "fecha": "2026-12-11",
-  "nota": "Estilo 2 «Animación todo 3D» con el sistema de las 9 cuentas. El .env de Fish Audio NO viaja en el ZIP.",
+  "nota": "Estilo 2 «Animación todo 3D» con el sistema de las 9 cuentas. v2.0.1: marca_agua.py limita la duración de salida (bug de capas setpts) y grab.js respeta FRAME_W/FRAME_H. El .env de Fish Audio NO viaja en el ZIP.",
   "archivos": {
     "PROMPT-NUEVO-CHAT-3D.md": {
       "sha256": "d0ffc8b96c71b79b131e8e1ac4b3bf8988b70d520d2d8fa6c16ea474f4f0cb76",
@@ -97,8 +97,8 @@
       "bytes": 8016
     },
     "cuentas/scripts/marca_agua.py": {
-      "sha256": "30e40fe7c63342000bf5705185f341408db5bb077b7d454e8f0e2c9537214de0",
-      "bytes": 7889
+      "sha256": "c65c57cefd7be4da483afec131ec87355517c31367b2b1b42a3e834c0ba5c052",
+      "bytes": 8082
     },
     "cuentas/voces_cuentas.json": {
       "sha256": "ea0193585cfb3ac84700ef4f4b298e21ba6b17537ec4d8af475bf9b6b04a0fb1",
@@ -153,8 +153,8 @@
       "bytes": 2104
     },
     "herramientas/grab.js": {
-      "sha256": "bbc6d1e404aa0d9d4f9796fe366670e286e5670ee58d1e59936c3a7d5f177027",
-      "bytes": 2071
+      "sha256": "3151aea466aa0974a0ae27d5867bbf475fd59929481cdc219b5251c5289b3c00",
+      "bytes": 2183
     },
     "herramientas/instalar-entorno.sh": {
       "sha256": "ac5d8d78eb6c12a40e2396a3082f89fe2194d05696574b420af1e03ebfc612c2",
