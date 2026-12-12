@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>Ropa mojada — Animación todo 3D (Cuenta 2)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #33465e; }
+  canvas { display: block; }
+  .controls { position: fixed; bottom: 12px; left: 12px; color: #fff; font-family: sans-serif; }
+</style>
+</head>
+<body>
+<div class="controls">Ropa mojada · 10 s · Cuenta 2</div>
+<script type="module">
+import * as THREE from '../animacion_todo3d/codigo/vendor/three.module.js';
+import { makePersonaje } from '../animacion_todo3d/codigo/personajes3d.js';
+
+const CAPTURE = new URLSearchParams(location.search).has('capture');
+
+/* ================================================================
+   ESCENA — patio con lluvia al atardecer (paleta «ropa mojada»)
+   ================================================================ */
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0x33465e, 8, 30);
+
+// cielo degradado texturado (gris azulado nublado)
+const cvSky = document.createElement('canvas');
+cvSky.width = 16; cvSky.height = 256;
+const gsky = cvSky.getContext('2d');
+const grad = gsky.createLinearGradient(0, 0, 0, 256);
+grad.addColorStop(0, '#1a2433');
+grad.addColorStop(0.5, '#33465e');
+grad.addColorStop(0.8, '#56708a');
+grad.addColorStop(1, '#7d93a8');
+gsky.fillStyle = grad;
+gsky.fillRect(0, 0, 16, 256);
+scene.background = new THREE.CanvasTexture(cvSky);
+
+const camera = new THREE.PerspectiveCamera(46, innerWidth / innerHeight, 0.1, 100);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setSize(innerWidth, innerHeight);
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+
+// luces: hemisferio frío + sol tras las nubes + relleno azulado
+scene.add(new THREE.HemisphereLight(0x8fa3c0, 0x1e2833, 0.9));
+const sun = new THREE.DirectionalLight(0xbcd0e8, 0.75);
+sun.position.set(4, 6, 3);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -6; sun.shadow.camera.right = 6;
+sun.shadow.camera.top = 6; sun.shadow.camera.bottom = -6;
+scene.add(sun);
+const fill = new THREE.DirectionalLight(0x6f86a8, 0.35);
+fill.position.set(-4, 3, -2);
+scene.add(fill);
+
+// suelo mojado
+const ground = new THREE.Mesh(
+  new THREE.CircleGeometry(28, 42),
+  new THREE.MeshStandardMaterial({ color: 0x2b3542, roughness: 0.55, metalness: 0.12 })
+);
+ground.rotation.x = -Math.PI / 2;
+ground.receiveShadow = true;
+scene.add(ground);
+
+/* ================================================================
+   PILETA (charco) + ondas en el agua
+   ================================================================ */
+const puddle = new THREE.Mesh(
+  new THREE.CircleGeometry(1.0, 40),
+  new THREE.MeshStandardMaterial({ color: 0x33465c, roughness: 0.1, metalness: 0.45, transparent: true, opacity: 0.92 })
+);
+puddle.rotation.x = -Math.PI / 2;
+puddle.scale.set(1.35, 0.9, 1);
+puddle.position.set(0.1, 0.012, -0.1);
+scene.add(puddle);
+
+const ringGeo = new THREE.TorusGeometry(0.5, 0.012, 6, 36);
+function makeRing() {
+  const r = new THREE.Mesh(ringGeo, new THREE.MeshBasicMaterial({ color: 0xa9c6e0, transparent: true, opacity: 0.4 }));
+  r.rotation.x = -Math.PI / 2;
+  r.position.y = 0.02;
+  scene.add(r);
+  return r;
+}
+const ambientRings = [makeRing(), makeRing(), makeRing(), makeRing()];
+const impactRings = [makeRing(), makeRing()];
+
+/* ================================================================
+   TENDEDERO — postes, cuerda y prendas mojadas
+   ================================================================ */
+const woodMat = new THREE.MeshStandardMaterial({ color: 0x6b5138, roughness: 0.85 });
+const postL = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.06, 2.15, 10), woodMat);
+postL.position.set(-1.7, 1.075, -0.4);
+postL.castShadow = true;
+const postR = postL.clone();
+postR.position.x = 1.7;
+const line = new THREE.Mesh(
+  new THREE.CylinderGeometry(0.014, 0.014, 3.5, 8),
+  new THREE.MeshStandardMaterial({ color: 0x9aa3ad, roughness: 0.9 })
+);
+line.rotation.z = Math.PI / 2;
+line.position.set(0, 2.05, -0.4);
+scene.add(postL, postR, line);
+
+const clipMat = new THREE.MeshStandardMaterial({ color: 0xc9a227, roughness: 0.6 });
+function makePrenda(w, h, color, x) {
+  const g = new THREE.Group();
+  const cloth = new THREE.Mesh(
+    new THREE.BoxGeometry(w, h, 0.045),
+    new THREE.MeshStandardMaterial({ color, roughness: 0.35, metalness: 0.05 })
+  );
+  cloth.position.y = -h / 2;
+  cloth.castShadow = true;
+  g.add(cloth);
+  [-1, 1].forEach((s) => {
+    const clip = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.1, 0.03), clipMat);
+    clip.position.set(s * (w / 2 - 0.05), 0.02, 0);
+    g.add(clip);
+  });
+  g.position.set(x, 2.04, -0.4);
+  g.userData = { cloth, w, h };
+  scene.add(g);
+  return g;
+}
+// prenda heroína (la que se escurrije) + pantalón + toalla
+const shirt = makePrenda(0.62, 0.8, 0x5a7fb5, 0);
+const pants = makePrenda(0.5, 0.95, 0x2f3a52, -0.95);
+const towel = makePrenda(0.55, 0.65, 0xcfd6dc, 0.95);
+
+// cubo junto al poste (rinde de gotas)
+const bucket = new THREE.Mesh(
+  new THREE.CylinderGeometry(0.15, 0.12, 0.26, 14),
+  new THREE.MeshStandardMaterial({ color: 0x3f7d75, roughness: 0.45, metalness: 0.2 })
+);
+bucket.position.set(-1.95, 0.13, 0.15);
+bucket.castShadow = true;
+scene.add(bucket);
+
+// arbustos oscuros de fondo (patio mojado)
+const bushMat = new THREE.MeshStandardMaterial({ color: 0x24382e, roughness: 0.9 });
+[[-3.0, -2.6, 0.75], [3.2, -3.0, 0.9], [-2.6, 1.9, 0.6], [3.4, 1.4, 0.65]].forEach(([x, z, s]) => {
+  const b1 = new THREE.Mesh(new THREE.SphereGeometry(0.5 * s, 10, 10), bushMat);
+  b1.position.set(x, 0.35 * s, z);
+  const b2 = new THREE.Mesh(new THREE.SphereGeometry(0.34 * s, 9, 9), bushMat);
+  b2.position.set(x + 0.4 * s, 0.3 * s, z + 0.15);
+  b1.castShadow = b2.castShadow = true;
+  scene.add(b1, b2);
+});
+
+/* ================================================================
+   LLUVIA — InstancedMesh de gotas largas
+   ================================================================ */
+const RAIN_N = 380;
+const rain = new THREE.InstancedMesh(
+  new THREE.BoxGeometry(0.013, 0.3, 0.013),
+  new THREE.MeshBasicMaterial({ color: 0xa8c4de, transparent: true, opacity: 0.42 }),
+  RAIN_N
+);
+rain.frustumCulled = false;
+scene.add(rain);
+const rX = new Float32Array(RAIN_N), rY = new Float32Array(RAIN_N), rZ = new Float32Array(RAIN_N), rS = new Float32Array(RAIN_N);
+for (let i = 0; i < RAIN_N; i++) {
+  rX[i] = -4.5 + Math.random() * 9;
+  rY[i] = Math.random() * 5.4;
+  rZ[i] = -3.2 + Math.random() * 5.6;
+  rS[i] = 2.6 + Math.random() * 1.7;
+}
+const dummy = new THREE.Object3D();
+
+/* ================================================================
+   GOTAS que gotean de las prendas (pantalón / toalla)
+   ================================================================ */
+const dropMat = new THREE.MeshStandardMaterial({ color: 0xbcd6ee, roughness: 0.1, metalness: 0.2, transparent: true, opacity: 0.85 });
+function makeDrip() {
+  const d = new THREE.Mesh(new THREE.SphereGeometry(0.028, 8, 8), dropMat);
+  d.scale.set(1, 1.5, 1);
+  scene.add(d);
+  return d;
+}
+const dripPants = makeDrip();
+const dripTowel = makeDrip();
+const dripBucket = makeDrip();
+
+/* ================================================================
+   CHORRO + salpicaduras (al escurrijar)
+   ================================================================ */
+const stream = new THREE.Mesh(
+  new THREE.CylinderGeometry(0.024, 0.034, 1, 8, 1, true),
+  new THREE.MeshBasicMaterial({ color: 0xa9cdea, transparent: true, opacity: 0, side: THREE.DoubleSide })
+);
+scene.add(stream);
+const splash = [];
+for (let i = 0; i < 7; i++) {
+  const s = new THREE.Mesh(new THREE.SphereGeometry(0.03, 7, 7), dropMat.clone());
+  s.material.opacity = 0;
+  scene.add(s);
+  splash.push(s);
+}
+
+/* ================================================================
+   PERSONAJE — Cuenta 2 (rulos, anteojos, buzo mostaza)
+   ================================================================ */
+const perfiles = await fetch('../animacion_todo3d/cuentas/perfiles3d.json').then((r) => r.json());
+const perfil = perfiles.cuentas.find((c) => c.cuenta === 2);
+const { group: char, body: charBody, head: headG, armL, armR, legL, legR } = makePersonaje(perfil);
+char.rotation.y = Math.PI; // mira hacia el tendedero (−z)
+scene.add(char);
+
+/* ================================================================
+   CÁMARA — 6 keyframes easeInOutCubic
+   ================================================================ */
+const K = [
+  { t: 0.0,  pos: [2.7, 1.55, 2.9],   look: [0, 1.35, -0.2] },   // plano general: lluvia + tendedero
+  { t: 3.4,  pos: [2.5, 1.55, 1.9],   look: [0, 1.35, -0.3] },   // llega y alcanza la prenda
+  { t: 5.2,  pos: [2.0, 1.45, 1.55],  look: [0, 1.1, -0.15] },   // media: sostiene la remera
+  { t: 7.4,  pos: [2.2, 1.4, 1.75],   look: [0.05, 1.15, -0.15] },// cerca: manos + chorro + charco
+  { t: 8.9,  pos: [2.3, 1.45, 1.9],   look: [0.04, 1.12, -0.2] }, // fin del escurrimiento
+  { t: 10.0, pos: [2.9, 1.7, 3.1],    look: [0, 1.3, -0.3] },    // plano general final
+];
+function cameraAt(t) {
+  let a = K[0], b = K[K.length - 1];
+  for (let i = 0; i < K.length - 1; i++) {
+    if (t >= K[i].t && t <= K[i + 1].t) { a = K[i]; b = K[i + 1]; break; }
+  }
+  const u0 = (t - a.t) / Math.max(0.001, b.t - a.t);
+  const e = u0 < 0.5 ? 4 * u0 * u0 * u0 : 1 - Math.pow(-2 * u0 + 2, 3) / 2; // easeInOutCubic
+  camera.position.set(
+    a.pos[0] + (b.pos[0] - a.pos[0]) * e,
+    a.pos[1] + (b.pos[1] - a.pos[1]) * e,
+    a.pos[2] + (b.pos[2] - a.pos[2]) * e
+  );
+  camera.lookAt(
+    a.look[0] + (b.look[0] - a.look[0]) * e,
+    a.look[1] + (b.look[1] - a.look[1]) * e,
+    a.look[2] + (b.look[2] - a.look[2]) * e
+  );
+}
+
+/* ================================================================
+   UTILIDADES puras
+   ================================================================ */
+const clamp01 = (x) => Math.max(0, Math.min(1, x));
+const lerp = (a, b, x) => a + (b - a) * x;
+const easeOutCubic = (x) => 1 - Math.pow(1 - clamp01(x), 3);
+const smooth = (x) => { const c = clamp01(x); return c * c * (3 - 2 * c); };
+const _v1 = new THREE.Vector3();
+
+/* ================================================================
+   ANIMACIÓN — updateScene(t) PURO
+   ================================================================ */
+function updateScene(t) {
+  /* ---- lluvia ---- */
+  for (let i = 0; i < RAIN_N; i++) {
+    let y = rY[i] - rS[i] * t;
+    y = ((y % 5.4) + 5.4) % 5.4;
+    let x = rX[i] + 0.35 * t;
+    x = ((x + 4.5) % 9 + 9) % 9 - 4.5;
+    dummy.position.set(x, y, rZ[i]);
+    dummy.rotation.set(0, 0, 0.09);
+    dummy.updateMatrix();
+    rain.setMatrixAt(i, dummy.matrix);
+  }
+  rain.instanceMatrix.needsUpdate = true;
+
+  /* ---- ondas: ambientales + impacto del chorro ---- */
+  ambientRings.forEach((r, i) => {
+    const p = ((t * 0.75 + i * 0.27) % 1 + 1) % 1;
+    r.position.set(0.1 + Math.sin(i * 2.4) * 0.55, 0.02, -0.1 + Math.cos(i * 1.9) * 0.32);
+    r.scale.setScalar(0.14 + p * 0.8);
+    r.material.opacity = (1 - p) * 0.38;
+  });
+  const w = smooth((t - 6.4) / 0.3) * (1 - smooth((t - 8.6) / 0.3)); // envolvente del chorro 6.4–8.9
+  impactRings.forEach((r, i) => {
+    const p = ((t * 1.5 + i * 0.5) % 1 + 1) % 1;
+    r.position.set(0.24, 0.022, -0.12);
+    r.scale.setScalar(0.1 + p * 0.7);
+    r.material.opacity = w * (1 - p) * 0.55;
+  });
+
+  /* ---- prendas: balanceo por el viento + peso de la lluvia ---- */
+  const sway = Math.sin(t * 1.1) * 0.055 + Math.sin(t * 2.3 + 1) * 0.02;
+  pants.rotation.z = sway * 1.15; pants.rotation.x = Math.sin(t * 1.4 + 2) * 0.045;
+  towel.rotation.z = -sway; towel.rotation.x = Math.sin(t * 1.6 + 4) * 0.05;
+
+  /* ---- gotas que gotean (pantalón, toalla, cubo) ---- */
+  function drip(mesh, hemX, hemY, hemZ, off) {
+    const p = ((t + off) % 1.3) / 1.3;
+    if (p < 0.42) {
+      const yf = Math.pow(p / 0.42, 2);
+      mesh.visible = true;
+      mesh.position.set(hemX + 0.03 * Math.sin(off * 9), lerp(hemY, 0.04, yf), hemZ);
+    } else mesh.visible = false;
+  }
+  drip(dripPants, -0.95, 1.06, -0.4, 0.35);
+  drip(dripTowel, 0.95, 1.36, -0.4, 0.9);
+  drip(dripBucket, -1.95, 0.27, 0.15, 0.6);
+
+  /* ---- personaje: camina 0–3.3, se detiene frente al tendedero y se coloca en 3/4 ---- */
+  const walkProg = clamp01(t / 3.3);
+  const zPos = lerp(2.7, 0.2, easeOutCubic(walkProg));
+  char.position.z = zPos;
+  char.rotation.y = Math.PI - 0.5 * smooth((t - 3.25) / 0.55);
+  const moved = 2.7 - zPos;
+  const fase = moved * 3.3;
+  const moviendo = t < 3.2 ? Math.max(0, 1 - Math.max(0, t - 2.7) / 0.5) : 0;
+
+  /* ---- brazos: alcance → baja con la remera → dos manos → escurrijar ---- */
+  const reach = smooth((t - 3.35) / 0.4);      // brazo derecho sube a la cuerda
+  const pull = smooth((t - 3.85) / 0.7);       // baja la remera al pecho
+  const join = smooth((t - 4.4) / 0.55);       // brazo izquierdo se suma
+  const lift = smooth((t - 9.2) / 0.6);        // remonte final
+
+  const armSwing = -Math.sin(fase) * 0.5 * moviendo;
+  armR.rotation.x = armSwing + (-2.1 * reach) * (1 - pull) + lerp(0, -1.15, pull) - 0.25 * lift - 0.18 * w;
+  armR.rotation.z = -0.12 * reach + 0.18 * pull;
+  armL.rotation.x = armSwing * -1 + lerp(0, -1.05, join) - 0.2 * lift - 0.15 * w;
+  armL.rotation.z = lerp(0, 0.3, join);
+
+  /* ---- escurrijar: torsión 6.4–8.9 + rebote al soltar ---- */
+  const wring = w;
+  const twist = Math.sin(t * 6.2) * 0.55 * wring;
+  charBody.rotation.y = Math.sin(t * 6.2) * 0.14 * wring;
+  armL.rotation.y = -twist * 0.35;
+  armR.rotation.y = twist * 0.35;
+  const settle = t > 8.9 ? 0.12 * Math.sin((t - 8.9) * 12) * Math.exp(-(t - 8.9) * 3) : 0;
+
+  // cuerpo: bob al caminar + respiración
+  charBody.position.y = Math.abs(Math.sin(fase)) * 0.045 * moviendo + Math.sin(t * 1.8) * 0.008;
+  // mirada hacia la prenda mientras la trabaja
+  const att = smooth((t - 3.2) / 0.6) * (1 - smooth((t - 9.3) / 0.6));
+  headG.rotation.x = 0.22 * att;
+  headG.rotation.y = Math.sin(t * 0.7) * 0.06 * (1 - att);
+
+  /* ---- remera: en la cuerda → en las manos → chorro ---- */
+  char.updateWorldMatrix(true, true);
+  const hand = armR.userData.hand;
+  hand.getWorldPosition(_v1);
+  const grabT = smooth((t - 3.7) / 0.8); // 3.7–4.5: de la cuerda a la mano
+  if (grabT <= 0) {
+    shirt.position.set(0, 2.04, -0.4);
+    shirt.rotation.set(0, 0, sway * 0.8);
+    shirt.scale.set(1, 1.04, 1);
+  } else {
+    const hx = _v1.x, hy = _v1.y, hz = _v1.z;
+    shirt.position.set(
+      lerp(0, hx, grabT),
+      lerp(2.04, hy, grabT) + Math.sin(grabT * Math.PI) * 0.1,
+      lerp(-0.4, hz, grabT)
+    );
+    // torsión del escurrimiento + rebote final
+    shirt.rotation.set(
+      lerp(sway * 0.8, -0.12, grabT),
+      twist + settle,
+      lerp(sway * 0.8, 0.06, grabT)
+    );
+    const sq = 1 - 0.24 * wring * (0.6 + 0.4 * Math.sin(t * 6.2 + 1));
+    shirt.scale.set(sq, 1.04, sq);
+  }
+
+  /* ---- chorro de agua desde la remera al charco ---- */
+  const shirtBottom = shirt.position.y - 0.8 * shirt.scale.y;
+  const streamTop = Math.max(0.1, shirtBottom - 0.02);
+  stream.visible = w > 0.02;
+  if (stream.visible) {
+    const h = streamTop - 0.02;
+    stream.scale.set(1, h, 1);
+    stream.position.set(shirt.position.x * 0.5 + 0.22, 0.02 + h / 2, shirt.position.z * 0.5 - 0.07);
+    stream.material.opacity = 0.6 * w;
+  }
+
+  /* ---- salpicaduras en el impacto ---- */
+  splash.forEach((s, i) => {
+    const p = ((t * 1.9 + i * 0.147) % 1 + 1) % 1;
+    if (w > 0.05 && p < 0.7) {
+      s.visible = true;
+      const ang = i * 1.7;
+      const rr = 0.1 + p * 0.34;
+      s.position.set(
+        0.24 + Math.cos(ang) * rr,
+        0.04 + Math.sin(p * Math.PI) * 0.16,
+        -0.12 + Math.sin(ang) * rr * 0.7
+      );
+      s.material.opacity = w * (1 - p) * 0.85;
+    } else s.visible = false;
+  });
+
+  cameraAt(t);
+  renderer.render(scene, camera);
+}
+
+/* ================================================================
+   CONTRATO DE CAPTURA
+   ================================================================ */
+if (CAPTURE) document.querySelector('.controls').style.display = 'none';
+window.__seek = (t) => updateScene(t);
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+  updateScene(window.__t || 0);
+});
+window.__t = 0;
+function tick() {
+  if (!CAPTURE) {
+    window.__t = (window.__t + 1 / 60) % 10;
+    updateScene(window.__t);
+  }
+  requestAnimationFrame(tick);
+}
+updateScene(0);
+tick();
+window.__ready = true;
+</script>
+</body>
+</html>
