@@ -1,0 +1,176 @@
+{
+  "skill": "animacion_todo3d",
+  "version": "2.0.0-cuentas3d",
+  "fecha": "2026-12-11",
+  "nota": "Estilo 2 «Animación todo 3D» con el sistema de las 9 cuentas. El .env de Fish Audio NO viaja en el ZIP.",
+  "archivos": {
+    "PROMPT-NUEVO-CHAT-3D.md": {
+      "sha256": "d0ffc8b96c71b79b131e8e1ac4b3bf8988b70d520d2d8fa6c16ea474f4f0cb76",
+      "bytes": 10791
+    },
+    "SKILL.md": {
+      "sha256": "9cb2974eb1c3732f85eada689fe1b1dfbe64967b4cd2b56fe6ba76dec807ee24",
+      "bytes": 14991
+    },
+    "checklist-entrega.md": {
+      "sha256": "80c5189707912f07fb3c2756040035798f2ddc0dfd8e699388937b2f1eaebbf5",
+      "bytes": 1355
+    },
+    "codigo/index.html": {
+      "sha256": "ce1b3605b41dfccb0a82ef423e7eefbfad85345459238ba014f34da4bcb0f2c3",
+      "bytes": 26076
+    },
+    "codigo/personajes3d.html": {
+      "sha256": "3aa7f396a701f04c06404429d5038eb741f815eb56504886747b5623ab90920e",
+      "bytes": 2975
+    },
+    "codigo/personajes3d.js": {
+      "sha256": "7fbf8fd72a49dde13ec59fb41fae632c35bb6b4a24385ca1af2768cfc98b4d8c",
+      "bytes": 14134
+    },
+    "codigo/vendor/three.core.js": {
+      "sha256": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+      "bytes": 1474799
+    },
+    "codigo/vendor/three.module.js": {
+      "sha256": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341",
+      "bytes": 658900
+    },
+    "cuentas/.env.example": {
+      "sha256": "370fc50cf28bee28836062a3c76e751cdb53b5ce95eabfa705890f948b421654",
+      "bytes": 128
+    },
+    "cuentas/.gitignore": {
+      "sha256": "6a235ec703ab8d47f02b13fcd89a8c6cf6e438fe71a43ef9072f1179e19d3a85",
+      "bytes": 57
+    },
+    "cuentas/CUENTAS-3D.md": {
+      "sha256": "0864c1754e94560a1ef84961c27cd7b035f14c59e892c1047349297a1764e216",
+      "bytes": 4964
+    },
+    "cuentas/cuentas_marca_de_agua.json": {
+      "sha256": "5b1a2db7154b3b6939613799b0049f7b4744099ecad30679c38123d2843e519f",
+      "bytes": 1333
+    },
+    "cuentas/jpg/01-original.jpg": {
+      "sha256": "b2522fa1a531df597db4d69b9a602e503e8c54c31a48987e47bd06429f16e275",
+      "bytes": 169054
+    },
+    "cuentas/jpg/02-rulos-mostaza.jpg": {
+      "sha256": "3bc2197d47b09f2a791cba7245672b15fea8b7e707e7cc548087712632ae98d7",
+      "bytes": 208208
+    },
+    "cuentas/jpg/03-melena-violeta.jpg": {
+      "sha256": "7901b1b471112dd442a6b5c88cc67c77218b56c38aca6970758c229a65acca67",
+      "bytes": 186323
+    },
+    "cuentas/jpg/04-rubio-denim.jpg": {
+      "sha256": "7d3b8452c0c772b2804106abd0c3e5d003d40a585711fdc391c2b8b3a6bb908b",
+      "bytes": 196141
+    },
+    "cuentas/jpg/05-pelirrojo-verde.jpg": {
+      "sha256": "69e5c877be1e3086a2637c56fd1b58c28628b4b35d53894a411eb5a118b2852c",
+      "bytes": 189948
+    },
+    "cuentas/jpg/06-rodete-bordo.jpg": {
+      "sha256": "abfeeb569017515230ef06dcdd58b392bf0218ec1c929733c7df88dd6066d1b6",
+      "bytes": 189643
+    },
+    "cuentas/jpg/07-canas-azul.jpg": {
+      "sha256": "fe94b57c30536e4a2802b17db3b1297c1ada40c7a2f50a4494550b196364a5dd",
+      "bytes": 185726
+    },
+    "cuentas/jpg/08-jesus.jpg": {
+      "sha256": "dff355c9002cd53e57d45247835e3e044e01be96b388f126a7148524af46ddbe",
+      "bytes": 185788
+    },
+    "cuentas/jpg/09-einstein.jpg": {
+      "sha256": "78860e011a51c57a721a16dff18724b21f54b455a037d6512857f8be0145c396",
+      "bytes": 188955
+    },
+    "cuentas/perfiles3d.json": {
+      "sha256": "b82ec5d474efde62a95de247fb83c2d1ece606cc8214c066c8306688034d48db",
+      "bytes": 5905
+    },
+    "cuentas/scripts/decir.py": {
+      "sha256": "69b69a69e2b69df3acd870334d36080aa9c9a248b77d8ea7abf52241fb5c9bfe",
+      "bytes": 8016
+    },
+    "cuentas/scripts/marca_agua.py": {
+      "sha256": "30e40fe7c63342000bf5705185f341408db5bb077b7d454e8f0e2c9537214de0",
+      "bytes": 7889
+    },
+    "cuentas/voces_cuentas.json": {
+      "sha256": "ea0193585cfb3ac84700ef4f4b298e21ba6b17537ec4d8af475bf9b6b04a0fb1",
+      "bytes": 3064
+    },
+    "ejemplo/personajes/cuenta-01.png": {
+      "sha256": "b90331a660b6b5afe9d17dd357b9f25fa3440cdaec4172497808af948505eb91",
+      "bytes": 114392
+    },
+    "ejemplo/personajes/cuenta-02.png": {
+      "sha256": "ac34692d8584856bd42416cdf47ba5329cd9f48a9ad97eadb4387ec91f57250e",
+      "bytes": 132157
+    },
+    "ejemplo/personajes/cuenta-03.png": {
+      "sha256": "509de36b3e628c383eb1bd1d9a304620d5db41dbab4ca7e75616f0f6e9f0eef7",
+      "bytes": 125556
+    },
+    "ejemplo/personajes/cuenta-04.png": {
+      "sha256": "0f82d9ba6399bb771d7cca74480ee34aa11978ee609f1aece70356584040cbec",
+      "bytes": 121963
+    },
+    "ejemplo/personajes/cuenta-05.png": {
+      "sha256": "a00712d68c20977d7975bd56507ad2253571b903d9ca6bf842af3eadbd2a8209",
+      "bytes": 129714
+    },
+    "ejemplo/personajes/cuenta-06.png": {
+      "sha256": "2abe597ef13a5d9c96f7d8406f818fa0b36aea94465680ad97f54060e8e9a763",
+      "bytes": 115834
+    },
+    "ejemplo/personajes/cuenta-07.png": {
+      "sha256": "6dbff780ed8544fce2eeca63c04ee51d49effb45f1f4c80e56388ffd30add9e3",
+      "bytes": 126456
+    },
+    "ejemplo/personajes/cuenta-08.png": {
+      "sha256": "ac0d82420781326229b7a92dfd15f906653eb78d3d08968d5f4858ca2537c35a",
+      "bytes": 134291
+    },
+    "ejemplo/personajes/cuenta-09.png": {
+      "sha256": "a332d6b9b864238a586b14c9e4f3a574d9086d5904fa7e378b0bdce7a37f7731",
+      "bytes": 140240
+    },
+    "ejemplo/un-paseo-en-el-parque.mp4": {
+      "sha256": "7d5cf1646a814f105fdf15a0d0bd41d03a1ef1a5a05c29197f1470f5b2eddfb5",
+      "bytes": 4949603
+    },
+    "herramientas/capture3d.js": {
+      "sha256": "a87a05698bea5d7f7bce9d33b2e6a31be09039169d382d2e546f75927aecb188",
+      "bytes": 2504
+    },
+    "herramientas/grab-personajes.js": {
+      "sha256": "5de48a072986f87ca9a69a430258ac09e8b23b50ce3a76478e78a52bdb8fa959",
+      "bytes": 2104
+    },
+    "herramientas/grab.js": {
+      "sha256": "bbc6d1e404aa0d9d4f9796fe366670e286e5670ee58d1e59936c3a7d5f177027",
+      "bytes": 2071
+    },
+    "herramientas/instalar-entorno.sh": {
+      "sha256": "ac5d8d78eb6c12a40e2396a3082f89fe2194d05696574b420af1e03ebfc612c2",
+      "bytes": 1612
+    },
+    "herramientas/renderizar.sh": {
+      "sha256": "dc4077afa7c9f3984e1f3267cf9544314beadc81b7b087ef1a5173ca72f5df0d",
+      "bytes": 747
+    },
+    "lecciones.md": {
+      "sha256": "a65729dbfd46febdb2ba195257d80a4c09ebbef3f030d565a24ab8d60b632c9d",
+      "bytes": 5525
+    },
+    "pipeline-produccion.md": {
+      "sha256": "35782c6462c534c44c29b3631bf3f9aa1fcf648837d2e4727832861fad3578fa",
+      "bytes": 5770
+    }
+  }
+}

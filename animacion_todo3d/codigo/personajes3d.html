@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>Personajes 3D — Animación todo 3D</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #bfe3ff; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<script type="module">
+import * as THREE from './vendor/three.module.js';
+import { makePersonaje } from './personajes3d.js';
+
+// ---- parámetro de cuenta: ?cuenta=N (1-9, default 1) ----
+const params = new URLSearchParams(location.search);
+const cuentaN = Math.min(9, Math.max(1, parseInt(params.get('cuenta') || '1', 10) || 1));
+
+// ---- escena (mismo lenguaje visual que «Un paseo en el parque») ----
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x9fd4f2);
+scene.fog = new THREE.Fog(0x9fd4f2, 14, 42);
+
+const camera = new THREE.PerspectiveCamera(38, innerWidth / innerHeight, 0.1, 100);
+camera.position.set(1.15, 1.75, 3.1);
+camera.lookAt(0, 1.08, 0);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setSize(innerWidth, innerHeight);
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+
+scene.add(new THREE.HemisphereLight(0xcfe8ff, 0x7fae62, 0.95));
+const sun = new THREE.DirectionalLight(0xfff2dc, 1.25);
+sun.position.set(5, 8, 6);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -5; sun.shadow.camera.right = 5;
+sun.shadow.camera.top = 5; sun.shadow.camera.bottom = -5;
+scene.add(sun);
+
+// suelo
+const ground = new THREE.Mesh(
+  new THREE.CircleGeometry(30, 40),
+  new THREE.MeshStandardMaterial({ color: 0x86c66b, roughness: 1 })
+);
+ground.rotation.x = -Math.PI / 2;
+ground.receiveShadow = true;
+scene.add(ground);
+
+// peana suave + arbusto de fondo (contraste para el personaje)
+const bushMat = new THREE.MeshStandardMaterial({ color: 0x5aa24f, roughness: 1 });
+[[-1.9, -1.2, 0.55], [2.1, -1.5, 0.7], [-2.6, 0.9, 0.45]].forEach(([x, z, s]) => {
+  const b = new THREE.Mesh(new THREE.SphereGeometry(s, 12, 12), bushMat);
+  b.position.set(x, s * 0.55, z);
+  b.scale.y = 0.75;
+  b.castShadow = true;
+  scene.add(b);
+});
+
+// ---- personaje de la cuenta ----
+const perfiles = await fetch('../cuentas/perfiles3d.json').then((r) => r.json());
+const perfil = perfiles.cuentas.find((c) => c.cuenta === cuentaN) || perfiles.cuentas[0];
+const { group } = makePersonaje(perfil);
+scene.add(group);
+
+// pose de presentación: brazos levemente abiertos, mirando a cámara
+group.rotation.y = 0.22;
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+
+function tick() {
+  renderer.render(scene, camera);
+  requestAnimationFrame(tick);
+}
+tick();
+window.__ready = true;
+window.__cuenta = cuentaN;
+</script>
+</body>
+</html>

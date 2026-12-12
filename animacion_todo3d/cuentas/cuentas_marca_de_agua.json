@@ -1,0 +1,52 @@
+{
+ "nombre": "CUENTAS para MARCA DE AGUA con SALTOS",
+ "instruccion_para_ia": "Cuando el usuario pida poner la marca de agua de una cuenta (por numero, ej. 'cuenta 3', o por nombre, ej. '@reflepirt'), usa el texto de esa cuenta como marca en la regla marca_de_agua_saltos. Si no dice cual cuenta, preguntar UNA sola vez.",
+ "cuentas": [
+  {
+   "numero": 1,
+   "usuario": "@frederrico.nachel"
+  },
+  {
+   "numero": 2,
+   "usuario": "@quinfue0"
+  },
+  {
+   "numero": 3,
+   "usuario": "@reflepirt"
+  },
+  {
+   "numero": 4,
+   "usuario": "@mendayuj"
+  },
+  {
+   "numero": 5,
+   "usuario": "@ramirbl"
+  },
+  {
+   "numero": 6,
+   "usuario": "@cfrondg"
+  },
+  {
+   "numero": 7,
+   "usuario": "@kanzik67"
+  },
+  {
+   "numero": 8,
+   "usuario": "@fediaria01"
+  },
+  {
+   "numero": 9,
+   "usuario": "@randeke"
+  }
+ ],
+ "estilo_marca": {
+  "tamano_escala": 7,
+  "nota_tamano": "Escala 10 = tamano original (6.4% del lado corto del video, ~46 px). Escala 7 = 70% de ese tamano (multiplicador 0.7).",
+  "opacidad": 0.62,
+  "periodo_salto_segundos": 3.6,
+  "fade_proporcion": 0.12,
+  "semilla_posiciones": 5,
+  "cantidad_posiciones_sorteadas": 40,
+  "nota_estilo": "Valores fijados por el usuario (2026-12-10) tras las pruebas de la Cuenta 4: escala 7 (32 px en 720x1280) con opacidad 0.62. Con opacidad 0.42 el letrero se perdia en el feed."
+ }
+}
